@@ -1,7 +1,418 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-28T14:00:24.776857+00:00",
+  "last_updated": "2026-11-29T01:09:38.527659+00:00",
   "candidates": [
+    {
+      "title": "monizb/locomotion-android",
+      "url": "https://github.com/monizb/locomotion-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-28T17:47:06Z",
+      "summary": "Chris Sawyer's Locomotion on Android: unofficial native arm64 Android port of OpenLoco with touch controls, pinch zoom and APK download. Bring your own game files. Topics: android, android-game, android-port, apk, chris-sawyer, cpp, game, locomotion, openloco, railway, sdl3, simulation-game, transport-tycoon, tycoon-game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:22.977828+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "BluesManXin/DuckGameRebuilt-Android",
+      "url": "https://github.com/BluesManXin/DuckGameRebuilt-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-28T23:43:57Z",
+      "summary": "Duck Game Rebuilt Android port",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:22.975551+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "ewing002/fury-of-the-furries-native",
+      "url": "https://github.com/ewing002/fury-of-the-furries-native",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-29T00:47:21Z",
+      "summary": "Faithful native C++/SDL2 port of the DOS game Fury of the Furries (Windows + Android). Game data not included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:22.974082+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "soulsdweeb212/turnbuckle-dive",
+      "url": "https://github.com/soulsdweeb212/turnbuckle-dive",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-11-28T17:01:34Z",
+      "summary": "A native PC port of WCW/nWo Revenge (Nintendo 64) for Linux and Windows, built on LibUltraShip from the game's decompiled C source. Not an emulator. No game data is included: you supply your own ROM.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:21.100970+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, windows, linux"
+      ]
+    },
+    {
+      "title": "Thumos96/shrek-xl-recomp",
+      "url": "https://github.com/Thumos96/shrek-xl-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-28T22:08:42Z",
+      "summary": "A static recompilation of the GameCube game Shrek Extra Large to native code, built on gcn-recomp. This repository holds only what is specific to this game: its steering tables, its function layout, its hook sources and its notes. It contains no game code or data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:16.988289+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "rogerzinho9/gow-collection-x360",
+      "url": "https://github.com/rogerzinho9/gow-collection-x360",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-29T00:29:08Z",
+      "summary": "God of War Collection (PS Vita) port to Xbox 360 (RGH/JTAG): static recompilation runtime and Xenos GPU backend. Game files not included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:16.987515+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Tzeentchnet/BruteForce",
+      "url": "https://github.com/Tzeentchnet/BruteForce",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-28T23:25:42Z",
+      "summary": "Static recompilation of the original Xbox game Brute Force into a native Windows executable. Bring your own disc image; Direct3D 11 renderer, experimental Vulkan, RecompLauncher support. Topics: brute-force, direct3d11, game-port, original-xbox, pc-port, recompilation, recomplauncher, reverse-engineering, static-recompilation, vulkan, windows, xbox, xboxrecomp",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:16.986665+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "NoobyGains/warhawk-recomp",
+      "url": "https://github.com/NoobyGains/warhawk-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-29T01:01:37Z",
+      "summary": "Fan project: Warhawk (PS3, 2007) as a native Windows x64 program by static recompilation with ps3recomp. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:16.985778+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "magongo1816-cpu/deep-beacon",
+      "url": "https://github.com/magongo1816-cpu/deep-beacon",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-11-28T21:28:49Z",
+      "summary": "Arcade game you can play in the browser: pilot a research drone through a dark ocean trench. All rules are tested Python, built with pygame and pygbag. Topics: game, github-pages, pygame, pygbag, pytest, python, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:13.096158+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Globulation2/glob2",
+      "url": "https://github.com/Globulation2/glob2",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-11-29T01:00:05Z",
+      "summary": "Open-source real-time strategy game where autonomous units carry out your priorities. Play in your browser or download for desktop and mobile. Topics: android, browser-game, colony-sim, cpp, cross-platform, emscripten, game, ios, linux-game, mcp, mcp-server, multiplayer, open-source-game, opengl, real-time-strategy, rts, sdl3, strategy-game, vulkan, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:13.092406+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "linux",
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, linux, android",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "thedynamicpupil/pes2013-web",
+      "url": "https://github.com/thedynamicpupil/pes2013-web",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-11-29T00:22:50Z",
+      "summary": "Static recompilation of PES 2013 (PC) to WebAssembly. Code only: bring your own legally owned game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:13.091100+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
+    {
+      "title": "mingyuanchen601-debug/balance-line",
+      "url": "https://github.com/mingyuanchen601-debug/balance-line",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-11-28T19:55:46Z",
+      "summary": "Balance Line - a two-player IMU balance game. Play in browser: keyboard demo or ESP32 controllers via Web Serial.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-29T01:09:11.129148+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
     {
       "title": "Tralalerotralala-png/Castlevania-GoS-Android-Beta",
       "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta",
@@ -11,22 +422,86 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:12.161606+00:00",
-      "check": null,
-      "category": "android",
+      "check": {
+        "checked_at": "2026-11-29T01:09:26.570013+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Android ARM64 recompilation bridge, bootstrap importer, and BYO-IPA setup tool for Castlevania: Grimoire of Souls (no game files included).",
+        "latest_release_url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/tag/v0.1.0-beta.1",
+        "latest_release_name": "v0.1.0-beta.1 — Open Beta (BYO-IPA Setup Tool)",
+        "release_assets": [
+          {
+            "name": "GoSSetup-Windows-x64-preview.zip",
+            "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/download/v0.1.0-beta.1/GoSSetup-Windows-x64-preview.zip",
+            "size": 12251277
+          },
+          {
+            "name": "GoSSetup-Windows-x64-preview.zip.sha256",
+            "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/download/v0.1.0-beta.1/GoSSetup-Windows-x64-preview.zip.sha256",
+            "size": 100
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.0-beta.1 — Open Beta (BYO-IPA Setup Tool)",
+            "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/tag/v0.1.0-beta.1",
+            "published_at": "2026-11-28T02:46:21Z",
+            "assets": [
+              {
+                "name": "GoSSetup-Windows-x64-preview.zip",
+                "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/download/v0.1.0-beta.1/GoSSetup-Windows-x64-preview.zip",
+                "size": 12251277
+              },
+              {
+                "name": "GoSSetup-Windows-x64-preview.zip.sha256",
+                "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/download/v0.1.0-beta.1/GoSSetup-Windows-x64-preview.zip.sha256",
+                "size": 100
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
       "platforms_guess": [
-        "Android"
+        "Android",
+        "PC"
       ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
           "android"
         ],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "GoSSetup-Windows-x64-preview.zip",
+          "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/download/v0.1.0-beta.1/GoSSetup-Windows-x64-preview.zip",
+          "type": "archive"
+        },
+        {
+          "name": "GoSSetup-Windows-x64-preview.zip.sha256",
+          "url": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/download/v0.1.0-beta.1/GoSSetup-Windows-x64-preview.zip.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -44,7 +519,241 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:12.160610+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-29T01:09:27.985800+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.15",
+        "latest_release_name": "Modern Warfare 3 for Android v0.1.15",
+        "release_assets": [
+          {
+            "name": "mw3-recomp-v0.1.15-game-abi.txt",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.15/mw3-recomp-v0.1.15-game-abi.txt",
+            "size": 36
+          },
+          {
+            "name": "mw3-recomp-v0.1.15.apk",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.15/mw3-recomp-v0.1.15.apk",
+            "size": 18929432
+          }
+        ],
+        "releases": [
+          {
+            "name": "Modern Warfare 3 for Android v0.1.15",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.15",
+            "published_at": "2026-11-28T18:40:06Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.15-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.15/mw3-recomp-v0.1.15-game-abi.txt",
+                "size": 36
+              },
+              {
+                "name": "mw3-recomp-v0.1.15.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.15/mw3-recomp-v0.1.15.apk",
+                "size": 18929432
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 3 for Android v0.1.14",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.14",
+            "published_at": "2026-11-28T10:33:46Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.14-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.14/mw3-recomp-v0.1.14-game-abi.txt",
+                "size": 72
+              },
+              {
+                "name": "mw3-recomp-v0.1.14.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.14/mw3-recomp-v0.1.14.apk",
+                "size": 18928168
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 3 for Android v0.1.13",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.13",
+            "published_at": "2026-11-28T03:47:14Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.13-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.13/mw3-recomp-v0.1.13-game-abi.txt",
+                "size": 72
+              },
+              {
+                "name": "mw3-recomp-v0.1.13.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.13/mw3-recomp-v0.1.13.apk",
+                "size": 16224019
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build tools 3 (for building the game code on the device)",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/toolchain-v3",
+            "published_at": "2026-11-28T13:24:07Z",
+            "assets": [
+              {
+                "name": "LICENSE",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/LICENSE",
+                "size": 35440
+              },
+              {
+                "name": "recomp-toolchain-licences.zip",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain-licences.zip",
+                "size": 22395
+              },
+              {
+                "name": "recomp-toolchain-recompiler-source.tar.gz",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain-recompiler-source.tar.gz",
+                "size": 4587501
+              },
+              {
+                "name": "recomp-toolchain.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain.apk",
+                "size": 42629433
+              },
+              {
+                "name": "recomp-toolchain.apk.sha256",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain.apk.sha256",
+                "size": 87
+              },
+              {
+                "name": "THIRD_PARTY.md",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/THIRD_PARTY.md",
+                "size": 10456
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Graphics driver catalog",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/drivers",
+            "published_at": "2026-11-28T10:35:14Z",
+            "assets": [
+              {
+                "name": "driver-catalog.json",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/drivers/driver-catalog.json",
+                "size": 14684
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Modern Warfare 3 for Android v0.1.12",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.12",
+            "published_at": "2026-11-27T15:48:41Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.12-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.12/mw3-recomp-v0.1.12-game-abi.txt",
+                "size": 72
+              },
+              {
+                "name": "mw3-recomp-v0.1.12.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.12/mw3-recomp-v0.1.12.apk",
+                "size": 11795898
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 3 for Android v0.1.11",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.11",
+            "published_at": "2026-11-27T03:13:58Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.11-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.11/mw3-recomp-v0.1.11-game-abi.txt",
+                "size": 72
+              },
+              {
+                "name": "mw3-recomp-v0.1.11.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.11/mw3-recomp-v0.1.11.apk",
+                "size": 11686070
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 3 for Android v0.1.10",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.10",
+            "published_at": "2026-11-26T23:37:46Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.10-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.10/mw3-recomp-v0.1.10-game-abi.txt",
+                "size": 72
+              },
+              {
+                "name": "mw3-recomp-v0.1.10.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.10/mw3-recomp-v0.1.10.apk",
+                "size": 11686434
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 3 for Android v0.1.9",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.9",
+            "published_at": "2026-11-26T17:28:12Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.9-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.9/mw3-recomp-v0.1.9-game-abi.txt",
+                "size": 72
+              },
+              {
+                "name": "mw3-recomp-v0.1.9.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.9/mw3-recomp-v0.1.9.apk",
+                "size": 11580065
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 3 for Android v0.1.8",
+            "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.8",
+            "published_at": "2026-11-25T18:38:05Z",
+            "assets": [
+              {
+                "name": "mw3-recomp-v0.1.8-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.8/mw3-recomp-v0.1.8-game-abi.txt",
+                "size": 36
+              },
+              {
+                "name": "mw3-recomp-v0.1.8.apk",
+                "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.8/mw3-recomp-v0.1.8.apk",
+                "size": 11461253
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -57,9 +766,126 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "mw3-recomp-v0.1.15-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.15/mw3-recomp-v0.1.15-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.15.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.15/mw3-recomp-v0.1.15.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw3-recomp-v0.1.14-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.14/mw3-recomp-v0.1.14-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.14.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.14/mw3-recomp-v0.1.14.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw3-recomp-v0.1.13-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.13/mw3-recomp-v0.1.13-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.13.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.13/mw3-recomp-v0.1.13.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/LICENSE",
+          "type": "other_file"
+        },
+        {
+          "name": "recomp-toolchain-licences.zip",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain-licences.zip",
+          "type": "archive"
+        },
+        {
+          "name": "recomp-toolchain-recompiler-source.tar.gz",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain-recompiler-source.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "recomp-toolchain.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "recomp-toolchain.apk.sha256",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/recomp-toolchain.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "THIRD_PARTY.md",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/toolchain-v3/THIRD_PARTY.md",
+          "type": "other_file"
+        },
+        {
+          "name": "driver-catalog.json",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/drivers/driver-catalog.json",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.12-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.12/mw3-recomp-v0.1.12-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.12.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.12/mw3-recomp-v0.1.12.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw3-recomp-v0.1.11-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.11/mw3-recomp-v0.1.11-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.11.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.11/mw3-recomp-v0.1.11.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw3-recomp-v0.1.10-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.10/mw3-recomp-v0.1.10-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.10.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.10/mw3-recomp-v0.1.10.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw3-recomp-v0.1.9-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.9/mw3-recomp-v0.1.9-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.9.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.9/mw3-recomp-v0.1.9.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw3-recomp-v0.1.8-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.8/mw3-recomp-v0.1.8-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw3-recomp-v0.1.8.apk",
+          "url": "https://github.com/yassinsolim/mw3-recomp/releases/download/v0.1.8/mw3-recomp-v0.1.8.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -77,7 +903,226 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:12.159451+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-29T01:09:29.531247+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty: Modern Warfare 2 natively on Android (ARM64), statically recompiled from your own Xbox 360 disc. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.15",
+        "latest_release_name": "Modern Warfare 2 for Android v0.1.15",
+        "release_assets": [
+          {
+            "name": "mw2-recomp-v0.1.15-game-abi.txt",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.15/mw2-recomp-v0.1.15-game-abi.txt",
+            "size": 36
+          },
+          {
+            "name": "mw2-recomp-v0.1.15.apk",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.15/mw2-recomp-v0.1.15.apk",
+            "size": 14243908
+          }
+        ],
+        "releases": [
+          {
+            "name": "Modern Warfare 2 for Android v0.1.15",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.15",
+            "published_at": "2026-11-28T18:40:08Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.15-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.15/mw2-recomp-v0.1.15-game-abi.txt",
+                "size": 36
+              },
+              {
+                "name": "mw2-recomp-v0.1.15.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.15/mw2-recomp-v0.1.15.apk",
+                "size": 14243908
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.14",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.14",
+            "published_at": "2026-11-28T10:33:48Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.14-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.14/mw2-recomp-v0.1.14-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "mw2-recomp-v0.1.14.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.14/mw2-recomp-v0.1.14.apk",
+                "size": 14243896
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.13",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.13",
+            "published_at": "2026-11-28T03:47:15Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.13-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.13/mw2-recomp-v0.1.13-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "mw2-recomp-v0.1.13.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.13/mw2-recomp-v0.1.13.apk",
+                "size": 11540351
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.12",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.12",
+            "published_at": "2026-11-27T15:48:42Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.12-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.12/mw2-recomp-v0.1.12-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "mw2-recomp-v0.1.12.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.12/mw2-recomp-v0.1.12.apk",
+                "size": 7113158
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.11",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.11",
+            "published_at": "2026-11-27T03:13:59Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.11-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.11/mw2-recomp-v0.1.11-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "mw2-recomp-v0.1.11.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.11/mw2-recomp-v0.1.11.apk",
+                "size": 7004302
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.10",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.10",
+            "published_at": "2026-11-26T23:37:47Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.10-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.10/mw2-recomp-v0.1.10-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "mw2-recomp-v0.1.10.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.10/mw2-recomp-v0.1.10.apk",
+                "size": 7003770
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.9",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.9",
+            "published_at": "2026-11-26T17:28:14Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.9-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.9/mw2-recomp-v0.1.9-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "mw2-recomp-v0.1.9.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.9/mw2-recomp-v0.1.9.apk",
+                "size": 6896837
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.8",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.8",
+            "published_at": "2026-11-25T18:38:06Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.8-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.8/mw2-recomp-v0.1.8-game-abi.txt",
+                "size": 36
+              },
+              {
+                "name": "mw2-recomp-v0.1.8.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.8/mw2-recomp-v0.1.8.apk",
+                "size": 6822105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.7",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.7",
+            "published_at": "2026-11-24T06:44:13Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.7-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.7/mw2-recomp-v0.1.7-game-abi.txt",
+                "size": 36
+              },
+              {
+                "name": "mw2-recomp-v0.1.7.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.7/mw2-recomp-v0.1.7.apk",
+                "size": 6701069
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Modern Warfare 2 for Android v0.1.6",
+            "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.6",
+            "published_at": "2026-11-24T02:02:18Z",
+            "assets": [
+              {
+                "name": "mw2-recomp-v0.1.6-game-abi.txt",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.6/mw2-recomp-v0.1.6-game-abi.txt",
+                "size": 36
+              },
+              {
+                "name": "mw2-recomp-v0.1.6.apk",
+                "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.6/mw2-recomp-v0.1.6.apk",
+                "size": 6598377
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -90,9 +1135,111 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "mw2-recomp-v0.1.15-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.15/mw2-recomp-v0.1.15-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.15.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.15/mw2-recomp-v0.1.15.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.14-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.14/mw2-recomp-v0.1.14-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.14.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.14/mw2-recomp-v0.1.14.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.13-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.13/mw2-recomp-v0.1.13-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.13.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.13/mw2-recomp-v0.1.13.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.12-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.12/mw2-recomp-v0.1.12-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.12.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.12/mw2-recomp-v0.1.12.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.11-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.11/mw2-recomp-v0.1.11-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.11.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.11/mw2-recomp-v0.1.11.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.10-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.10/mw2-recomp-v0.1.10-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.10.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.10/mw2-recomp-v0.1.10.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.9-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.9/mw2-recomp-v0.1.9-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.9.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.9/mw2-recomp-v0.1.9.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.8-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.8/mw2-recomp-v0.1.8-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.8.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.8/mw2-recomp-v0.1.8.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.7-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.7/mw2-recomp-v0.1.7-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.7.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.7/mw2-recomp-v0.1.7.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mw2-recomp-v0.1.6-game-abi.txt",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.6/mw2-recomp-v0.1.6-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "mw2-recomp-v0.1.6.apk",
+          "url": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.6/mw2-recomp-v0.1.6.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -110,7 +1257,226 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:12.158280+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-29T01:09:31.108673+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty 4: Modern Warfare natively on Android (ARM64), statically recompiled from your own Xbox 360 disc. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.10",
+        "latest_release_name": "Call of Duty 4: Modern Warfare for Android v0.1.10",
+        "release_assets": [
+          {
+            "name": "cod4-recomp-v0.1.10-game-abi.txt",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.10/cod4-recomp-v0.1.10-game-abi.txt",
+            "size": 38
+          },
+          {
+            "name": "cod4-recomp-v0.1.10.apk",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.10/cod4-recomp-v0.1.10.apk",
+            "size": 14223591
+          }
+        ],
+        "releases": [
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.10",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.10",
+            "published_at": "2026-11-28T18:40:09Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.10-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.10/cod4-recomp-v0.1.10-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "cod4-recomp-v0.1.10.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.10/cod4-recomp-v0.1.10.apk",
+                "size": 14223591
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.9",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.9",
+            "published_at": "2026-11-28T10:33:49Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.9-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.9/cod4-recomp-v0.1.9-game-abi.txt",
+                "size": 114
+              },
+              {
+                "name": "cod4-recomp-v0.1.9.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.9/cod4-recomp-v0.1.9.apk",
+                "size": 14223231
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.8",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.8",
+            "published_at": "2026-11-28T03:47:17Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.8-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.8/cod4-recomp-v0.1.8-game-abi.txt",
+                "size": 114
+              },
+              {
+                "name": "cod4-recomp-v0.1.8.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.8/cod4-recomp-v0.1.8.apk",
+                "size": 11518194
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.7",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.7",
+            "published_at": "2026-11-27T15:48:43Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.7-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.7/cod4-recomp-v0.1.7-game-abi.txt",
+                "size": 114
+              },
+              {
+                "name": "cod4-recomp-v0.1.7.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.7/cod4-recomp-v0.1.7.apk",
+                "size": 7090513
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.6",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.6",
+            "published_at": "2026-11-27T03:14:01Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.6-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.6/cod4-recomp-v0.1.6-game-abi.txt",
+                "size": 114
+              },
+              {
+                "name": "cod4-recomp-v0.1.6.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.6/cod4-recomp-v0.1.6.apk",
+                "size": 6979797
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.5",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.5",
+            "published_at": "2026-11-26T23:37:49Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.5-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.5/cod4-recomp-v0.1.5-game-abi.txt",
+                "size": 114
+              },
+              {
+                "name": "cod4-recomp-v0.1.5.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.5/cod4-recomp-v0.1.5.apk",
+                "size": 6979545
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.4",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.4",
+            "published_at": "2026-11-26T17:28:15Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.4-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.4/cod4-recomp-v0.1.4-game-abi.txt",
+                "size": 114
+              },
+              {
+                "name": "cod4-recomp-v0.1.4.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.4/cod4-recomp-v0.1.4.apk",
+                "size": 6872512
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.3",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.3",
+            "published_at": "2026-11-25T18:38:07Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.3-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.3/cod4-recomp-v0.1.3-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "cod4-recomp-v0.1.3.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.3/cod4-recomp-v0.1.3.apk",
+                "size": 6799324
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.2",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.2",
+            "published_at": "2026-11-24T06:44:14Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.2-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.2/cod4-recomp-v0.1.2-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "cod4-recomp-v0.1.2.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.2/cod4-recomp-v0.1.2.apk",
+                "size": 6675652
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty 4: Modern Warfare for Android v0.1.1",
+            "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-11-24T02:02:20Z",
+            "assets": [
+              {
+                "name": "cod4-recomp-v0.1.1-game-abi.txt",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.1/cod4-recomp-v0.1.1-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "cod4-recomp-v0.1.1.apk",
+                "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.1/cod4-recomp-v0.1.1.apk",
+                "size": 6570227
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -123,9 +1489,111 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "cod4-recomp-v0.1.10-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.10/cod4-recomp-v0.1.10-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.10.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.10/cod4-recomp-v0.1.10.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.9-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.9/cod4-recomp-v0.1.9-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.9.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.9/cod4-recomp-v0.1.9.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.8-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.8/cod4-recomp-v0.1.8-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.8.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.8/cod4-recomp-v0.1.8.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.7-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.7/cod4-recomp-v0.1.7-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.7.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.7/cod4-recomp-v0.1.7.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.6-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.6/cod4-recomp-v0.1.6-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.6.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.6/cod4-recomp-v0.1.6.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.5-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.5/cod4-recomp-v0.1.5-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.5.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.5/cod4-recomp-v0.1.5.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.4-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.4/cod4-recomp-v0.1.4-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.4.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.4/cod4-recomp-v0.1.4.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.3-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.3/cod4-recomp-v0.1.3-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.3.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.3/cod4-recomp-v0.1.3.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.2-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.2/cod4-recomp-v0.1.2-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.2.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.2/cod4-recomp-v0.1.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cod4-recomp-v0.1.1-game-abi.txt",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.1/cod4-recomp-v0.1.1-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "cod4-recomp-v0.1.1.apk",
+          "url": "https://github.com/yassinsolim/cod4-recomp/releases/download/v0.1.1/cod4-recomp-v0.1.1.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -143,7 +1611,226 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:12.157116+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-29T01:09:32.649496+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty: Advanced Warfare natively on Android (ARM64), statically recompiled from your own two Xbox 360 discs. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.9",
+        "latest_release_name": "Call of Duty: Advanced Warfare for Android v0.1.9",
+        "release_assets": [
+          {
+            "name": "aw-recomp-v0.1.9-game-abi.txt",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.9/aw-recomp-v0.1.9-game-abi.txt",
+            "size": 54
+          },
+          {
+            "name": "aw-recomp-v0.1.9.apk",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.9/aw-recomp-v0.1.9.apk",
+            "size": 16168554
+          }
+        ],
+        "releases": [
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.9",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.9",
+            "published_at": "2026-11-28T20:51:56Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.9-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.9/aw-recomp-v0.1.9-game-abi.txt",
+                "size": 54
+              },
+              {
+                "name": "aw-recomp-v0.1.9.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.9/aw-recomp-v0.1.9.apk",
+                "size": 16168554
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.8",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.8",
+            "published_at": "2026-11-28T18:40:10Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.8-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.8/aw-recomp-v0.1.8-game-abi.txt",
+                "size": 54
+              },
+              {
+                "name": "aw-recomp-v0.1.8.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.8/aw-recomp-v0.1.8.apk",
+                "size": 16164398
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.7",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.7",
+            "published_at": "2026-11-28T10:33:50Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.7-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.7/aw-recomp-v0.1.7-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "aw-recomp-v0.1.7.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.7/aw-recomp-v0.1.7.apk",
+                "size": 16162754
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.6",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.6",
+            "published_at": "2026-11-28T03:47:18Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.6-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.6/aw-recomp-v0.1.6-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "aw-recomp-v0.1.6.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.6/aw-recomp-v0.1.6.apk",
+                "size": 13033713
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.5",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.5",
+            "published_at": "2026-11-27T15:48:45Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.5-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.5/aw-recomp-v0.1.5-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "aw-recomp-v0.1.5.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.5/aw-recomp-v0.1.5.apk",
+                "size": 8601136
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.4",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.4",
+            "published_at": "2026-11-27T03:14:02Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.4-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.4/aw-recomp-v0.1.4-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "aw-recomp-v0.1.4.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.4/aw-recomp-v0.1.4.apk",
+                "size": 8459076
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.3",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.3",
+            "published_at": "2026-11-26T23:37:50Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.3-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.3/aw-recomp-v0.1.3-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "aw-recomp-v0.1.3.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.3/aw-recomp-v0.1.3.apk",
+                "size": 8454948
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.2",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.2",
+            "published_at": "2026-11-26T17:28:16Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.2-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.2/aw-recomp-v0.1.2-game-abi.txt",
+                "size": 108
+              },
+              {
+                "name": "aw-recomp-v0.1.2.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.2/aw-recomp-v0.1.2.apk",
+                "size": 8315679
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.1",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-11-25T18:38:04Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.1-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.1/aw-recomp-v0.1.1-game-abi.txt",
+                "size": 54
+              },
+              {
+                "name": "aw-recomp-v0.1.1.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.1/aw-recomp-v0.1.1.apk",
+                "size": 8202072
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Advanced Warfare for Android v0.1.0",
+            "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-11-25T02:43:28Z",
+            "assets": [
+              {
+                "name": "aw-recomp-v0.1.0-game-abi.txt",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.0/aw-recomp-v0.1.0-game-abi.txt",
+                "size": 34
+              },
+              {
+                "name": "aw-recomp-v0.1.0.apk",
+                "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.0/aw-recomp-v0.1.0.apk",
+                "size": 6779860
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -156,9 +1843,111 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "aw-recomp-v0.1.9-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.9/aw-recomp-v0.1.9-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.9.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.9/aw-recomp-v0.1.9.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.8-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.8/aw-recomp-v0.1.8-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.8.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.8/aw-recomp-v0.1.8.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.7-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.7/aw-recomp-v0.1.7-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.7.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.7/aw-recomp-v0.1.7.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.6-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.6/aw-recomp-v0.1.6-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.6.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.6/aw-recomp-v0.1.6.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.5-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.5/aw-recomp-v0.1.5-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.5.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.5/aw-recomp-v0.1.5.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.4-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.4/aw-recomp-v0.1.4-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.4.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.4/aw-recomp-v0.1.4.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.3-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.3/aw-recomp-v0.1.3-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.3.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.3/aw-recomp-v0.1.3.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.2-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.2/aw-recomp-v0.1.2-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.2.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.2/aw-recomp-v0.1.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.1-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.1/aw-recomp-v0.1.1-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.1.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.1/aw-recomp-v0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "aw-recomp-v0.1.0-game-abi.txt",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.0/aw-recomp-v0.1.0-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "aw-recomp-v0.1.0.apk",
+          "url": "https://github.com/yassinsolim/aw-recomp/releases/download/v0.1.0/aw-recomp-v0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -176,7 +1965,49 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:10.368068+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-29T01:09:34.193287+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Build-it-yourself Android (arm64) port of the PC game The Forest via static recompilation - bring your own copy, no game files included",
+        "latest_release_url": "https://github.com/zwaetschge/theforest-android/releases/tag/v0.2.1",
+        "latest_release_name": "The Forest Android 0.2.1",
+        "release_assets": [],
+        "releases": [
+          {
+            "name": "The Forest Android 0.2.1",
+            "url": "https://github.com/zwaetschge/theforest-android/releases/tag/v0.2.1",
+            "published_at": "2026-11-27T18:37:45Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "The Forest Android 0.2.0",
+            "url": "https://github.com/zwaetschge/theforest-android/releases/tag/v0.2.0",
+            "published_at": "2026-11-27T16:44:45Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0 — Initial Android arm64 static recompilation",
+            "url": "https://github.com/zwaetschge/theforest-android/releases/tag/v0.1.0",
+            "published_at": "2026-11-27T06:28:13Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найден релиз без прикреплённых файлов.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -210,7 +2041,104 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:08.563853+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-29T01:09:35.643899+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An unofficial native PC port of 50 Cent: Bulletproof for Windows and Linux, powered by Vulkan, featuring high-resolution rendering, enhanced controls and automatic game recompilation.",
+        "latest_release_url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/tag/v0.8.1",
+        "latest_release_name": "v0.8.1",
+        "release_assets": [
+          {
+            "name": "Bulletproof-v0.8.1-linux-gnu-sources.tar",
+            "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-linux-gnu-sources.tar",
+            "size": 92180480
+          },
+          {
+            "name": "Bulletproof-v0.8.1-linux-x86_64.tar.xz",
+            "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-linux-x86_64.tar.xz",
+            "size": 48823184
+          },
+          {
+            "name": "Bulletproof-v0.8.1-windows-x86_64.zip",
+            "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-windows-x86_64.zip",
+            "size": 79465174
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/SHA256SUMS.txt",
+            "size": 316
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.8.1",
+            "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/tag/v0.8.1",
+            "published_at": "2026-11-28T23:13:51Z",
+            "assets": [
+              {
+                "name": "Bulletproof-v0.8.1-linux-gnu-sources.tar",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-linux-gnu-sources.tar",
+                "size": 92180480
+              },
+              {
+                "name": "Bulletproof-v0.8.1-linux-x86_64.tar.xz",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-linux-x86_64.tar.xz",
+                "size": 48823184
+              },
+              {
+                "name": "Bulletproof-v0.8.1-windows-x86_64.zip",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-windows-x86_64.zip",
+                "size": 79465174
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/SHA256SUMS.txt",
+                "size": 316
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.8.0 - Initial public release",
+            "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/tag/v0.8.0",
+            "published_at": "2026-11-27T22:15:06Z",
+            "assets": [
+              {
+                "name": "Bulletproof-v0.8.0-linux-gnu-sources.tar",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/Bulletproof-v0.8.0-linux-gnu-sources.tar",
+                "size": 92180480
+              },
+              {
+                "name": "Bulletproof-v0.8.0-linux-x86_64.tar.xz",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/Bulletproof-v0.8.0-linux-x86_64.tar.xz",
+                "size": 48764324
+              },
+              {
+                "name": "Bulletproof-v0.8.0-windows-x86_64.zip",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/Bulletproof-v0.8.0-windows-x86_64.zip",
+                "size": 79401839
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/SHA256SUMS.txt",
+                "size": 316
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -226,9 +2154,51 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Bulletproof-v0.8.1-linux-gnu-sources.tar",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-linux-gnu-sources.tar",
+          "type": "other_file"
+        },
+        {
+          "name": "Bulletproof-v0.8.1-linux-x86_64.tar.xz",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-linux-x86_64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "Bulletproof-v0.8.1-windows-x86_64.zip",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/Bulletproof-v0.8.1-windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Bulletproof-v0.8.0-linux-gnu-sources.tar",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/Bulletproof-v0.8.0-linux-gnu-sources.tar",
+          "type": "other_file"
+        },
+        {
+          "name": "Bulletproof-v0.8.0-linux-x86_64.tar.xz",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/Bulletproof-v0.8.0-linux-x86_64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "Bulletproof-v0.8.0-windows-x86_64.zip",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/Bulletproof-v0.8.0-windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Atecep/50Cent-Bulletproof-PC-Port/releases/download/v0.8.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -246,7 +2216,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-28T14:00:04.636403+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-29T01:09:37.074675+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native iOS (ARM64 / Metal) static recompilation for Midnight Club 3 DUB Edition Remix. No game data included.",
+        "latest_release_url": "https://github.com/Prams43/Midnight3Metal/releases/tag/v0.2",
+        "latest_release_name": "Midnight3Metal v0.2 - Liquid Glass HUD, Audio & Stutter Fixes",
+        "release_assets": [
+          {
+            "name": "Midnight3Metal-v0.2-unsigned.ipa",
+            "url": "https://github.com/Prams43/Midnight3Metal/releases/download/v0.2/Midnight3Metal-v0.2-unsigned.ipa",
+            "size": 8826555
+          }
+        ],
+        "releases": [
+          {
+            "name": "Midnight3Metal v0.2 - Liquid Glass HUD, Audio & Stutter Fixes",
+            "url": "https://github.com/Prams43/Midnight3Metal/releases/tag/v0.2",
+            "published_at": "2026-11-28T13:08:27Z",
+            "assets": [
+              {
+                "name": "Midnight3Metal-v0.2-unsigned.ipa",
+                "url": "https://github.com/Prams43/Midnight3Metal/releases/download/v0.2/Midnight3Metal-v0.2-unsigned.ipa",
+                "size": 8826555
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Midnight3Metal v0.1.0-alpha",
+            "url": "https://github.com/Prams43/Midnight3Metal/releases/tag/v0.1.0-alpha",
+            "published_at": "2026-11-27T04:18:17Z",
+            "assets": [
+              {
+                "name": "MC3iOSApp-unsigned.ipa",
+                "url": "https://github.com/Prams43/Midnight3Metal/releases/download/v0.1.0-alpha/MC3iOSApp-unsigned.ipa",
+                "size": 7622786
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -255,8 +2277,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "Midnight3Metal-v0.2-unsigned.ipa",
+          "url": "https://github.com/Prams43/Midnight3Metal/releases/download/v0.2/Midnight3Metal-v0.2-unsigned.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "MC3iOSApp-unsigned.ipa",
+          "url": "https://github.com/Prams43/Midnight3Metal/releases/download/v0.1.0-alpha/MC3iOSApp-unsigned.ipa",
+          "type": "ios_package"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
