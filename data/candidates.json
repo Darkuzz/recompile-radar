@@ -1,7 +1,361 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29T14:03:11.932733+00:00",
+  "last_updated": "2026-11-30T01:52:50.229195+00:00",
   "candidates": [
+    {
+      "title": "teguhben/fsn-remastered-android",
+      "url": "https://github.com/teguhben/fsn-remastered-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-29T21:27:42Z",
+      "summary": "Fate/stay night REMASTERED for Android: a native port that runs your own dump (the APK holds no game code or data)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:35.897858+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: native port",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "fthdgn-gh/Engstrom",
+      "url": "https://github.com/fthdgn-gh/Engstrom",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-11-29T22:22:07Z",
+      "summary": "An open, readable reimplementation of the 2005 street-racing game Juiced (PC), aiming at a native port for Windows, Linux and macOS. Bring your own copy, because no game data is included. Topics: cpp, cross-platform, game-engine, juiced, racing-game, reimplementation, reverse-engineering, sdl3",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:34.208693+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: reimplementation, native port",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "pedrohenrique505/raging-blast-2",
+      "url": "https://github.com/pedrohenrique505/raging-blast-2",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-29T21:53:41Z",
+      "summary": "[WIP] Native Linux static recompilation of Dragon Ball: Raging Blast 2 (Xbox 360) using XenonRecomp, XenosRecomp and Ghidra. Bring your own game files. Topics: dragon-ball, ghidra, linux, powerpc, raging-blast-2, reverse-engineering, static-recompilation, vulkan, wip, xbox360, xenonrecomp",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:30.513449+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "goblinbutler-was-taken/RugratsParisRecomp",
+      "url": "https://github.com/goblinbutler-was-taken/RugratsParisRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-29T22:18:18Z",
+      "summary": "Static recompilation of Rugrats in Paris: The Movie (Game Boy Color) to native C, built from your own ROM. SameBoy-accurate hardware, frame-exact vs the interpreter.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:30.512611+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom"
+      ]
+    },
+    {
+      "title": "kingpinzero/SSF2T-DOS-Edition-Remastered",
+      "url": "https://github.com/kingpinzero/SSF2T-DOS-Edition-Remastered",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-29T23:19:23Z",
+      "summary": "Static recompilation of 1995 Gametek/Eurocom Super Street Fighter II Turbo DOS port. Supports 1.0 and 1.5 patches, with CD audio (exlcusive soundtrack of this version), \"remaster\" in-game menu accessible with F1 for configure each aspect of the game, from graphics to sound and controls. Also, you can setup your own bezels.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:30.511703+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Revan67/ThirdAge-Recomp",
+      "url": "https://github.com/Revan67/ThirdAge-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-29T23:58:21Z",
+      "summary": "Static recompilation research for The Lord of the Rings: The Third Age on original Xbox; user-supplied game data required Topics: game-preservation, lord-of-the-rings, recompilation, reverse-engineering, static-recompilation, windows, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:30.510745+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "sp00nznet/afterlife-recomp",
+      "url": "https://github.com/sp00nznet/afterlife-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-30T00:30:35Z",
+      "summary": "Static recompilation of Afterlife (LucasArts, 1996), the CD's Windows 95 build, to native C on pcrecomp native32. Bring your own CD; no game files or generated code included. Topics: afterlife, city-builder, game-preservation, lucasarts, pcrecomp, recompilation, static-recompilation, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:30.509804+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "johnatan28/GabrielRecomp",
+      "url": "https://github.com/johnatan28/GabrielRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-30T01:40:53Z",
+      "summary": "GabrielRecomp — Van Helsing (2004, original Xbox) static recompilation into a native Windows PC port, built on xboxrecomp. Bring your own disc: no game files included. Topics: direct3d8, game-preservation, native-port, original-xbox, pc-port, recomp, recomplauncher, reverse-engineering, static-recompilation, van-helsing, x86, xbox, xboxrecomp",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:30.508642+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Samska/nhl-rtr-recomp",
+      "url": "https://github.com/Samska/nhl-rtr-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-11-30T01:43:29Z",
+      "summary": "NHL Rock the Rink (PS1) static recompilation for PC via PSXRecomp. Build from your own disc; no game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:30.507597+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "chiikabu/webcraft",
+      "url": "https://github.com/chiikabu/webcraft",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-11-30T00:00:49Z",
+      "summary": "Minecraft: Java Edition 26.3 in the browser. Tooling and patches only; build it from your own copy of the game. Topics: browser, browser-game, game, java, javascript, minecraft, minecraft-client, minecraft-java-edition, minecraft-web, port, pwa, shaders, teavm, wasm, wasm-gc, web, webassembly, webaudio, webgl2, webgpu",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:26.857290+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "VVriter/ascii-realm",
+      "url": "https://github.com/VVriter/ascii-realm",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-11-30T01:34:09Z",
+      "summary": "Dark-fantasy 3D action RPG in the terminal. Rust, own software rasterizer, also runs in the browser (WASM) Topics: 3d, game, ratatui, rpg, rust, software-rendering, terminal, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T01:52:26.853391+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "cixerxix-debug/Z3-native-android-with-randomizer",
       "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer",
@@ -11,7 +365,93 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:57.400851+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:39.621670+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "This is an ai assisted android port of the alttp with randomized and tracker builtin. All credit to the zelda3 port, alttpr.com and alttprtracker.com. this is something I have wanted someone to do for a while and just decide to get some Ai help. This is online and contains no game assets. Must provide US rom. sorry to all the glitch lovers.",
+        "latest_release_url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/tag/v1.2",
+        "latest_release_name": "Z3 Randomizer v1.2",
+        "release_assets": [
+          {
+            "name": "release-notes-v1.2.md",
+            "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.2/release-notes-v1.2.md",
+            "size": 1975
+          },
+          {
+            "name": "Z3-Randomizer-v1.2.apk",
+            "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.2/Z3-Randomizer-v1.2.apk",
+            "size": 1970339
+          }
+        ],
+        "releases": [
+          {
+            "name": "Z3 Randomizer v1.2",
+            "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/tag/v1.2",
+            "published_at": "2026-11-29T18:47:51Z",
+            "assets": [
+              {
+                "name": "release-notes-v1.2.md",
+                "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.2/release-notes-v1.2.md",
+                "size": 1975
+              },
+              {
+                "name": "Z3-Randomizer-v1.2.apk",
+                "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.2/Z3-Randomizer-v1.2.apk",
+                "size": 1970339
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Z3 Randomizer v1.1",
+            "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/tag/v1.1",
+            "published_at": "2026-11-29T08:13:48Z",
+            "assets": [
+              {
+                "name": "release-notes-v1.1.md",
+                "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.1/release-notes-v1.1.md",
+                "size": 1773
+              },
+              {
+                "name": "Z3-Randomizer-v1.1.apk",
+                "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.1/Z3-Randomizer-v1.1.apk",
+                "size": 1969988
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Z3 Randomizer v1.0",
+            "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/tag/alttp",
+            "published_at": "2026-11-29T05:00:45Z",
+            "assets": [
+              {
+                "name": "release-notes-v1.0.md",
+                "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/alttp/release-notes-v1.0.md",
+                "size": 1285
+              },
+              {
+                "name": "Z3-Randomizer-v1.0.apk",
+                "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/alttp/Z3-Randomizer-v1.0.apk",
+                "size": 1966650
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -25,9 +465,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "release-notes-v1.2.md",
+          "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.2/release-notes-v1.2.md",
+          "type": "other_file"
+        },
+        {
+          "name": "Z3-Randomizer-v1.2.apk",
+          "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.2/Z3-Randomizer-v1.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "release-notes-v1.1.md",
+          "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.1/release-notes-v1.1.md",
+          "type": "other_file"
+        },
+        {
+          "name": "Z3-Randomizer-v1.1.apk",
+          "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/v1.1/Z3-Randomizer-v1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "release-notes-v1.0.md",
+          "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/alttp/release-notes-v1.0.md",
+          "type": "other_file"
+        },
+        {
+          "name": "Z3-Randomizer-v1.0.apk",
+          "url": "https://github.com/cixerxix-debug/Z3-native-android-with-randomizer/releases/download/alttp/Z3-Randomizer-v1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -45,7 +517,65 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:55.634044+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:40.906077+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native PC port of Skate (2007) for Windows and Linux, built from a decompilation. Bring your own game data.",
+        "latest_release_url": "https://github.com/5C8/sk8pcport/releases/tag/v1.0.0",
+        "latest_release_name": "sk8pcport 1.0.0",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/SHA256SUMS.txt",
+            "size": 182
+          },
+          {
+            "name": "sk8pcport-Linux-x86.zip",
+            "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/sk8pcport-Linux-x86.zip",
+            "size": 24624909
+          },
+          {
+            "name": "sk8pcport-Windows-x86.zip",
+            "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/sk8pcport-Windows-x86.zip",
+            "size": 21876526
+          }
+        ],
+        "releases": [
+          {
+            "name": "sk8pcport 1.0.0",
+            "url": "https://github.com/5C8/sk8pcport/releases/tag/v1.0.0",
+            "published_at": "2026-11-29T09:43:25Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/SHA256SUMS.txt",
+                "size": 182
+              },
+              {
+                "name": "sk8pcport-Linux-x86.zip",
+                "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/sk8pcport-Linux-x86.zip",
+                "size": 24624909
+              },
+              {
+                "name": "sk8pcport-Windows-x86.zip",
+                "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/sk8pcport-Windows-x86.zip",
+                "size": 21876526
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -61,9 +591,26 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "sk8pcport-Linux-x86.zip",
+          "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/sk8pcport-Linux-x86.zip",
+          "type": "archive"
+        },
+        {
+          "name": "sk8pcport-Windows-x86.zip",
+          "url": "https://github.com/5C8/sk8pcport/releases/download/v1.0.0/sk8pcport-Windows-x86.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -81,7 +628,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:51.452067+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:42.243757+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Fight Night Champion (Xbox 360) running natively on Nintendo Switch: static recompilation with a one-click Windows installer. Bring your own game; no game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -117,7 +681,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:51.451264+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:43.516059+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native (non-emulated) PC port of Ratchet: Gladiator / Deadlocked (PAL), PS Vita planned. Static recompilation + own GPU renderer. No game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -153,7 +734,101 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:51.450485+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:44.984292+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "MotorStorm: Pacific Rift (PS3) native Linux/Vulkan port via static recompilation — bring your own game dump",
+        "latest_release_url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/tag/v0.3.1",
+        "latest_release_name": "v0.3.1",
+        "release_assets": [
+          {
+            "name": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+            "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.1/motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+            "size": 2276013
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.1/SHA256SUMS",
+            "size": 113
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.3.1",
+            "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/tag/v0.3.1",
+            "published_at": "2026-11-29T23:06:14Z",
+            "assets": [
+              {
+                "name": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+                "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.1/motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+                "size": 2276013
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.1/SHA256SUMS",
+                "size": 113
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.0",
+            "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/tag/v0.3.0",
+            "published_at": "2026-11-29T21:54:13Z",
+            "assets": [
+              {
+                "name": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+                "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.0/motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+                "size": 2187783
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.0/SHA256SUMS",
+                "size": 113
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.0",
+            "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/tag/v0.2.0",
+            "published_at": "2026-11-29T21:27:25Z",
+            "assets": [
+              {
+                "name": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+                "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.2.0/motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+                "size": 1667674
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.2.0/SHA256SUMS",
+                "size": 113
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/tag/v0.1.0",
+            "published_at": "2026-11-29T13:58:55Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -166,9 +841,41 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+          "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.1/motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.1/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+          "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.0/motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.3.0/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+          "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.2.0/motorstorm-pacific-rift-pc-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc/releases/download/v0.2.0/SHA256SUMS",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -186,7 +893,117 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:47.448025+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:46.328282+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "develop",
+        "description": "A from-scratch Rust + wgpu game engine: deterministic 60 Hz lockstep netcode, one wasm bundle, playable browser games - arena shooter, Fire Racer, Four Kings.",
+        "latest_release_url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/julibrot-1.3.0",
+        "latest_release_name": "Julibrot Lab 1.3.0",
+        "release_assets": [
+          {
+            "name": "ember-pages.tar.gz",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/download/julibrot-1.3.0/ember-pages.tar.gz",
+            "size": 1133874825
+          }
+        ],
+        "releases": [
+          {
+            "name": "Julibrot Lab 1.3.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/julibrot-1.3.0",
+            "published_at": "2026-09-12T16:00:35Z",
+            "assets": [
+              {
+                "name": "ember-pages.tar.gz",
+                "url": "https://github.com/EndersGamesDev/EmberEngine/releases/download/julibrot-1.3.0/ember-pages.tar.gz",
+                "size": 1133874825
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "what is this? 1.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/what-is-this-1.0.0",
+            "published_at": "2026-09-08T12:28:18Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "UltimateLegue 2.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/league-2.0.0",
+            "published_at": "2026-09-08T12:28:15Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "UltimateLegue 1.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/league-1.0.0",
+            "published_at": "2026-09-08T12:28:12Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Four Kings 1.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/kings-1.0.0",
+            "published_at": "2026-09-08T12:28:09Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Julibrot Lab 1.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/julibrot-1.0.0",
+            "published_at": "2026-09-08T12:28:06Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Fire Racer 1.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/fire-1.0.0",
+            "published_at": "2026-09-08T12:28:03Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killshot 9.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/arena-9.0.0",
+            "published_at": "2026-09-08T12:26:51Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killshot 8.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/arena-8.0.0",
+            "published_at": "2026-09-08T12:26:48Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killshot 7.0.0",
+            "url": "https://github.com/EndersGamesDev/EmberEngine/releases/tag/arena-7.0.0",
+            "published_at": "2026-09-08T12:26:45Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -202,9 +1019,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ember-pages.tar.gz",
+          "url": "https://github.com/EndersGamesDev/EmberEngine/releases/download/julibrot-1.3.0/ember-pages.tar.gz",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "possible",
@@ -223,7 +1047,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:47.446108+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:47.671320+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Functional decompilation of Virtua Cop 2 PC (1997) with native and WebAssembly ports. Bring your own game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -256,11 +1097,84 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-29T14:02:47.444325+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-11-30T01:52:48.950888+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Sonic Mania decompilation for Android (touch controls) and the web (WebAssembly), with a live level map. Bring your own game data.",
+        "latest_release_url": "https://github.com/awkto/sonicmania-mobile/releases/tag/v0.6.1",
+        "latest_release_name": "v0.6.1",
+        "release_assets": [
+          {
+            "name": "mania-mobile-0.6.1-linux-x64.tar.gz",
+            "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1-linux-x64.tar.gz",
+            "size": 2279006
+          },
+          {
+            "name": "mania-mobile-0.6.1-windows-x64.zip",
+            "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1-windows-x64.zip",
+            "size": 2944233
+          },
+          {
+            "name": "mania-mobile-0.6.1.apk",
+            "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1.apk",
+            "size": 5873592
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.6.1",
+            "url": "https://github.com/awkto/sonicmania-mobile/releases/tag/v0.6.1",
+            "published_at": "2026-11-29T23:06:05Z",
+            "assets": [
+              {
+                "name": "mania-mobile-0.6.1-linux-x64.tar.gz",
+                "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1-linux-x64.tar.gz",
+                "size": 2279006
+              },
+              {
+                "name": "mania-mobile-0.6.1-windows-x64.zip",
+                "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1-windows-x64.zip",
+                "size": 2944233
+              },
+              {
+                "name": "mania-mobile-0.6.1.apk",
+                "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1.apk",
+                "size": 5873592
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.6.0",
+            "url": "https://github.com/awkto/sonicmania-mobile/releases/tag/v0.6.0",
+            "published_at": "2026-11-29T12:45:52Z",
+            "assets": [
+              {
+                "name": "mania-mobile-0.6.0.apk",
+                "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.0/mania-mobile-0.6.0.apk",
+                "size": 5872787
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
-        "Android"
+        "Android",
+        "PC"
       ],
       "category_evidence": {
         "browser_terms": [
@@ -269,13 +1183,39 @@
         "android_terms": [
           "android"
         ],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "mania-mobile-0.6.1-linux-x64.tar.gz",
+          "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "mania-mobile-0.6.1-windows-x64.zip",
+          "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "mania-mobile-0.6.1.apk",
+          "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.1/mania-mobile-0.6.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mania-mobile-0.6.0.apk",
+          "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.6.0/mania-mobile-0.6.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
         "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
