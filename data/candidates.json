@@ -1,16 +1,50 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-30T16:44:14.755122+00:00",
+  "last_updated": "2026-12-01T09:20:34.902616+00:00",
   "candidates": [
     {
-      "title": "st4rwhx/Resident-Evil-4-Native-Port",
-      "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port",
+      "title": "Aprice95/ffxiii-android",
+      "url": "https://github.com/Aprice95/ffxiii-android",
       "source_name": "GitHub: Android ports",
-      "published": "2026-11-30T14:42:02Z",
-      "summary": "Nightjar: native port of Resident Evil 4 (GameCube), built from the game's decompilation. Experimental, Android arm64. Bring your own disc. Topics: android, biohazard-4, cpp, decompilation, game-preservation, gamecube, ios, matching-decompilation, native-port, nightjar, opengles, re4, resident-evil-4, reverse-engineering, source-port",
+      "published": "2026-11-30T20:29:23Z",
+      "summary": "Unofficial native Android port of Final Fantasy XIII (PS3) via static recompilation. Bring your own disc; ships no game code or assets.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-11-30T16:43:57.041906+00:00",
+      "found_at": "2026-12-01T09:20:19.961110+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Plastiquewind/BatmanArkhamCityRecomp",
+      "url": "https://github.com/Plastiquewind/BatmanArkhamCityRecomp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-30T20:34:46Z",
+      "summary": "Native Android ARM64 port of Batman: Arkham City GOTY (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:19.960472+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -31,19 +65,55 @@
       "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: decompil, source-port, port of, native port, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "codepdbh/hotd1-android-evolved",
-      "url": "https://github.com/codepdbh/hotd1-android-evolved",
+      "title": "noxgp/fnaf3_ps_vita",
+      "url": "https://github.com/noxgp/fnaf3_ps_vita",
       "source_name": "GitHub: Android ports",
-      "published": "2026-11-30T16:32:54Z",
-      "summary": "Native Android (ARM64, OpenGL ES 3) port of The House of the Dead based on ReWrithe. Bring your own game files.",
+      "published": "2026-11-30T20:37:54Z",
+      "summary": "Unofficial native PS Vita port of Five Nights at Freddy's 3 (Android 2.0.4). Custom C++ Clickteam Fusion runtime: 60 fps, touch + button controls, subtitles in 11 languages. No game files included – bring your own APK. Topics: fnaf, fnaf3, native-port, ps-vita, psvita, psvita-homebrew, psvita-homerew, psvita-port, vpk",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-11-30T16:43:57.040608+00:00",
+      "found_at": "2026-12-01T09:20:19.959478+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "KB-retro/Mewgatitos",
+      "url": "https://github.com/KB-retro/Mewgatitos",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-01T00:55:04Z",
+      "summary": "Build-it-yourself Android (arm64) port of the PC game Mewgenics via static recompilation - bring your own copy, no game files included",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:19.958259+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -61,22 +131,22 @@
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
       ],
-      "relevance_score": 8,
+      "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "MrDoe/castaway-android",
-      "url": "https://github.com/MrDoe/castaway-android",
+      "title": "rhakka303/Hypdroid",
+      "url": "https://github.com/rhakka303/Hypdroid",
       "source_name": "GitHub: Android ports",
-      "published": "2026-11-30T16:37:40Z",
-      "summary": "Android port of Voxelforge (Castaway game)",
+      "published": "2026-12-01T03:41:32Z",
+      "summary": "Standalone Android port of Hypseus Singe (laserdisc game emulator) with a native game launcher - gamepad-first for the Retroid Pocket gaming handheld, touch-controls for stock Android tablets and phones.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-11-30T16:43:57.040082+00:00",
+      "found_at": "2026-12-01T09:20:19.957567+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -94,6 +164,736 @@
       "build_links": [],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Zorba01/RabbitsGone",
+      "url": "https://github.com/Zorba01/RabbitsGone",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-01T06:08:38Z",
+      "summary": "Rabbits Gone: a native Windows PC port of a Wii game, built by static recompilation. Bring your own disc. Fan project, not affiliated with Ubisoft. Topics: pc-port, rabbids, recompilation, static-recompilation, vulkan, wii, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:13.043968+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "ADHD-TISM/South-Park-Recomp",
+      "url": "https://github.com/ADHD-TISM/South-Park-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-01T06:33:23Z",
+      "summary": "Early work in progress: PC static recompilation of South Park (Nintendo 64, USA). No game data included; bring your own ROM.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:13.043249+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom"
+      ]
+    },
+    {
+      "title": "Nycolazs/ACNHRecomp",
+      "url": "https://github.com/Nycolazs/ACNHRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-01T07:29:02Z",
+      "summary": "Project Dodo (formerly ACNHRecomp): a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation. You need your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:13.042552+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "Jacxpearce/rock-band-blitz-recomp",
+      "url": "https://github.com/Jacxpearce/rock-band-blitz-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-01T08:22:54Z",
+      "summary": "A static recompilation of an XBLA Rock Band game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:13.041886+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Virtastic/OpenTES3",
+      "url": "https://github.com/Virtastic/OpenTES3",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-01T07:02:48Z",
+      "summary": "OpenTES3 (formerly openmw-web): one shared Morrowind world in your browser. The OpenMW engine compiled to WebAssembly, with a server that owns the world. Play the single-player game alone or with friends. Topics: browser-game, cpp, elder-scrolls, emscripten, game-engine, morrowind, multiplayer, openmw, self-hosted, wasm, webassembly, webgl2, webrtc",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:08.467489+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "amberframework/amber_game_kit",
+      "url": "https://github.com/amberframework/amber_game_kit",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-01T05:08:57Z",
+      "summary": "Shared engine for co-op browser games in Crystal and Amber V2: invite by link and QR, saves on the player's device, one input layer with tilt, rules in WebAssembly, and a performance budget checked in CI. Topics: amber, amber-framework, browser-games, co-op, crystal, game-development, mobile-games, multiplayer, performance-budget, wasm, webassembly, webrtc, websocket",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:08.465306+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "ranfysvalle02/m-dash",
+      "url": "https://github.com/ranfysvalle02/m-dash",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-01T06:06:51Z",
+      "summary": "Player two has entered the game. Live multiplayer on the MongoDB you already run: one Rust binary for rooms, WASM referees, leaderboards, chat & presence over interest-filtered change streams. No Redis. One-tag embed, Creator Studio, vibe-coded games. Topics: axum, browser-games, change-streams, docker, game-backend, gamedev, gemini, leaderboard, mongodb, multiplayer, multiplayer-game-server, realtime, rust, self-hosted, tokio, vibe-coding, wasmtime, webassembly, websocket",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-01T09:20:08.463327+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "st4rwhx/Resident-Evil-4-Native-Port",
+      "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-30T14:42:02Z",
+      "summary": "Nightjar: native port of Resident Evil 4 (GameCube), built from the game's decompilation. Experimental, Android arm64. Bring your own disc. Topics: android, biohazard-4, cpp, decompilation, game-preservation, gamecube, ios, matching-decompilation, native-port, nightjar, opengles, re4, resident-evil-4, reverse-engineering, source-port",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T16:43:57.041906+00:00",
+      "check": {
+        "checked_at": "2026-12-01T09:20:23.846512+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Nightjar: native port of Resident Evil 4 (GameCube), built from the game's decompilation. Experimental, Android arm64. Bring your own disc.",
+        "latest_release_url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261201-2",
+        "latest_release_name": "Nightjar native nightly 2026-12-01 #2 (Android arm64 + arm32, Windows x64 preview, pre-release)",
+        "release_assets": [
+          {
+            "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Android-arm32.apk",
+            "size": 25696864
+          },
+          {
+            "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Android-arm64.apk",
+            "size": 28584540
+          },
+          {
+            "name": "Nightjar-Native-Nightly-Windows-x64.zip",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Windows-x64.zip",
+            "size": 10161020
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/SHA256SUMS.txt",
+            "size": 322
+          }
+        ],
+        "releases": [
+          {
+            "name": "Nightjar native nightly 2026-12-01 #2 (Android arm64 + arm32, Windows x64 preview, pre-release)",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261201-2",
+            "published_at": "2026-12-01T09:18:34Z",
+            "assets": [
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Android-arm32.apk",
+                "size": 25696864
+              },
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Android-arm64.apk",
+                "size": 28584540
+              },
+              {
+                "name": "Nightjar-Native-Nightly-Windows-x64.zip",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Windows-x64.zip",
+                "size": 10161020
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/SHA256SUMS.txt",
+                "size": 322
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Nightjar native nightly 2026-12-01 (Android arm64 + arm32, pre-release)",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261201",
+            "published_at": "2026-11-30T23:08:10Z",
+            "assets": [
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201/Nightjar-Native-Nightly-Android-arm32.apk",
+                "size": 25696864
+              },
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201/Nightjar-Native-Nightly-Android-arm64.apk",
+                "size": 28584540
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201/SHA256SUMS.txt",
+                "size": 216
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Nightjar native nightly 2026-11-30, update 3 (Android arm64 + arm32, pre-release)",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261130-3",
+            "published_at": "2026-11-30T19:19:02Z",
+            "assets": [
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-3/Nightjar-Native-Nightly-Android-arm32.apk",
+                "size": 25696864
+              },
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-3/Nightjar-Native-Nightly-Android-arm64.apk",
+                "size": 28584540
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-3/SHA256SUMS.txt",
+                "size": 216
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Nightjar native nightly 2026-11-30, update 2 (Android arm64 + arm32, pre-release)",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261130-2",
+            "published_at": "2026-11-30T14:41:06Z",
+            "assets": [
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-2/Nightjar-Native-Nightly-Android-arm32.apk",
+                "size": 25684576
+              },
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-2/Nightjar-Native-Nightly-Android-arm64.apk",
+                "size": 28572252
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-2/SHA256SUMS.txt",
+                "size": 216
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Nightjar native nightly 2026-11-30 (Android arm64, pre-release)",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261130",
+            "published_at": "2026-11-30T09:21:20Z",
+            "assets": [
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130/Nightjar-Native-Nightly-Android-arm64.apk",
+                "size": 28568156
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130/SHA256SUMS.txt",
+                "size": 108
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Nightjar native nightly 2026-11-28 update 5 (temp workaround)",
+            "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly",
+            "published_at": "2026-11-20T02:55:11Z",
+            "assets": [
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/Nightjar-Native-Nightly-Android-arm32.apk",
+                "size": 25524832
+              },
+              {
+                "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/Nightjar-Native-Nightly-Android-arm64.apk",
+                "size": 28277340
+              },
+              {
+                "name": "Nightjar-Native-Nightly-iOS.ipa",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/Nightjar-Native-Nightly-iOS.ipa",
+                "size": 12091405
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/SHA256SUMS.txt",
+                "size": 216
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Android-arm32.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Windows-x64.zip",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/Nightjar-Native-Nightly-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201-2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201/Nightjar-Native-Nightly-Android-arm32.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201/Nightjar-Native-Nightly-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261201/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-3/Nightjar-Native-Nightly-Android-arm32.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-3/Nightjar-Native-Nightly-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-3/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-2/Nightjar-Native-Nightly-Android-arm32.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-2/Nightjar-Native-Nightly-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130-2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130/Nightjar-Native-Nightly-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly-20261130/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm32.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/Nightjar-Native-Nightly-Android-arm32.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-Android-arm64.apk",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/Nightjar-Native-Nightly-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Nightjar-Native-Nightly-iOS.ipa",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/Nightjar-Native-Nightly-iOS.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/download/nightly/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, source-port, port of, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "codepdbh/hotd1-android-evolved",
+      "url": "https://github.com/codepdbh/hotd1-android-evolved",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-30T16:32:54Z",
+      "summary": "Native Android (ARM64, OpenGL ES 3) port of The House of the Dead based on ReWrithe. Bring your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T16:43:57.040608+00:00",
+      "check": {
+        "checked_at": "2026-12-01T09:20:25.207198+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android (ARM64, OpenGL ES 3) port of The House of the Dead based on ReWrithe. Bring your own game files.",
+        "latest_release_url": "https://github.com/codepdbh/hotd1-android-evolved/releases/tag/v0.1",
+        "latest_release_name": "v0.1 — The House of the Dead Android Evolved",
+        "release_assets": [
+          {
+            "name": "HOTD1-Android-Evolved-v0.1-arm64.apk",
+            "url": "https://github.com/codepdbh/hotd1-android-evolved/releases/download/v0.1/HOTD1-Android-Evolved-v0.1-arm64.apk",
+            "size": 40705794
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1 — The House of the Dead Android Evolved",
+            "url": "https://github.com/codepdbh/hotd1-android-evolved/releases/tag/v0.1",
+            "published_at": "2026-11-30T16:32:54Z",
+            "assets": [
+              {
+                "name": "HOTD1-Android-Evolved-v0.1-arm64.apk",
+                "url": "https://github.com/codepdbh/hotd1-android-evolved/releases/download/v0.1/HOTD1-Android-Evolved-v0.1-arm64.apk",
+                "size": 40705794
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "HOTD1-Android-Evolved-v0.1-arm64.apk",
+          "url": "https://github.com/codepdbh/hotd1-android-evolved/releases/download/v0.1/HOTD1-Android-Evolved-v0.1-arm64.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "MrDoe/castaway-android",
+      "url": "https://github.com/MrDoe/castaway-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-11-30T16:37:40Z",
+      "summary": "Android port of Voxelforge (Castaway game)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-11-30T16:43:57.040082+00:00",
+      "check": {
+        "checked_at": "2026-12-01T09:20:26.590536+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "feature/android-port",
+        "description": "Android port of Voxelforge (Castaway game)",
+        "latest_release_url": "https://github.com/MrDoe/castaway-android/releases/tag/v1.0",
+        "latest_release_name": "Castaway Android v1.0",
+        "release_assets": [
+          {
+            "name": "castaway-arm64-v8a.apk",
+            "url": "https://github.com/MrDoe/castaway-android/releases/download/v1.0/castaway-arm64-v8a.apk",
+            "size": 114873969
+          },
+          {
+            "name": "castaway-x86_64.apk",
+            "url": "https://github.com/MrDoe/castaway-android/releases/download/v1.0/castaway-x86_64.apk",
+            "size": 115025518
+          }
+        ],
+        "releases": [
+          {
+            "name": "Castaway Android v1.0",
+            "url": "https://github.com/MrDoe/castaway-android/releases/tag/v1.0",
+            "published_at": "2026-11-30T19:16:33Z",
+            "assets": [
+              {
+                "name": "castaway-arm64-v8a.apk",
+                "url": "https://github.com/MrDoe/castaway-android/releases/download/v1.0/castaway-arm64-v8a.apk",
+                "size": 114873969
+              },
+              {
+                "name": "castaway-x86_64.apk",
+                "url": "https://github.com/MrDoe/castaway-android/releases/download/v1.0/castaway-x86_64.apk",
+                "size": 115025518
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port",
+          "arm64-v8a"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "castaway-arm64-v8a.apk",
+          "url": "https://github.com/MrDoe/castaway-android/releases/download/v1.0/castaway-arm64-v8a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "castaway-x86_64.apk",
+          "url": "https://github.com/MrDoe/castaway-android/releases/download/v1.0/castaway-x86_64.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -111,7 +911,67 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-30T16:43:57.039213+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-01T09:20:27.983932+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Offline cheat menu, render/frame-rate profiles and Turnip HAL support for the Android port of Assassin's Creed IV: Black Flag — build-it-yourself patch kit (no game files)",
+        "latest_release_url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/tag/v1.3.0",
+        "latest_release_name": "v1.3.0 — Crash-proof permanent cheats & upgraded Port Menu UI",
+        "release_assets": [
+          {
+            "name": "AC4-BlackFlag-mod-signed.apk",
+            "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/download/v1.3.0/AC4-BlackFlag-mod-signed.apk",
+            "size": 412002993
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.3.0 — Crash-proof permanent cheats & upgraded Port Menu UI",
+            "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/tag/v1.3.0",
+            "published_at": "2026-12-01T07:51:36Z",
+            "assets": [
+              {
+                "name": "AC4-BlackFlag-mod-signed.apk",
+                "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/download/v1.3.0/AC4-BlackFlag-mod-signed.apk",
+                "size": 412002993
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.2.0 — Cheat arming fix, value config, premium menu, Adreno 710 GPU rows",
+            "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/tag/v1.2.0",
+            "published_at": "2026-12-01T06:19:27Z",
+            "assets": [
+              {
+                "name": "AC4-BlackFlag-mod-signed.apk",
+                "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/download/v1.2.0/AC4-BlackFlag-mod-signed.apk",
+                "size": 412011185
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.0 — Offline cheat menu & performance profiles",
+            "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/tag/v1.0.0",
+            "published_at": "2026-11-30T12:40:42Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -125,9 +985,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "AC4-BlackFlag-mod-signed.apk",
+          "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/download/v1.3.0/AC4-BlackFlag-mod-signed.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "AC4-BlackFlag-mod-signed.apk",
+          "url": "https://github.com/waqira8766/ac4-blackflag-android-mod/releases/download/v1.2.0/AC4-BlackFlag-mod-signed.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -145,7 +1017,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-30T16:43:54.641483+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-01T09:20:29.368752+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "C++20/SDL3 port of the visual novel «Взаперти» (Locked): native macOS, Windows and Linux builds, no Unity",
+        "latest_release_url": "https://github.com/redmoongames/Locked-VN-2027/releases/tag/v0.1.0-pixel-mansion",
+        "latest_release_name": "Взаперти — пиксельный особняк",
+        "release_assets": [
+          {
+            "name": "Locked-Pixel-Mansion-macOS-universal.zip",
+            "url": "https://github.com/redmoongames/Locked-VN-2027/releases/download/v0.1.0-pixel-mansion/Locked-Pixel-Mansion-macOS-universal.zip",
+            "size": 133674728
+          }
+        ],
+        "releases": [
+          {
+            "name": "Взаперти — пиксельный особняк",
+            "url": "https://github.com/redmoongames/Locked-VN-2027/releases/tag/v0.1.0-pixel-mansion",
+            "published_at": "2026-11-30T23:39:32Z",
+            "assets": [
+              {
+                "name": "Locked-Pixel-Mansion-macOS-universal.zip",
+                "url": "https://github.com/redmoongames/Locked-VN-2027/releases/download/v0.1.0-pixel-mansion/Locked-Pixel-Mansion-macOS-universal.zip",
+                "size": 133674728
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -160,9 +1070,16 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Locked-Pixel-Mansion-macOS-universal.zip",
+          "url": "https://github.com/redmoongames/Locked-VN-2027/releases/download/v0.1.0-pixel-mansion/Locked-Pixel-Mansion-macOS-universal.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -180,7 +1097,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-30T16:43:49.971163+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-01T09:20:30.738999+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of KISS Psycho Circus: The Nightmare Child (LithTech 2, 2000) to native C on pcrecomp's native32 runtime. Bring your own game.",
+        "latest_release_url": "https://github.com/sp00nznet/kiss-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "v0.1.0",
+        "release_assets": [
+          {
+            "name": "KISS-Recomp-Installer-windows-x64.exe",
+            "url": "https://github.com/sp00nznet/kiss-recomp/releases/download/v0.1.0/KISS-Recomp-Installer-windows-x64.exe",
+            "size": 19239424
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/sp00nznet/kiss-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 104
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/sp00nznet/kiss-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-11-21T02:57:25Z",
+            "assets": [
+              {
+                "name": "KISS-Recomp-Installer-windows-x64.exe",
+                "url": "https://github.com/sp00nznet/kiss-recomp/releases/download/v0.1.0/KISS-Recomp-Installer-windows-x64.exe",
+                "size": 19239424
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/sp00nznet/kiss-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 104
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -193,9 +1158,21 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "KISS-Recomp-Installer-windows-x64.exe",
+          "url": "https://github.com/sp00nznet/kiss-recomp/releases/download/v0.1.0/KISS-Recomp-Installer-windows-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/sp00nznet/kiss-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -213,7 +1190,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-30T16:43:49.970436+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-01T09:20:32.140927+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A native 3DS port of God of War (PS2) via static recompilation. Bring your own copy; no game data included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
@@ -244,7 +1238,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-11-30T16:43:49.969820+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-01T09:20:33.511696+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Battlefield 3 (Xbox 360) running natively on iPhone: static recompilation + Vulkan/Metal. No game files.",
+        "latest_release_url": "https://github.com/LoveRecompWithAI/bf3-pocket/releases/tag/v0.1.0",
+        "latest_release_name": "BF3 Pocket v0.1.0 (experimental)",
+        "release_assets": [
+          {
+            "name": "BF3Pocket-v0.1.0-unsigned.ipa",
+            "url": "https://github.com/LoveRecompWithAI/bf3-pocket/releases/download/v0.1.0/BF3Pocket-v0.1.0-unsigned.ipa",
+            "size": 35631738
+          }
+        ],
+        "releases": [
+          {
+            "name": "BF3 Pocket v0.1.0 (experimental)",
+            "url": "https://github.com/LoveRecompWithAI/bf3-pocket/releases/tag/v0.1.0",
+            "published_at": "2026-11-30T14:06:09Z",
+            "assets": [
+              {
+                "name": "BF3Pocket-v0.1.0-unsigned.ipa",
+                "url": "https://github.com/LoveRecompWithAI/bf3-pocket/releases/download/v0.1.0/BF3Pocket-v0.1.0-unsigned.ipa",
+                "size": 35631738
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -253,8 +1285,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "BF3Pocket-v0.1.0-unsigned.ipa",
+          "url": "https://github.com/LoveRecompWithAI/bf3-pocket/releases/download/v0.1.0/BF3Pocket-v0.1.0-unsigned.ipa",
+          "type": "ios_package"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
