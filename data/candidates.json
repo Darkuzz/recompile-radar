@@ -1,16 +1,52 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-02T10:36:54.337412+00:00",
+  "last_updated": "2026-12-03T14:55:11.411198+00:00",
   "candidates": [
     {
-      "title": "yassinsolim/waw-recomp",
-      "url": "https://github.com/yassinsolim/waw-recomp",
+      "title": "tcsenpai/CozyRecomp",
+      "url": "https://github.com/tcsenpai/CozyRecomp",
       "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-01T21:14:17Z",
-      "summary": "Call of Duty: World at War natively on Android (ARM64), statically recompiled from your own Xbox 360 disc. No game files included. Topics: android, arm64, ayn-thor, call-of-duty, game-port, native-port, recompilation, retro-handheld, retroid, static-recompilation, vulkan, world-at-war, xbox-360, xenonrecomp",
+      "published": "2026-12-02T17:07:52Z",
+      "summary": "Static recompilation of Cozy Grove (Nintendo Switch) for Android. Fan project, no game files included.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-02T10:36:40.515920+00:00",
+      "found_at": "2026-12-03T14:54:57.505146+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "DiegoLeo-commits/shinobi-storm-revolution",
+      "url": "https://github.com/DiegoLeo-commits/shinobi-storm-revolution",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-03T04:49:03Z",
+      "summary": "Fan recompilation-mod project for Naruto Shippuden: Ultimate Ninja Storm Revolution. Bring your own game. Spanish translation, asset tooling, Android and netplay experiments.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:57.504249+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -36,6 +72,843 @@
       ]
     },
     {
+      "title": "zwaetschge/no-im-not-a-human-android",
+      "url": "https://github.com/zwaetschge/no-im-not-a-human-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-02T23:38:58Z",
+      "summary": "Clean-room Android (arm64-v8a) Lazy JIT & static recompilation port of No, I'm not a Human (Unity 6000.3 IL2CPP, DXVK Native, SDL3) — Bring Your Own Game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:55.509769+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "arm64-v8a"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "GUPRON98/MidnightPool2-Android",
+      "url": "https://github.com/GUPRON98/MidnightPool2-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-03T11:15:15Z",
+      "summary": "Native Android port of Midnight Pool 2 (Nokia E6-00 640x480) with direct touch, fullscreen mode, and in-game cheat engine",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:55.505852+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "leopard-gecko/rogue_clone_ii_j_1.3",
+      "url": "https://github.com/leopard-gecko/rogue_clone_ii_j_1.3",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-03T08:54:18Z",
+      "summary": "A UTF-8 port of Rogue Clone II Japanese Edition 1.3 for macOS, Linux and Windows. Topics: game, mac, macos, rogue, roguelike, roguelike-game, rpg, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:53.214203+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "erdo100/pooltool_RUST",
+      "url": "https://github.com/erdo100/pooltool_RUST",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-03T09:06:56Z",
+      "summary": "1:1 Rust port of pooltool (ekiefl/pooltool): billiards physics, simulation, rules and the 3D game, for Windows, Linux and macOS",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:53.213346+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "Adriansyah101/FastFive-PC-Port",
+      "url": "https://github.com/Adriansyah101/FastFive-PC-Port",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-03T09:26:56Z",
+      "summary": "Unofficial PC port of Fast Five (Mac version) for x86 PCs, with fixes and optional enhancements. Requires your own copy of the game. Topics: fast-five, fastfive, game-port, gameloft, linux, loader, mach-o, opengl, pc-port, pc-ports, pcport, sdl3, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:53.212314+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "BockwurstWilly/HolidayIsland-SourcePort",
+      "url": "https://github.com/BockwurstWilly/HolidayIsland-SourcePort",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-03T14:07:30Z",
+      "summary": "Unofficial source port of Holiday Island (1996) for Windows 10/11 – requires the original game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:51.032112+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, windows"
+      ]
+    },
+    {
+      "title": "conongnang/totk-sw2-recomp",
+      "url": "https://github.com/conongnang/totk-sw2-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T12:54:30Z",
+      "summary": "Static recompilation of The Legend of Zelda: Tears of the Kingdom Switch 2 Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.688466+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "kelvynzucco/majistic-nx",
+      "url": "https://github.com/kelvynzucco/majistic-nx",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T14:18:38Z",
+      "summary": "Lean, performance-first Nintendo Switch port of Majin and the Forsaken Kingdom (Xbox 360) via ReXGlue static recompilation and reNut/deko3d, targeting stable 30 FPS at stock clocks. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.687508+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch",
+          "switch port"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "jeremybris/JadeEmpire-Recompiled",
+      "url": "https://github.com/jeremybris/JadeEmpire-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T13:07:12Z",
+      "summary": "Unofficial native Windows port of Jade Empire (original Xbox) by static recompilation. Installer builds it from your own disc image; no game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.686559+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "red-asphalt/red-asphalt-recomp",
+      "url": "https://github.com/red-asphalt/red-asphalt-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T13:10:20Z",
+      "summary": "Native PC port of Red Asphalt (PS1, 1997, SLUS-00282) via static recompilation with PSXRecomp. It runs alongside a matching decompilation, and ported functions are checked against the original code. Includes a Modernized profile with widescreen and texture filtering. No game data included; bring your own disc. Topics: decompilation, game-preservation, native-port, pc-port, playstation, ps1, psx, psxrecomp, recomp, recompilation, red-asphalt, reverse-engineering, static-recompilation, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.685227+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "ILFforever/YW4Recomp-Android",
+      "url": "https://github.com/ILFforever/YW4Recomp-Android",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T13:18:23Z",
+      "summary": "Work toward running YW4 Recomp (Yo-kai Watch 4++ static recompilation) on Android phones and handhelds. Device test app first. Bring your own dump: no game files or keys included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.683846+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Buyukcaglar/NFS3",
+      "url": "https://github.com/Buyukcaglar/NFS3",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T13:47:17Z",
+      "summary": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.682977+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "toniisound/doa5u-nx",
+      "url": "https://github.com/toniisound/doa5u-nx",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T13:59:19Z",
+      "summary": "Native Nintendo Switch port of Dead or Alive 5 Ultimate (Xbox 360) via ReXGlue static recompilation and the Renut renderer. No game data included — you need your own legally dumped copy.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.681988+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch",
+          "switch port"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Petexy/Golden-Fist-Launcher",
+      "url": "https://github.com/Petexy/Golden-Fist-Launcher",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-03T14:12:22Z",
+      "summary": "Native port of Tekken Tag Tournament 2 Wii U Edition by static recompilation with the possibility to add new characters and mod the game easily. No files included. Topics: mod, port, static-recomp, static-recompilation, tekken, tekken-7, tekken-8, tekken7, tekken8, tekkentag",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:48.680769+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "delacannon/phaser-diorama",
+      "url": "https://github.com/delacannon/phaser-diorama",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-02T21:42:42Z",
+      "summary": "Phaser 4 plugin that shows tile based 2D worlds in real 3D: 2D game logic, 3D view. FPS, dungeon crawlers, racers, platformers, RPGs. TypeScript port of TwoPointFive with ramps, diagonal walls and dynamic lights. Topics: 2-5d, 3d, dungeon-crawler, fps, game-development, game-engine, gamedev, html5-game, impactjs, phaser, phaser-plugin, phaser3d, phaser4, pixel-art, raycaster, retro, tilemap, twopointfive, typescript, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:46.541598+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webgl",
+          "html5"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webgl, html5"
+      ]
+    },
+    {
+      "title": "jekooo2814/port-browser-anything",
+      "url": "https://github.com/jekooo2814/port-browser-anything",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-03T09:29:12Z",
+      "summary": "Bring any game or app to the web browser with your AI agent: engine detection, 24 porting recipes, checks, wrap, serve and deploy. For people with zero coding experience. Topics: ai-agent, browser-games, claude-code, emscripten, game-porting, godot, html5, pygame, skill, unity, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:43.766194+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "html5"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, html5",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "ahmet-gedik/kelimen",
+      "url": "https://github.com/ahmet-gedik/kelimen",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-10-08T16:23:12Z",
+      "summary": "kelimen (YourWord) — Turkish daily word game, play in browser, offline, no ads | Türkçe günlük kelime oyunu — tarayıcıda oyna, çevrimdışı Topics: daily-game, html-game, kelime, no-ads, offline, single-file, turkish-game, word-game, wordle",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:41.428517+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "zeropa555-cloud/Muhtar-Bey-Mahalle-Postas-",
+      "url": "https://github.com/zeropa555-cloud/Muhtar-Bey-Mahalle-Postas-",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-03T09:33:40Z",
+      "summary": "Cozy top-down delivery game in an old Istanbul neighbourhood · Eski bir İstanbul mahallesinde kurye oyunu. Deliver parcels before time runs out, answer the neighbours, upgrade your scooter. Solo project · Unity 6 · C# · 11 languages · Windows & WebGL (play in browser) Topics: 2d-game, csharp, indie-game, localization, top-down, unity, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:41.425128+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser, webgl, windows",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "richardzhou77-byte/ai-agent-lab",
+      "url": "https://github.com/richardzhou77-byte/ai-agent-lab",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-03T13:08:52Z",
+      "summary": "AI Agent Lab - 智能体研发 game site (play in browser + Windows download)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:41.423730+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser, windows",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "NostalgiaRealm/Zoeken-naar-Robot-Spot",
+      "url": "https://github.com/NostalgiaRealm/Zoeken-naar-Robot-Spot",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-03T14:03:25Z",
+      "summary": "Browser port of Zoeken naar Robot Spot (1996), the Dutch Math Blaster Episode I: the original Windows 3.1 programs (game, Sommenmaker, Uitslagen) recompiled from 16-bit x86 to WebAssembly on a JavaScript Win16 host, running the original data. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-03T14:54:38.446965+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, browser port, port of, reverse engineering",
+        "Есть игровые/платформенные признаки: game, webassembly, windows"
+      ]
+    },
+    {
+      "title": "yassinsolim/waw-recomp",
+      "url": "https://github.com/yassinsolim/waw-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-01T21:14:17Z",
+      "summary": "Call of Duty: World at War natively on Android (ARM64), statically recompiled from your own Xbox 360 disc. No game files included. Topics: android, arm64, ayn-thor, call-of-duty, game-port, native-port, recompilation, retro-handheld, retroid, static-recompilation, vulkan, world-at-war, xbox-360, xenonrecomp",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-02T10:36:40.515920+00:00",
+      "check": {
+        "checked_at": "2026-12-03T14:54:59.496492+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty: World at War natively on Android (ARM64), statically recompiled from your own Xbox 360 disc. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/waw-recomp/releases/tag/v0.1.2",
+        "latest_release_name": "Call of Duty: World at War for Android v0.1.2",
+        "release_assets": [
+          {
+            "name": "waw-recomp-v0.1.2-game-abi.txt",
+            "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.2/waw-recomp-v0.1.2-game-abi.txt",
+            "size": 38
+          },
+          {
+            "name": "waw-recomp-v0.1.2.apk",
+            "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.2/waw-recomp-v0.1.2.apk",
+            "size": 14418336
+          }
+        ],
+        "releases": [
+          {
+            "name": "Call of Duty: World at War for Android v0.1.2",
+            "url": "https://github.com/yassinsolim/waw-recomp/releases/tag/v0.1.2",
+            "published_at": "2026-12-01T21:53:21Z",
+            "assets": [
+              {
+                "name": "waw-recomp-v0.1.2-game-abi.txt",
+                "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.2/waw-recomp-v0.1.2-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "waw-recomp-v0.1.2.apk",
+                "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.2/waw-recomp-v0.1.2.apk",
+                "size": 14418336
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: World at War for Android v0.1.1",
+            "url": "https://github.com/yassinsolim/waw-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-11-30T21:14:50Z",
+            "assets": [
+              {
+                "name": "waw-recomp-v0.1.1-game-abi.txt",
+                "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.1/waw-recomp-v0.1.1-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "waw-recomp-v0.1.1.apk",
+                "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.1/waw-recomp-v0.1.1.apk",
+                "size": 14399808
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: World at War for Android v0.1.0",
+            "url": "https://github.com/yassinsolim/waw-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-11-29T19:14:47Z",
+            "assets": [
+              {
+                "name": "waw-recomp-v0.1.0-game-abi.txt",
+                "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.0/waw-recomp-v0.1.0-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "waw-recomp-v0.1.0.apk",
+                "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.0/waw-recomp-v0.1.0.apk",
+                "size": 14267504
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "waw-recomp-v0.1.2-game-abi.txt",
+          "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.2/waw-recomp-v0.1.2-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "waw-recomp-v0.1.2.apk",
+          "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.2/waw-recomp-v0.1.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "waw-recomp-v0.1.1-game-abi.txt",
+          "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.1/waw-recomp-v0.1.1-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "waw-recomp-v0.1.1.apk",
+          "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.1/waw-recomp-v0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "waw-recomp-v0.1.0-game-abi.txt",
+          "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.0/waw-recomp-v0.1.0-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "waw-recomp-v0.1.0.apk",
+          "url": "https://github.com/yassinsolim/waw-recomp/releases/download/v0.1.0/waw-recomp-v0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
       "title": "codepdbh/hotd3-android-evolved",
       "url": "https://github.com/codepdbh/hotd3-android-evolved",
       "source_name": "GitHub: Android recompilation",
@@ -44,7 +917,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-02T10:36:40.514872+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-03T14:55:00.989232+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "The House of the Dead III (PC) for Android ARM64 by static recompilation with PCRecomp. Work in progress; bring your own game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -77,7 +967,93 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-02T10:36:40.513826+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-03T14:55:02.397440+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty: Black Ops natively on Android (ARM64), statically recompiled from your own Xbox 360 disc. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/bo1-recomp/releases/tag/v0.1.2",
+        "latest_release_name": "Call of Duty: Black Ops for Android v0.1.2",
+        "release_assets": [
+          {
+            "name": "bo1-recomp-v0.1.2-game-abi.txt",
+            "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.2/bo1-recomp-v0.1.2-game-abi.txt",
+            "size": 38
+          },
+          {
+            "name": "bo1-recomp-v0.1.2.apk",
+            "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.2/bo1-recomp-v0.1.2.apk",
+            "size": 14408811
+          }
+        ],
+        "releases": [
+          {
+            "name": "Call of Duty: Black Ops for Android v0.1.2",
+            "url": "https://github.com/yassinsolim/bo1-recomp/releases/tag/v0.1.2",
+            "published_at": "2026-12-01T22:38:14Z",
+            "assets": [
+              {
+                "name": "bo1-recomp-v0.1.2-game-abi.txt",
+                "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.2/bo1-recomp-v0.1.2-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "bo1-recomp-v0.1.2.apk",
+                "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.2/bo1-recomp-v0.1.2.apk",
+                "size": 14408811
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Black Ops for Android v0.1.1",
+            "url": "https://github.com/yassinsolim/bo1-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-11-30T21:14:53Z",
+            "assets": [
+              {
+                "name": "bo1-recomp-v0.1.1-game-abi.txt",
+                "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.1/bo1-recomp-v0.1.1-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "bo1-recomp-v0.1.1.apk",
+                "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.1/bo1-recomp-v0.1.1.apk",
+                "size": 14391543
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Black Ops for Android v0.1.0",
+            "url": "https://github.com/yassinsolim/bo1-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-11-29T19:46:35Z",
+            "assets": [
+              {
+                "name": "bo1-recomp-v0.1.0-game-abi.txt",
+                "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.0/bo1-recomp-v0.1.0-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "bo1-recomp-v0.1.0.apk",
+                "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.0/bo1-recomp-v0.1.0.apk",
+                "size": 14260171
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -90,9 +1066,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "bo1-recomp-v0.1.2-game-abi.txt",
+          "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.2/bo1-recomp-v0.1.2-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "bo1-recomp-v0.1.2.apk",
+          "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.2/bo1-recomp-v0.1.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "bo1-recomp-v0.1.1-game-abi.txt",
+          "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.1/bo1-recomp-v0.1.1-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "bo1-recomp-v0.1.1.apk",
+          "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.1/bo1-recomp-v0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "bo1-recomp-v0.1.0-game-abi.txt",
+          "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.0/bo1-recomp-v0.1.0-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "bo1-recomp-v0.1.0.apk",
+          "url": "https://github.com/yassinsolim/bo1-recomp/releases/download/v0.1.0/bo1-recomp-v0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -110,7 +1118,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-02T10:36:40.512557+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-03T14:55:03.905467+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty: Ghosts natively on Android (ARM64), statically recompiled from your own Xbox 360 discs. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/ghosts-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "Call of Duty: Ghosts for Android v0.1.0",
+        "release_assets": [
+          {
+            "name": "ghosts-recomp-v0.1.0-game-abi.txt",
+            "url": "https://github.com/yassinsolim/ghosts-recomp/releases/download/v0.1.0/ghosts-recomp-v0.1.0-game-abi.txt",
+            "size": 42
+          },
+          {
+            "name": "ghosts-recomp-v0.1.0.apk",
+            "url": "https://github.com/yassinsolim/ghosts-recomp/releases/download/v0.1.0/ghosts-recomp-v0.1.0.apk",
+            "size": 14477707
+          }
+        ],
+        "releases": [
+          {
+            "name": "Call of Duty: Ghosts for Android v0.1.0",
+            "url": "https://github.com/yassinsolim/ghosts-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-01T23:50:43Z",
+            "assets": [
+              {
+                "name": "ghosts-recomp-v0.1.0-game-abi.txt",
+                "url": "https://github.com/yassinsolim/ghosts-recomp/releases/download/v0.1.0/ghosts-recomp-v0.1.0-game-abi.txt",
+                "size": 42
+              },
+              {
+                "name": "ghosts-recomp-v0.1.0.apk",
+                "url": "https://github.com/yassinsolim/ghosts-recomp/releases/download/v0.1.0/ghosts-recomp-v0.1.0.apk",
+                "size": 14477707
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -123,9 +1179,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ghosts-recomp-v0.1.0-game-abi.txt",
+          "url": "https://github.com/yassinsolim/ghosts-recomp/releases/download/v0.1.0/ghosts-recomp-v0.1.0-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "ghosts-recomp-v0.1.0.apk",
+          "url": "https://github.com/yassinsolim/ghosts-recomp/releases/download/v0.1.0/ghosts-recomp-v0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -143,7 +1211,112 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-02T10:36:40.511202+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-03T14:55:05.455774+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Call of Duty: Black Ops III (2015) natively on Android, recompiled from your own Xbox 360 disc. Multiplayer and Zombies in one auto-updating app. No game files included.",
+        "latest_release_url": "https://github.com/yassinsolim/bo3-recomp/releases/tag/v0.1.3",
+        "latest_release_name": "Call of Duty: Black Ops III for Android v0.1.3",
+        "release_assets": [
+          {
+            "name": "bo3-recomp-v0.1.3-game-abi.txt",
+            "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.3/bo3-recomp-v0.1.3-game-abi.txt",
+            "size": 38
+          },
+          {
+            "name": "bo3-recomp-v0.1.3.apk",
+            "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.3/bo3-recomp-v0.1.3.apk",
+            "size": 14460643
+          }
+        ],
+        "releases": [
+          {
+            "name": "Call of Duty: Black Ops III for Android v0.1.3",
+            "url": "https://github.com/yassinsolim/bo3-recomp/releases/tag/v0.1.3",
+            "published_at": "2026-12-01T16:00:46Z",
+            "assets": [
+              {
+                "name": "bo3-recomp-v0.1.3-game-abi.txt",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.3/bo3-recomp-v0.1.3-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "bo3-recomp-v0.1.3.apk",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.3/bo3-recomp-v0.1.3.apk",
+                "size": 14460643
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Black Ops III for Android v0.1.2",
+            "url": "https://github.com/yassinsolim/bo3-recomp/releases/tag/v0.1.2",
+            "published_at": "2026-11-30T21:14:48Z",
+            "assets": [
+              {
+                "name": "bo3-recomp-v0.1.2-game-abi.txt",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.2/bo3-recomp-v0.1.2-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "bo3-recomp-v0.1.2.apk",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.2/bo3-recomp-v0.1.2.apk",
+                "size": 14447575
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Black Ops III for Android v0.1.1",
+            "url": "https://github.com/yassinsolim/bo3-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-11-29T18:53:45Z",
+            "assets": [
+              {
+                "name": "bo3-recomp-v0.1.1-game-abi.txt",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.1/bo3-recomp-v0.1.1-game-abi.txt",
+                "size": 38
+              },
+              {
+                "name": "bo3-recomp-v0.1.1.apk",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.1/bo3-recomp-v0.1.1.apk",
+                "size": 14299619
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Call of Duty: Black Ops III for Android v0.1.0",
+            "url": "https://github.com/yassinsolim/bo3-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-11-27T19:44:32Z",
+            "assets": [
+              {
+                "name": "bo3-recomp-v0.1.0-game-abi.txt",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.0/bo3-recomp-v0.1.0-game-abi.txt",
+                "size": 36
+              },
+              {
+                "name": "bo3-recomp-v0.1.0.apk",
+                "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.0/bo3-recomp-v0.1.0.apk",
+                "size": 7124045
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -156,9 +1329,51 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "bo3-recomp-v0.1.3-game-abi.txt",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.3/bo3-recomp-v0.1.3-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "bo3-recomp-v0.1.3.apk",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.3/bo3-recomp-v0.1.3.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "bo3-recomp-v0.1.2-game-abi.txt",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.2/bo3-recomp-v0.1.2-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "bo3-recomp-v0.1.2.apk",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.2/bo3-recomp-v0.1.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "bo3-recomp-v0.1.1-game-abi.txt",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.1/bo3-recomp-v0.1.1-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "bo3-recomp-v0.1.1.apk",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.1/bo3-recomp-v0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "bo3-recomp-v0.1.0-game-abi.txt",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.0/bo3-recomp-v0.1.0-game-abi.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "bo3-recomp-v0.1.0.apk",
+          "url": "https://github.com/yassinsolim/bo3-recomp/releases/download/v0.1.0/bo3-recomp-v0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -176,7 +1391,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-02T10:36:38.447143+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-03T14:55:07.016186+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation port of Tanktics (1999) to macOS and Android. No game code or data included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -209,7 +1441,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-02T10:36:38.446260+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-03T14:55:08.433201+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Fork of Banana Native (Android port of nxnative): FSR 3 upscaling, frame generation and display refresh rate work. Runs only your own game dumps.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -243,7 +1492,85 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-02T10:36:38.445440+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-03T14:55:09.928817+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Prey (2017) Android ARM64 static recompilation port. Base game; Mooncrash support planned.",
+        "latest_release_url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/tag/v0.1-dev",
+        "latest_release_name": "Prey for Android ARM64 — 0.1-dev",
+        "release_assets": [
+          {
+            "name": "prey-0.1-dev-0bdd64c4.apk",
+            "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-0bdd64c4.apk",
+            "size": 158662148
+          },
+          {
+            "name": "prey-0.1-dev-0bdd64c4.apk.sha256",
+            "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-0bdd64c4.apk.sha256",
+            "size": 93
+          },
+          {
+            "name": "prey-0.1-dev-changelog-en.md",
+            "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-changelog-en.md",
+            "size": 3308
+          },
+          {
+            "name": "update.json",
+            "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/update.json",
+            "size": 7705
+          },
+          {
+            "name": "versions.json",
+            "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/versions.json",
+            "size": 402
+          }
+        ],
+        "releases": [
+          {
+            "name": "Prey for Android ARM64 — 0.1-dev",
+            "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/tag/v0.1-dev",
+            "published_at": "2026-12-01T20:56:39Z",
+            "assets": [
+              {
+                "name": "prey-0.1-dev-0bdd64c4.apk",
+                "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-0bdd64c4.apk",
+                "size": 158662148
+              },
+              {
+                "name": "prey-0.1-dev-0bdd64c4.apk.sha256",
+                "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-0bdd64c4.apk.sha256",
+                "size": 93
+              },
+              {
+                "name": "prey-0.1-dev-changelog-en.md",
+                "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-changelog-en.md",
+                "size": 3308
+              },
+              {
+                "name": "update.json",
+                "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/update.json",
+                "size": 7705
+              },
+              {
+                "name": "versions.json",
+                "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/versions.json",
+                "size": 402
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -256,9 +1583,36 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "prey-0.1-dev-0bdd64c4.apk",
+          "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-0bdd64c4.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "prey-0.1-dev-0bdd64c4.apk.sha256",
+          "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-0bdd64c4.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "prey-0.1-dev-changelog-en.md",
+          "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/prey-0.1-dev-changelog-en.md",
+          "type": "other_file"
+        },
+        {
+          "name": "update.json",
+          "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/update.json",
+          "type": "other_file"
+        },
+        {
+          "name": "versions.json",
+          "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1-dev/versions.json",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
