@@ -1,16 +1,152 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T10:11:58.580709+00:00",
+  "last_updated": "2026-12-04T20:38:35.296845+00:00",
   "candidates": [
     {
-      "title": "zwaetschge/assassins-creed-2-android",
-      "url": "https://github.com/zwaetschge/assassins-creed-2-android",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-03T22:43:29Z",
-      "summary": "Build-it-yourself Android (arm64) port of the PC game Assassin's Creed II via static recompilation - bring your own copy, no game files included Topics: android, arm64, assassins-creed-2, direct3d9, dxvk, game-port, recompilation, static-recompilation, vulkan",
+      "title": "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+      "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-04T12:17:54Z",
+      "summary": "Unofficial static recompilation of Sonic the Hedgehog 4: Episode I (PS3, EU) for Windows x64 and Android ARM64. No game files or keys included.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-04T10:11:41.368256+00:00",
+      "found_at": "2026-12-04T20:38:22.607166+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "pizzaklank/Dreadout-2-recompiled-port",
+      "url": "https://github.com/pizzaklank/Dreadout-2-recompiled-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T11:55:45Z",
+      "summary": "Port of dreadout 2 game, please help me develop this native launcher guys. This was goated game and underrated especially the seconde one. So im begging everyone who see this, please let's build this dreadout 2 for android",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.944738+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "zwaetschge/far-cry-2-android",
+      "url": "https://github.com/zwaetschge/far-cry-2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T12:35:05Z",
+      "summary": "Clean-room Android (arm64) compatibility port of Far Cry 2 via on-device Cranelift Lazy JIT + DXVK/Vulkan - bring your own PC copy, no game files included Topics: android, arm64, cranelift, direct3d9, dxvk, far-cry-2, game-port, jit, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.944039+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Deez-coder/machine-party-android-port",
+      "url": "https://github.com/Deez-coder/machine-party-android-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T12:57:20Z",
+      "summary": "a port for the peak game known as machine party. with multiplayer support",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.943450+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "yai922607-glitch/Pizza-Frenzy-Android",
+      "url": "https://github.com/yai922607-glitch/Pizza-Frenzy-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T14:02:20Z",
+      "summary": "Port / remake game Pizza Frenzy ke Android",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.942999+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -20,7 +156,41 @@
         "browser_terms": [],
         "android_terms": [
           "android",
-          "android build"
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "PotatoRecomp/Fatal-Frame-Collection-Android",
+      "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T14:54:02Z",
+      "summary": "Unofficial native Android port of Fatal Frame and Fatal Frame II: Crimson Butterfly (Original Xbox), built by static recompilation. Bring your own game files. Topics: android, fatal-frame, original-xbox, port, project-zero, recompilation, static-recompilation, survival-horror, vulkan, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.942388+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
         ],
         "pc_terms": [],
         "other_platform_terms": []
@@ -32,19 +202,19 @@
       "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "ZEYI0/Selaco-Android",
-      "url": "https://github.com/ZEYI0/Selaco-Android",
+      "title": "Sasky828373/mafia2-android",
+      "url": "https://github.com/Sasky828373/mafia2-android",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-04T08:35:13Z",
-      "summary": "Native arm64 Android port of SELACO — touch HUD, weapon wheel, tactical map, button editor and in-app updates. English + Chinese. No game data included. Topics: android, arm64, boomer-shooter, game-port, gzdoom, gzselaco, selaco, selaco-game, touch-controls",
+      "published": "2026-12-04T17:57:15Z",
+      "summary": "Mafia II (2010) native Android port: static x86 recompilation, own Win32/D3D9 layer. Very early stage, bring your own game copy.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-04T10:11:41.365750+00:00",
+      "found_at": "2026-12-04T20:38:20.941703+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -66,6 +236,715 @@
       "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "zwaetschge/outlast-android",
+      "url": "https://github.com/zwaetschge/outlast-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T18:09:35Z",
+      "summary": "Clean-room Android (arm64-v8a) Lazy JIT compatibility port of Outlast (UE3 Linux x86-64, Cranelift ARM64 JIT, OpenGL ES 3.2) — bring your own copy, no game files included",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.941038+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "arm64-v8a"
+        ],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux, android"
+      ]
+    },
+    {
+      "title": "1iokjamfdjoiasd/AlolaHawaiCpp",
+      "url": "https://github.com/1iokjamfdjoiasd/AlolaHawaiCpp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-04T18:30:56Z",
+      "summary": "Static recompilation toolkit + PC frontend for 2016-2017 3DS titles. Bring your own dump: no game code, assets or keys included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:14.955700+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "mrnecromancer247/ghostbusters-reconnected",
+      "url": "https://github.com/mrnecromancer247/ghostbusters-reconnected",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-04T19:38:46Z",
+      "summary": "Ghostbusters: The Video Game multiplayer on PC — static recompilation of the Xbox 360 multiplayer (ReXGlue), original netcode, no server needed. Topics: ghostbusters, multiplayer, recompilation, rexglue, static-recompilation, xbox360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:14.954939+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "jakehasemeyer/joy-ride-turbo-recompiled",
+      "url": "https://github.com/jakehasemeyer/joy-ride-turbo-recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-04T20:01:37Z",
+      "summary": "Native Windows x64 static recompilation toolkit & PC Builder for Joy Ride Turbo (Xbox 360 XBLA), powered by ReXGlue SDK and 360sona. No ROMs or copyrighted game files included. Topics: 360sona, joy-ride-turbo, pc-port, rexglue, static-recompilation, xbox-360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:14.954110+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "simonizer2409/EverybodysTennis-Recomp",
+      "url": "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-04T20:25:27Z",
+      "summary": "A static recompilation of the PSP game Everybody's Tennis (European version, UCES01420) for Windows and Android.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:14.953438+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "vVKamiVv/persona-psp-recomp",
+      "url": "https://github.com/vVKamiVv/persona-psp-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-04T20:31:39Z",
+      "summary": "Static recompilation of Shin Megami Tensei: Persona (PSP) to native Windows. No game data included. Topics: persona, psp, recompilation, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:14.952826+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "zwaetschge/assassins-creed-2-android",
+      "url": "https://github.com/zwaetschge/assassins-creed-2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-03T22:43:29Z",
+      "summary": "Build-it-yourself Android (arm64) port of the PC game Assassin's Creed II via static recompilation - bring your own copy, no game files included Topics: android, arm64, assassins-creed-2, direct3d9, dxvk, game-port, recompilation, static-recompilation, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T10:11:41.368256+00:00",
+      "check": {
+        "checked_at": "2026-12-04T20:38:24.302047+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Build-it-yourself Android (arm64) port of the PC game Assassin's Creed II via static recompilation - bring your own copy, no game files included",
+        "latest_release_url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/tag/v0.1.5-lazy",
+        "latest_release_name": "Assassin's Creed II Android v0.1.5 (AC2 Touch Layout + Mod Manager + SELinux-Safe Auto-Turnip)",
+        "release_assets": [
+          {
+            "name": "AssassinsCreed2-Android-0.1.5-lazy.apk",
+            "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.5-lazy/AssassinsCreed2-Android-0.1.5-lazy.apk",
+            "size": 8447796
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.5-lazy/SHA256SUMS.txt",
+            "size": 105
+          }
+        ],
+        "releases": [
+          {
+            "name": "Assassin's Creed II Android v0.1.5 (AC2 Touch Layout + Mod Manager + SELinux-Safe Auto-Turnip)",
+            "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/tag/v0.1.5-lazy",
+            "published_at": "2026-12-04T13:20:15Z",
+            "assets": [
+              {
+                "name": "AssassinsCreed2-Android-0.1.5-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.5-lazy/AssassinsCreed2-Android-0.1.5-lazy.apk",
+                "size": 8447796
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.5-lazy/SHA256SUMS.txt",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Assassin's Creed II Android v0.1.4 (SELinux-Safe Auto-Turnip Fix + Mod Manager)",
+            "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/tag/v0.1.4-lazy",
+            "published_at": "2026-12-04T12:59:06Z",
+            "assets": [
+              {
+                "name": "AssassinsCreed2-Android-0.1.4-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.4-lazy/AssassinsCreed2-Android-0.1.4-lazy.apk",
+                "size": 8445008
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.4-lazy/SHA256SUMS.txt",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Assassin's Creed II Android v0.1.3 (Lazy JIT + Mod Manager & Nexus Hub)",
+            "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/tag/v0.1.3-lazy",
+            "published_at": "2026-12-04T12:54:45Z",
+            "assets": [
+              {
+                "name": "AssassinsCreed2-Android-0.1.3-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.3-lazy/AssassinsCreed2-Android-0.1.3-lazy.apk",
+                "size": 8444496
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.3-lazy/SHA256SUMS.txt",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Assassin's Creed II Android — Direct Lazy JIT + Turnip Adreno 6xx/7xx Fix (v0.1.2-lazy)",
+            "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/tag/v0.1.2-lazy",
+            "published_at": "2026-12-04T10:53:57Z",
+            "assets": [
+              {
+                "name": "AssassinsCreed2-Android-0.1.2-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.2-lazy/AssassinsCreed2-Android-0.1.2-lazy.apk",
+                "size": 8194748
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.2-lazy/SHA256SUMS.txt",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Assassin's Creed II Android — Direct Lazy JIT Edition (v0.1.1-lazy)",
+            "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/tag/v0.1.1-lazy",
+            "published_at": "2026-12-03T22:43:52Z",
+            "assets": [
+              {
+                "name": "AssassinsCreed2-Android-0.1.1-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.1-lazy/AssassinsCreed2-Android-0.1.1-lazy.apk",
+                "size": 4187883
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.1-lazy/SHA256SUMS.txt",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android build"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "AssassinsCreed2-Android-0.1.5-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.5-lazy/AssassinsCreed2-Android-0.1.5-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.5-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "AssassinsCreed2-Android-0.1.4-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.4-lazy/AssassinsCreed2-Android-0.1.4-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.4-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "AssassinsCreed2-Android-0.1.3-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.3-lazy/AssassinsCreed2-Android-0.1.3-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.3-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "AssassinsCreed2-Android-0.1.2-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.2-lazy/AssassinsCreed2-Android-0.1.2-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.2-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "AssassinsCreed2-Android-0.1.1-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.1-lazy/AssassinsCreed2-Android-0.1.1-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-2-android/releases/download/v0.1.1-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "ZEYI0/Selaco-Android",
+      "url": "https://github.com/ZEYI0/Selaco-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T08:35:13Z",
+      "summary": "Native arm64 Android port of SELACO — touch HUD, weapon wheel, tactical map, button editor and in-app updates. English + Chinese. No game data included. Topics: android, arm64, boomer-shooter, game-port, gzdoom, gzselaco, selaco, selaco-game, touch-controls",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T10:11:41.365750+00:00",
+      "check": {
+        "checked_at": "2026-12-04T20:38:25.684261+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native arm64 Android port of SELACO — touch HUD, weapon wheel, tactical map, button editor and in-app updates. English + Chinese. No game data included.",
+        "latest_release_url": "https://github.com/ZEYI0/Selaco-Android/releases/tag/v0.4.2",
+        "latest_release_name": "v0.4.2 — Stale Mirror Fix",
+        "release_assets": [
+          {
+            "name": "Selaco-Android-0.4.2-source.zip",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/Selaco-Android-0.4.2-source.zip",
+            "size": 71476753
+          },
+          {
+            "name": "Selaco-Android-0.4.2.apk",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/Selaco-Android-0.4.2.apk",
+            "size": 52183102
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/SHA256SUMS.txt",
+            "size": 189
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.4.2 — Stale Mirror Fix",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/tag/v0.4.2",
+            "published_at": "2026-12-04T12:19:18Z",
+            "assets": [
+              {
+                "name": "Selaco-Android-0.4.2-source.zip",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/Selaco-Android-0.4.2-source.zip",
+                "size": 71476753
+              },
+              {
+                "name": "Selaco-Android-0.4.2.apk",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/Selaco-Android-0.4.2.apk",
+                "size": 52183102
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/SHA256SUMS.txt",
+                "size": 189
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.4.1 — Confirmation Sheet Fix",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/tag/v0.4.1",
+            "published_at": "2026-12-04T12:13:45Z",
+            "assets": [
+              {
+                "name": "Selaco-Android-0.4.1-source.zip",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/Selaco-Android-0.4.1-source.zip",
+                "size": 71475542
+              },
+              {
+                "name": "Selaco-Android-0.4.1.apk",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/Selaco-Android-0.4.1.apk",
+                "size": 52182698
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/SHA256SUMS.txt",
+                "size": 189
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "SELACO Android 0.4.0 — Mod Support",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/tag/v0.4.0",
+            "published_at": "2026-12-04T08:35:13Z",
+            "assets": [
+              {
+                "name": "Selaco-Android-0.4.0-source.zip",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/Selaco-Android-0.4.0-source.zip",
+                "size": 76293884
+              },
+              {
+                "name": "Selaco-Android-0.4.0.apk",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/Selaco-Android-0.4.0.apk",
+                "size": 52181994
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/SHA256SUMS.txt",
+                "size": 189
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "SELACO Android 0.3.46 — Interface Pass",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/tag/v0.3.46",
+            "published_at": "2026-12-03T22:16:32Z",
+            "assets": [
+              {
+                "name": "Selaco-Android-0.3.46-source.zip",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/Selaco-Android-0.3.46-source.zip",
+                "size": 77229579
+              },
+              {
+                "name": "Selaco-Android-0.3.46.apk",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/Selaco-Android-0.3.46.apk",
+                "size": 52181810
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/SHA256SUMS.txt",
+                "size": 191
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "SELACO Android 0.3.45 — Update Centre",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/tag/v0.3.45",
+            "published_at": "2026-12-03T21:40:04Z",
+            "assets": [
+              {
+                "name": "Selaco-Android-0.3.45-source.zip",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/Selaco-Android-0.3.45-source.zip",
+                "size": 73125712
+              },
+              {
+                "name": "Selaco-Android-0.3.45.apk",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/Selaco-Android-0.3.45.apk",
+                "size": 52171718
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/SHA256SUMS.txt",
+                "size": 191
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "SELACO Android 0.3.44",
+            "url": "https://github.com/ZEYI0/Selaco-Android/releases/tag/v0.3.44",
+            "published_at": "2026-12-03T20:53:22Z",
+            "assets": [
+              {
+                "name": "Selaco-Android-0.3.44-source.zip",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.44/Selaco-Android-0.3.44-source.zip",
+                "size": 71508173
+              },
+              {
+                "name": "Selaco-Android-0.3.44.apk",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.44/Selaco-Android-0.3.44.apk",
+                "size": 52158882
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.44/SHA256SUMS.txt",
+                "size": 191
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Selaco-Android-0.4.2-source.zip",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/Selaco-Android-0.4.2-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Selaco-Android-0.4.2.apk",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/Selaco-Android-0.4.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Selaco-Android-0.4.1-source.zip",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/Selaco-Android-0.4.1-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Selaco-Android-0.4.1.apk",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/Selaco-Android-0.4.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Selaco-Android-0.4.0-source.zip",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/Selaco-Android-0.4.0-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Selaco-Android-0.4.0.apk",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/Selaco-Android-0.4.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Selaco-Android-0.3.46-source.zip",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/Selaco-Android-0.3.46-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Selaco-Android-0.3.46.apk",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/Selaco-Android-0.3.46.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Selaco-Android-0.3.45-source.zip",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/Selaco-Android-0.3.45-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Selaco-Android-0.3.45.apk",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/Selaco-Android-0.3.45.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Selaco-Android-0.3.44-source.zip",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.44/Selaco-Android-0.3.44-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Selaco-Android-0.3.44.apk",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.44/Selaco-Android-0.3.44.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.44/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
         "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
@@ -79,7 +958,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T10:11:41.364756+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-04T20:38:27.075770+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android Studio Gradle maintenance project for the Android port of Tian Zhi Hen.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -113,7 +1009,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T10:11:41.363418+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-04T20:38:28.381201+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Android port of WWE 2K14 (Xbox 360), statically recompiled with ReXGlue. Bring your own game.",
+        "latest_release_url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/tag/android-v0.5.2.1",
+        "latest_release_name": "WWE 2K14 Android android-v0.5.2.1",
+        "release_assets": [
+          {
+            "name": "wwe2k14-android-v0.5.2.1.apk",
+            "url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/download/android-v0.5.2.1/wwe2k14-android-v0.5.2.1.apk",
+            "size": 76633759
+          }
+        ],
+        "releases": [
+          {
+            "name": "WWE 2K14 Android android-v0.5.2.1",
+            "url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/tag/android-v0.5.2.1",
+            "published_at": "2026-12-04T16:40:59Z",
+            "assets": [
+              {
+                "name": "wwe2k14-android-v0.5.2.1.apk",
+                "url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/download/android-v0.5.2.1/wwe2k14-android-v0.5.2.1.apk",
+                "size": 76633759
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "WWE 2K14 Android android-v0.5.1",
+            "url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/tag/android-v0.5.1",
+            "published_at": "2026-12-04T15:11:40Z",
+            "assets": [
+              {
+                "name": "wwe2k14-android-v0.5.1.apk",
+                "url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/download/android-v0.5.1/wwe2k14-android-v0.5.1.apk",
+                "size": 76371615
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -127,9 +1075,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "wwe2k14-android-v0.5.2.1.apk",
+          "url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/download/android-v0.5.2.1/wwe2k14-android-v0.5.2.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "wwe2k14-android-v0.5.1.apk",
+          "url": "https://github.com/UnknuwProjects/WWE2K14-Android/releases/download/android-v0.5.1/wwe2k14-android-v0.5.1.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -147,17 +1107,99 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T10:11:37.278491+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-04T20:38:29.700733+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A native, accurate, modern source port of SkyRoads (Bluemoon Interactive, 1993) and its editions, with a built-in game library, faithful 320×200 and enhanced GPU presentation, and a modern track editor.",
+        "latest_release_url": "https://github.com/missingno7/skyroads_definitive/releases/tag/v0.1.0",
+        "latest_release_name": "SkyRoads Definitive 0.1.0",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 218
+          },
+          {
+            "name": "SkyRoadsDefinitive-0.1.0-linux-x86_64.tar.gz",
+            "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SkyRoadsDefinitive-0.1.0-linux-x86_64.tar.gz",
+            "size": 3529543
+          },
+          {
+            "name": "SkyRoadsDefinitive-0.1.0-windows-x64.zip",
+            "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SkyRoadsDefinitive-0.1.0-windows-x64.zip",
+            "size": 9306030
+          }
+        ],
+        "releases": [
+          {
+            "name": "SkyRoads Definitive 0.1.0",
+            "url": "https://github.com/missingno7/skyroads_definitive/releases/tag/v0.1.0",
+            "published_at": "2026-12-04T09:03:39Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 218
+              },
+              {
+                "name": "SkyRoadsDefinitive-0.1.0-linux-x86_64.tar.gz",
+                "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SkyRoadsDefinitive-0.1.0-linux-x86_64.tar.gz",
+                "size": 3529543
+              },
+              {
+                "name": "SkyRoadsDefinitive-0.1.0-windows-x64.zip",
+                "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SkyRoadsDefinitive-0.1.0-windows-x64.zip",
+                "size": 9306030
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SkyRoadsDefinitive-0.1.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SkyRoadsDefinitive-0.1.0-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SkyRoadsDefinitive-0.1.0-windows-x64.zip",
+          "url": "https://github.com/missingno7/skyroads_definitive/releases/download/v0.1.0/SkyRoadsDefinitive-0.1.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -174,17 +1216,172 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T10:11:35.101922+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-04T20:38:31.064624+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "PS5 static recompilation port (no game files, keys, or firmware included)",
+        "latest_release_url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/tag/v0.2.2-ps5",
+        "latest_release_name": "Orbitals PS5-Port v0.2.2-ps5 (PPSA99201)",
+        "release_assets": [
+          {
+            "name": "PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage",
+            "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage",
+            "size": 4340216
+          },
+          {
+            "name": "PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage.sha256",
+            "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage.sha256",
+            "size": 111
+          },
+          {
+            "name": "PS5OrbitalsBuilder-v0.2.2-windows-x64.zip",
+            "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-windows-x64.zip",
+            "size": 108711034
+          },
+          {
+            "name": "PS5OrbitalsBuilder-v0.2.2-windows-x64.zip.sha256",
+            "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-windows-x64.zip.sha256",
+            "size": 108
+          }
+        ],
+        "releases": [
+          {
+            "name": "Orbitals PS5-Port v0.2.2-ps5 (PPSA99201)",
+            "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/tag/v0.2.2-ps5",
+            "published_at": "2026-12-04T20:30:56Z",
+            "assets": [
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage",
+                "size": 4340216
+              },
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage.sha256",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage.sha256",
+                "size": 111
+              },
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.2-windows-x64.zip",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-windows-x64.zip",
+                "size": 108711034
+              },
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.2-windows-x64.zip.sha256",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-windows-x64.zip.sha256",
+                "size": 108
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Orbitals PS5-Port v0.2.1-ps5 (PPSA99201)",
+            "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/tag/v0.2.1-ps5",
+            "published_at": "2026-12-04T16:53:51Z",
+            "assets": [
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.1-ps5/PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage",
+                "size": 4209144
+              },
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage.sha256",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.1-ps5/PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage.sha256",
+                "size": 111
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Orbitals PS5-Port v0.2.0-ps5 (1080p & 1440p @ 60 FG2X + Builder AppImage)",
+            "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/tag/v0.2.0-ps5",
+            "published_at": "2026-12-04T06:25:11Z",
+            "assets": [
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.0-ps5/PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage",
+                "size": 4196856
+              },
+              {
+                "name": "PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage.sha256",
+                "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.0-ps5/PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage.sha256",
+                "size": 111
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage.sha256",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.2-windows-x64.zip",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.2-windows-x64.zip.sha256",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.2-ps5/PS5OrbitalsBuilder-v0.2.2-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.1-ps5/PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage.sha256",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.1-ps5/PS5OrbitalsBuilder-v0.2.1-linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.0-ps5/PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage.sha256",
+          "url": "https://github.com/Cloudiny/orb-ps5-recomp/releases/download/v0.2.0-ps5/PS5OrbitalsBuilder-v0.2.0-linux-x64.AppImage.sha256",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -201,7 +1398,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T10:11:35.101207+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-04T20:38:32.414093+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native PC port of Wii Sports by static recompilation. No game data in this repository.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -235,7 +1449,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T10:11:35.100308+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-04T20:38:34.030091+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Very early work in progress: PC static recompilation of WRC: World Rally Championship (PS2). Not playable yet. No game data included; bring your own disc.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
