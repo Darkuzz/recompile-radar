@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-04T20:38:35.296845+00:00",
+  "last_updated": "2026-12-05T14:08:57.345237+00:00",
   "candidates": [
     {
-      "title": "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
-      "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
-      "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-04T12:17:54Z",
-      "summary": "Unofficial static recompilation of Sonic the Hedgehog 4: Episode I (PS3, EU) for Windows x64 and Android ARM64. No game files or keys included.",
+      "title": "zwaetschge/superhot-android",
+      "url": "https://github.com/zwaetschge/superhot-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T21:44:29Z",
+      "summary": "Clean-room Android (arm64-v8a) Lazy JIT compatibility port of SUPERHOT (Unity 2020.3 Linux x86-64, Cranelift ARM64 JIT, Native Vulkan + Mono) — bring your own copy, no game files included",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-04T20:38:22.607166+00:00",
+      "found_at": "2026-12-05T14:08:43.221291+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -20,10 +20,11 @@
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
-          "android"
+          "android",
+          "arm64-v8a"
         ],
         "pc_terms": [
-          "windows"
+          "linux"
         ],
         "other_platform_terms": []
       },
@@ -32,22 +33,213 @@
         "В описании обнаружены признаки Android-поддержки.",
         "В описании обнаружены признаки PC-поддержки."
       ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux, android"
+      ]
+    },
+    {
+      "title": "lauraayuchyntia-blip/Undertale-game-fan-port",
+      "url": "https://github.com/lauraayuchyntia-blip/Undertale-game-fan-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-05T09:56:03Z",
+      "summary": "Unofficial Android port of Undertale: Stronger Than You (CYF / LÖVE2D).",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:43.218110+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "FSKiller/Prospero-Chain",
+      "url": "https://github.com/FSKiller/Prospero-Chain",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-05T00:30:11Z",
+      "summary": "Experimental Astral Chain PS5 homebrew source port. Build with your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:39.517325+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "CaiusCodes/Breakdown-Xbox-PC-Recomp",
+      "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T10:11:14Z",
+      "summary": "A Windows and Linux PC port of the Original Xbox game Breakdown (Namco, 2004), built by static recompilation. No game code or assets included; you supply your own copy Topics: breakdown, directx12, first-person-shooter, fps, game-port, linux, namco, original-xbox, pc-port, recompilation, static-recompilation, steam-deck, vulkan, windows, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:37.667168+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "Fazerdino1/WorldAdventureRecomp",
+      "url": "https://github.com/Fazerdino1/WorldAdventureRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T11:00:34Z",
+      "summary": "Unofficial static recompilation of Sonic Unleashed (Wii) for native PC. Built from scratch to bring the classic Wii/PS2 experience to modern systems with unlocked framerates, widescreen support, customizable controls, and native Linux & Windows compatibility. Requires a legally dumped game ISO.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:37.666172+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
       "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
         "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, windows, android"
+        "Есть игровые/платформенные признаки: game, windows, linux"
       ]
     },
     {
-      "title": "pizzaklank/Dreadout-2-recompiled-port",
-      "url": "https://github.com/pizzaklank/Dreadout-2-recompiled-port",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-04T11:55:45Z",
-      "summary": "Port of dreadout 2 game, please help me develop this native launcher guys. This was goated game and underrated especially the seconde one. So im begging everyone who see this, please let's build this dreadout 2 for android",
+      "title": "dcmpbass/ncaabb_forever",
+      "url": "https://github.com/dcmpbass/ncaabb_forever",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T11:37:14Z",
+      "summary": "Unofficial native Linux port of NCAA Basketball 10 (Xbox 360) via ReXGlue static recompilation. Bring your own game.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-04T20:38:20.944738+00:00",
+      "found_at": "2026-12-05T14:08:37.665387+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "DevZer0D4Y/inFAMOUS2-iOS",
+      "url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T12:34:05Z",
+      "summary": "inFAMOUS 2 (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:37.664788+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "eendor/battle-realms-recomp",
+      "url": "https://github.com/eendor/battle-realms-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T12:52:09Z",
+      "summary": "Static recompilation of Battle Realms: Zen Edition to ARM64 Android (work in progress). No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:37.664176+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -68,20 +260,453 @@
       "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "zwaetschge/far-cry-2-android",
-      "url": "https://github.com/zwaetschge/far-cry-2-android",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-04T12:35:05Z",
-      "summary": "Clean-room Android (arm64) compatibility port of Far Cry 2 via on-device Cranelift Lazy JIT + DXVK/Vulkan - bring your own PC copy, no game files included Topics: android, arm64, cranelift, direct3d9, dxvk, far-cry-2, game-port, jit, vulkan",
+      "title": "Linkatplug/DoubleTroubleRecomp",
+      "url": "https://github.com/Linkatplug/DoubleTroubleRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T13:24:16Z",
+      "summary": "Recompilation statique de Bud Tucker in Double Trouble (DOS, 1996) en C natif : HD, 4K, mods. / Static recompilation of Bud Tucker in Double Trouble (DOS, 1996) to native C: HD, 4K, mods. Original game required. Topics: budtucker, dosbox, python, rust",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-04T20:38:20.944039+00:00",
+      "found_at": "2026-12-05T14:08:37.663434+00:00",
       "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game"
+      ]
+    },
+    {
+      "title": "Lum3nPie/KingLifePC",
+      "url": "https://github.com/Lum3nPie/KingLifePC",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T13:49:48Z",
+      "summary": "KingLife v1.2: native Windows PC port of My Life as a King (WiiWare) by static recompilation. Frame rate up to 120 FPS, texture packs, sun-lit normal maps, modern free camera, keyboard and mouse, controllers, 16:9, DLC. No game files included. Topics: decompilation, pc-port, static-recompilation, wiiware",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:37.662496+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Arefaris/skyrim-ios",
+      "url": "https://github.com/Arefaris/skyrim-ios",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T14:00:33Z",
+      "summary": "Skyrim (32-bit LE) on iPad and iPhone: static recompilation to native ARM64 with a Direct3D 9 to Metal renderer and a touch overlay. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:37.661634+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "georgebohnisch/reckless-drivin-web",
+      "url": "https://github.com/georgebohnisch/reckless-drivin-web",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-05T06:03:33Z",
+      "summary": "Reckless Drivin', the 2000 Mac shareware game, running in the browser. The original C source compiled to WebAssembly.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:33.983811+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "zht1232/web_mc",
+      "url": "https://github.com/zht1232/web_mc",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-05T09:03:31Z",
+      "summary": "A browser port of Minecraft 26.2 (Java Edition) built with TypeScript, WebGL2 and a Canvas2D GUI. It runs entirely in the browser and imports game assets from your own local Minecraft installation.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:29.896669+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "fyttt7893/mindustry-web",
+      "url": "https://github.com/fyttt7893/mindustry-web",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-05T14:06:16Z",
+      "summary": "Mindustry v159.7 (v7 Erekir update) 1:1 browser port — TypeScript + Next.js 16 + WebGL2, faithful recreation of the original game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-05T14:08:29.895752+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game"
+      ]
+    },
+    {
+      "title": "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+      "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-04T12:17:54Z",
+      "summary": "Unofficial static recompilation of Sonic the Hedgehog 4: Episode I (PS3, EU) for Windows x64 and Android ARM64. No game files or keys included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:22.607166+00:00",
+      "check": {
+        "checked_at": "2026-12-05T14:08:46.780943+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial static recompilation of Sonic the Hedgehog 4: Episode I (PS3, EU) for Windows x64 and Android ARM64. No game files or keys included.",
+        "latest_release_url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/tag/v0.1.0-alpha.5",
+        "latest_release_name": "Sonic 4 Recomp — Alpha 5",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.5/SHA256SUMS.txt",
+            "size": 118
+          },
+          {
+            "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.5.zip",
+            "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.5/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.5.zip",
+            "size": 18959199
+          }
+        ],
+        "releases": [
+          {
+            "name": "Sonic 4 Recomp — Alpha 5",
+            "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/tag/v0.1.0-alpha.5",
+            "published_at": "2026-12-05T06:10:59Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.5/SHA256SUMS.txt",
+                "size": 118
+              },
+              {
+                "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.5.zip",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.5/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.5.zip",
+                "size": 18959199
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Sonic 4 Recomp — Alpha 4",
+            "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/tag/v0.1.0-alpha.4",
+            "published_at": "2026-12-05T05:34:23Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.4/SHA256SUMS.txt",
+                "size": 118
+              },
+              {
+                "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.4.zip",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.4/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.4.zip",
+                "size": 18959274
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Sonic 4 Recomp — Alpha 3",
+            "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/tag/v0.1.0-alpha.3",
+            "published_at": "2026-12-05T05:24:39Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.3/SHA256SUMS.txt",
+                "size": 118
+              },
+              {
+                "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.3.zip",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.3/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.3.zip",
+                "size": 18080548
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Sonic 4 Recomp — Alpha 2",
+            "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/tag/v0.1.0-alpha.2",
+            "published_at": "2026-12-05T05:22:02Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt",
+                "size": 118
+              },
+              {
+                "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.2.zip",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.2/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.2.zip",
+                "size": 18039188
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Sonic 4 Recomp — Alpha 1",
+            "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/tag/v0.1.0-alpha.1",
+            "published_at": "2026-12-04T12:17:59Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt",
+                "size": 230
+              },
+              {
+                "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.1.zip",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.1/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.1.zip",
+                "size": 17911230
+              },
+              {
+                "name": "Sonic4Recomp_Android_ARM64_v0.1.0-alpha.1.apk",
+                "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.1/Sonic4Recomp_Android_ARM64_v0.1.0-alpha.1.apk",
+                "size": 15820880
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.5/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.5.zip",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.5/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.5.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.4/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.4.zip",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.4/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.4.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.3/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.3.zip",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.3/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.2.zip",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.2/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.2.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.1.zip",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.1/Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Sonic4Recomp_Android_ARM64_v0.1.0-alpha.1.apk",
+          "url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v0.1.0-alpha.1/Sonic4Recomp_Android_ARM64_v0.1.0-alpha.1.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "pizzaklank/Dreadout-2-recompiled-port",
+      "url": "https://github.com/pizzaklank/Dreadout-2-recompiled-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T11:55:45Z",
+      "summary": "Port of dreadout 2 game, please help me develop this native launcher guys. This was goated game and underrated especially the seconde one. So im begging everyone who see this, please let's build this dreadout 2 for android",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.944738+00:00",
+      "check": {
+        "checked_at": "2026-12-05T14:08:48.114946+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Port of dreadout 2 game, please help me develop this native launcher guys. This was goated game and underrated especially the seconde one. So im begging everyone who see this, please let's build this dreadout 2 for android",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -97,6 +722,128 @@
       "build_links": [],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "zwaetschge/far-cry-2-android",
+      "url": "https://github.com/zwaetschge/far-cry-2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-04T12:35:05Z",
+      "summary": "Clean-room Android (arm64) compatibility port of Far Cry 2 via on-device Cranelift Lazy JIT + DXVK/Vulkan - bring your own PC copy, no game files included Topics: android, arm64, cranelift, direct3d9, dxvk, far-cry-2, game-port, jit, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-04T20:38:20.944039+00:00",
+      "check": {
+        "checked_at": "2026-12-05T14:08:49.378665+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Clean-room Android (arm64) compatibility port of Far Cry 2 via on-device Cranelift Lazy JIT + DXVK/Vulkan - bring your own PC copy, no game files included",
+        "latest_release_url": "https://github.com/zwaetschge/far-cry-2-android/releases/tag/v0.1.6-lazy",
+        "latest_release_name": "Far Cry 2 Android — Direct Lazy JIT v0.1.6 (Touch & BT Gamepad Fix)",
+        "release_assets": [
+          {
+            "name": "FarCry2-Android-0.1.6-lazy.apk",
+            "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.6-lazy/FarCry2-Android-0.1.6-lazy.apk",
+            "size": 7157653
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.6-lazy/SHA256SUMS.txt",
+            "size": 97
+          }
+        ],
+        "releases": [
+          {
+            "name": "Far Cry 2 Android — Direct Lazy JIT v0.1.6 (Touch & BT Gamepad Fix)",
+            "url": "https://github.com/zwaetschge/far-cry-2-android/releases/tag/v0.1.6-lazy",
+            "published_at": "2026-12-05T10:43:10Z",
+            "assets": [
+              {
+                "name": "FarCry2-Android-0.1.6-lazy.apk",
+                "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.6-lazy/FarCry2-Android-0.1.6-lazy.apk",
+                "size": 7157653
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.6-lazy/SHA256SUMS.txt",
+                "size": 97
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Far Cry 2 Android — Direct Lazy JIT Edition (v0.1.5-lazy)",
+            "url": "https://github.com/zwaetschge/far-cry-2-android/releases/tag/v0.1.5-lazy",
+            "published_at": "2026-12-04T12:35:09Z",
+            "assets": [
+              {
+                "name": "FarCry2-Android-0.1.5-lazy.apk",
+                "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.5-lazy/FarCry2-Android-0.1.5-lazy.apk",
+                "size": 7154069
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.5-lazy/SHA256SUMS.txt",
+                "size": 97
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "FarCry2-Android-0.1.6-lazy.apk",
+          "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.6-lazy/FarCry2-Android-0.1.6-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.6-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "FarCry2-Android-0.1.5-lazy.apk",
+          "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.5-lazy/FarCry2-Android-0.1.5-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/far-cry-2-android/releases/download/v0.1.5-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -114,7 +861,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T20:38:20.943450+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-05T14:08:50.710669+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "a port for the peak game known as machine party. with multiplayer support",
+        "latest_release_url": "https://github.com/Deez-coder/machine-party-android-port/releases/tag/v1.1.0",
+        "latest_release_name": "release 1.1",
+        "release_assets": [
+          {
+            "name": "PartyPort-1.1.0.apk",
+            "url": "https://github.com/Deez-coder/machine-party-android-port/releases/download/v1.1.0/PartyPort-1.1.0.apk",
+            "size": 27891539
+          }
+        ],
+        "releases": [
+          {
+            "name": "release 1.1",
+            "url": "https://github.com/Deez-coder/machine-party-android-port/releases/tag/v1.1.0",
+            "published_at": "2026-12-04T22:16:16Z",
+            "assets": [
+              {
+                "name": "PartyPort-1.1.0.apk",
+                "url": "https://github.com/Deez-coder/machine-party-android-port/releases/download/v1.1.0/PartyPort-1.1.0.apk",
+                "size": 27891539
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "release 1.0",
+            "url": "https://github.com/Deez-coder/machine-party-android-port/releases/tag/v1.0.0",
+            "published_at": "2026-12-04T12:44:58Z",
+            "assets": [
+              {
+                "name": "PartyPort-1.0.0.apk",
+                "url": "https://github.com/Deez-coder/machine-party-android-port/releases/download/v1.0.0/PartyPort-1.0.0.apk",
+                "size": 27828189
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -127,9 +926,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "PartyPort-1.1.0.apk",
+          "url": "https://github.com/Deez-coder/machine-party-android-port/releases/download/v1.1.0/PartyPort-1.1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PartyPort-1.0.0.apk",
+          "url": "https://github.com/Deez-coder/machine-party-android-port/releases/download/v1.0.0/PartyPort-1.0.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -147,7 +958,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T20:38:20.942999+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-05T14:08:52.056921+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Port / remake game Pizza Frenzy ke Android",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -181,7 +1009,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T20:38:20.942388+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-05T14:08:53.352909+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Android port of Fatal Frame and Fatal Frame II: Crimson Butterfly (Original Xbox), built by static recompilation. Bring your own game files.",
+        "latest_release_url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/tag/v0.1.1",
+        "latest_release_name": "Fatal Frame Collection v0.1.1",
+        "release_assets": [
+          {
+            "name": "FatalFrameCollection-v0.1.1.apk",
+            "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/download/v0.1.1/FatalFrameCollection-v0.1.1.apk",
+            "size": 20930991
+          }
+        ],
+        "releases": [
+          {
+            "name": "Fatal Frame Collection v0.1.1",
+            "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/tag/v0.1.1",
+            "published_at": "2026-12-04T14:53:42Z",
+            "assets": [
+              {
+                "name": "FatalFrameCollection-v0.1.1.apk",
+                "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/download/v0.1.1/FatalFrameCollection-v0.1.1.apk",
+                "size": 20930991
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Fatal Frame Collection v0.1.0",
+            "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/tag/v0.1.0",
+            "published_at": "2026-12-04T11:04:45Z",
+            "assets": [
+              {
+                "name": "FatalFrameCollection-v0.1.0.apk",
+                "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/download/v0.1.0/FatalFrameCollection-v0.1.0.apk",
+                "size": 20930575
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -195,9 +1075,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "FatalFrameCollection-v0.1.1.apk",
+          "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/download/v0.1.1/FatalFrameCollection-v0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FatalFrameCollection-v0.1.0.apk",
+          "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/download/v0.1.0/FatalFrameCollection-v0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -215,7 +1107,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T20:38:20.941703+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-05T14:08:54.694722+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Mafia II (2010) native Android port: static x86 recompilation, own Win32/D3D9 layer. Very early stage, bring your own game copy.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -249,7 +1158,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-04T20:38:20.941038+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-05T14:08:55.985573+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Clean-room Android (arm64-v8a) Lazy JIT compatibility port of Outlast (UE3 Linux x86-64, Cranelift ARM64 JIT, OpenGL ES 3.2) — bring your own copy, no game files included",
+        "latest_release_url": "https://github.com/zwaetschge/outlast-android/releases/tag/v0.1.0",
+        "latest_release_name": "Outlast Android Lazy JIT v0.1.0",
+        "release_assets": [
+          {
+            "name": "Outlast-Android-Lazy-0.1.0.apk",
+            "url": "https://github.com/zwaetschge/outlast-android/releases/download/v0.1.0/Outlast-Android-Lazy-0.1.0.apk",
+            "size": 2913668
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/zwaetschge/outlast-android/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 97
+          }
+        ],
+        "releases": [
+          {
+            "name": "Outlast Android Lazy JIT v0.1.0",
+            "url": "https://github.com/zwaetschge/outlast-android/releases/tag/v0.1.0",
+            "published_at": "2026-12-04T18:09:35Z",
+            "assets": [
+              {
+                "name": "Outlast-Android-Lazy-0.1.0.apk",
+                "url": "https://github.com/zwaetschge/outlast-android/releases/download/v0.1.0/Outlast-Android-Lazy-0.1.0.apk",
+                "size": 2913668
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/outlast-android/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 97
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -266,10 +1223,22 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Outlast-Android-Lazy-0.1.0.apk",
+          "url": "https://github.com/zwaetschge/outlast-android/releases/download/v0.1.0/Outlast-Android-Lazy-0.1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/outlast-android/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
