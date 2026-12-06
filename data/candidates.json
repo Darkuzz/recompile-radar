@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T01:35:08.793741+00:00",
+  "last_updated": "2026-12-06T14:17:43.322757+00:00",
   "candidates": [
     {
-      "title": "robertjuniu/mhr-android",
-      "url": "https://github.com/robertjuniu/mhr-android",
+      "title": "ELITEPOPOFF/Lego-Mighty-Micros-Vita",
+      "url": "https://github.com/ELITEPOPOFF/Lego-Mighty-Micros-Vita",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-05T20:26:22Z",
-      "summary": "A native ARM64 port of Monster Hunter Rise: Sunbreak for Android, with a Vulkan renderer, frame generation and a setup that runs entirely on the phone. Bring your own game and keys. Topics: adreno, android, arm64, frame-generation, port, turnip, vulkan",
+      "published": "2026-12-06T01:38:19Z",
+      "summary": "a port of lego mighty micros to the psvita based on the armv7a android game (This IS a WIP it still does not boot but it is expected to be done soon) this is also an AI project",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-06T01:34:54.372938+00:00",
+      "found_at": "2026-12-06T14:17:27.373803+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -28,6 +28,364 @@
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
       ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "chucklesb/tlou-remastered-android",
+      "url": "https://github.com/chucklesb/tlou-remastered-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-06T07:15:22Z",
+      "summary": "Independent Android port of The Last of Us Remastered (PS4). Not affiliated with Sony or Naughty Dog. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:27.372984+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "UnknuwProjects/PES2018-Port-Android",
+      "url": "https://github.com/UnknuwProjects/PES2018-Port-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-06T11:23:41Z",
+      "summary": "PES 2018 (Xbox 360) Android port — play from the disc image, full Indonesian game text, Mali support",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:27.372243+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "javierbule/aoe2-dc-recomp",
+      "url": "https://github.com/javierbule/aoe2-dc-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T13:29:10Z",
+      "summary": "Static recompilation toolchain and Dreamcast compatibility layer (KallistiOS / PowerVR2 / AICA) for Age of Empires II: The Age of Kings (PS2). Requires original game assets. Topics: age-of-empires, dreamcast, homebrew, kallistios, sh4, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:21.319284+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game"
+      ]
+    },
+    {
+      "title": "Zumoly/tsfp-xbox-nx",
+      "url": "https://github.com/Zumoly/tsfp-xbox-nx",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T13:51:48Z",
+      "summary": "TimeSplitters: Future Perfect (original Xbox) static-recompilation port for Nintendo Switch. No game data: build from your own disc. Work in progress.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:21.318673+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 7,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "RetroWave64/re3-recomp",
+      "url": "https://github.com/RetroWave64/re3-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T14:07:41Z",
+      "summary": "Static recompilation of PC Resident Evil 3 (GOG) for Android, with a dual-screen tracker. No game data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:21.318141+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "NovaIMario/port-calloway",
+      "url": "https://github.com/NovaIMario/port-calloway",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-06T11:51:10Z",
+      "summary": "Original open-world driving game in the browser: procedural city, traffic and police AI, a police helicopter, taxi fares and story jobs. three.js, no build step. Topics: browser-game, game, game-ai, javascript, open-world, procedural-generation, threejs, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:19.103941+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webgl",
+        "Источник специализируется на портах; требуется проверить сам проект",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Ryadlagdim/snake-game-python-web",
+      "url": "https://github.com/Ryadlagdim/snake-game-python-web",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-06T10:54:51Z",
+      "summary": "Snake in real Python (pygame) running in the browser via WebAssembly (pygbag). Smooth graphics, touch controls.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:16.703263+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "firdausmntp/fingr",
+      "url": "https://github.com/firdausmntp/fingr",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-06T13:29:58Z",
+      "summary": "Browser-based arcade motion game studio powered by MediaPipe Tasks Vision, WebAssembly, and Web Audio API. 5 playable webcam & keyboard games running 100% client-side. Topics: browser-game, computer-vision, mediapipe, mediapipe-hands, webassembly, webcam, webcam-game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T14:17:16.699576+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, playable, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "robertjuniu/mhr-android",
+      "url": "https://github.com/robertjuniu/mhr-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-05T20:26:22Z",
+      "summary": "A native ARM64 port of Monster Hunter Rise: Sunbreak for Android, with a Vulkan renderer, frame generation and a setup that runs entirely on the phone. Bring your own game and keys. Topics: adreno, android, arm64, frame-generation, port, turnip, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T01:34:54.372938+00:00",
+      "check": {
+        "checked_at": "2026-12-06T14:17:30.906730+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A native ARM64 port of Monster Hunter Rise: Sunbreak for Android, with a Vulkan renderer, frame generation and a setup that runs entirely on the phone. Bring your own game and keys.",
+        "latest_release_url": "https://github.com/robertjuniu/mhr-android/releases/tag/v0.1.0",
+        "latest_release_name": "MHR Android 0.1.0",
+        "release_assets": [
+          {
+            "name": "MHR-Android-0.1.0.apk",
+            "url": "https://github.com/robertjuniu/mhr-android/releases/download/v0.1.0/MHR-Android-0.1.0.apk",
+            "size": 45446966
+          },
+          {
+            "name": "MHR-Android-0.1.0.apk.sha256.txt",
+            "url": "https://github.com/robertjuniu/mhr-android/releases/download/v0.1.0/MHR-Android-0.1.0.apk.sha256.txt",
+            "size": 88
+          }
+        ],
+        "releases": [
+          {
+            "name": "MHR Android 0.1.0",
+            "url": "https://github.com/robertjuniu/mhr-android/releases/tag/v0.1.0",
+            "published_at": "2026-12-05T19:59:09Z",
+            "assets": [
+              {
+                "name": "MHR-Android-0.1.0.apk",
+                "url": "https://github.com/robertjuniu/mhr-android/releases/download/v0.1.0/MHR-Android-0.1.0.apk",
+                "size": 45446966
+              },
+              {
+                "name": "MHR-Android-0.1.0.apk.sha256.txt",
+                "url": "https://github.com/robertjuniu/mhr-android/releases/download/v0.1.0/MHR-Android-0.1.0.apk.sha256.txt",
+                "size": 88
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "MHR-Android-0.1.0.apk",
+          "url": "https://github.com/robertjuniu/mhr-android/releases/download/v0.1.0/MHR-Android-0.1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "MHR-Android-0.1.0.apk.sha256.txt",
+          "url": "https://github.com/robertjuniu/mhr-android/releases/download/v0.1.0/MHR-Android-0.1.0.apk.sha256.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 5,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -44,7 +402,741 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T01:34:50.818665+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T14:17:32.579005+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Open Rune: native 64-bit Vulkan source port and remaster of Rune Classic for macOS, Windows, Linux, Steam Deck, and Android, with Jolt physics, Crest water, and cross-platform multiplayer. Original game data required.",
+        "latest_release_url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.6",
+        "latest_release_name": "Open Rune 1.2.6 (build 53)",
+        "release_assets": [
+          {
+            "name": "open-rune-1.2.6-android-arm64.apk",
+            "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-android-arm64.apk",
+            "size": 116323847
+          },
+          {
+            "name": "open-rune-1.2.6-linux-x64-client.tar.gz",
+            "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-linux-x64-client.tar.gz",
+            "size": 55908177
+          },
+          {
+            "name": "open-rune-1.2.6-linux-x64-dedicated-server.tar.gz",
+            "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-linux-x64-dedicated-server.tar.gz",
+            "size": 55912878
+          },
+          {
+            "name": "open-rune-1.2.6-windows-x64-client.zip",
+            "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-windows-x64-client.zip",
+            "size": 58644146
+          },
+          {
+            "name": "open-rune-1.2.6-windows-x64-dedicated-server.zip",
+            "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-windows-x64-dedicated-server.zip",
+            "size": 58644380
+          },
+          {
+            "name": "release-manifest.json",
+            "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/release-manifest.json",
+            "size": 1134
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/SHA256SUMS.txt",
+            "size": 630
+          }
+        ],
+        "releases": [
+          {
+            "name": "Open Rune 1.2.6 (build 53)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.6",
+            "published_at": "2026-12-06T06:51:58Z",
+            "assets": [
+              {
+                "name": "open-rune-1.2.6-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-android-arm64.apk",
+                "size": 116323847
+              },
+              {
+                "name": "open-rune-1.2.6-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-linux-x64-client.tar.gz",
+                "size": 55908177
+              },
+              {
+                "name": "open-rune-1.2.6-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-linux-x64-dedicated-server.tar.gz",
+                "size": 55912878
+              },
+              {
+                "name": "open-rune-1.2.6-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-windows-x64-client.zip",
+                "size": 58644146
+              },
+              {
+                "name": "open-rune-1.2.6-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-windows-x64-dedicated-server.zip",
+                "size": 58644380
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/release-manifest.json",
+                "size": 1134
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/SHA256SUMS.txt",
+                "size": 630
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.2.5 (build 52)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.5",
+            "published_at": "2026-12-06T03:16:19Z",
+            "assets": [
+              {
+                "name": "open-rune-1.2.5-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-android-arm64.apk",
+                "size": 116323847
+              },
+              {
+                "name": "open-rune-1.2.5-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-linux-x64-client.tar.gz",
+                "size": 55911618
+              },
+              {
+                "name": "open-rune-1.2.5-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-linux-x64-dedicated-server.tar.gz",
+                "size": 55915958
+              },
+              {
+                "name": "open-rune-1.2.5-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-windows-x64-client.zip",
+                "size": 58643489
+              },
+              {
+                "name": "open-rune-1.2.5-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-windows-x64-dedicated-server.zip",
+                "size": 58643818
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/release-manifest.json",
+                "size": 1134
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/SHA256SUMS.txt",
+                "size": 630
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.2.4 (build 51)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.4",
+            "published_at": "2026-12-05T21:18:04Z",
+            "assets": [
+              {
+                "name": "open-rune-1.2.4-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-arm64.apk",
+                "size": 130275219
+              },
+              {
+                "name": "open-rune-1.2.4-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-distribution-manifest.json",
+                "size": 246
+              },
+              {
+                "name": "open-rune-1.2.4-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.2.4-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-notices.zip",
+                "size": 531501
+              },
+              {
+                "name": "open-rune-1.2.4-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-linux-x64-client.tar.gz",
+                "size": 55903051
+              },
+              {
+                "name": "open-rune-1.2.4-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-linux-x64-dedicated-server.tar.gz",
+                "size": 55907905
+              },
+              {
+                "name": "open-rune-1.2.4-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-macos-arm64.zip",
+                "size": 74422649
+              },
+              {
+                "name": "open-rune-1.2.4-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-release-notes.md",
+                "size": 1378
+              },
+              {
+                "name": "open-rune-1.2.4-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-source.zip",
+                "size": 486850556
+              },
+              {
+                "name": "open-rune-1.2.4-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-windows-x64-client.zip",
+                "size": 25244320
+              },
+              {
+                "name": "open-rune-1.2.4-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-windows-x64-dedicated-server.zip",
+                "size": 25244757
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/release-manifest.json",
+                "size": 2030
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/SHA256SUMS.txt",
+                "size": 1246
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.2.3 (build 50)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.3",
+            "published_at": "2026-12-05T20:45:16Z",
+            "assets": [
+              {
+                "name": "open-rune-1.2.3-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-arm64.apk",
+                "size": 130275219
+              },
+              {
+                "name": "open-rune-1.2.3-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-distribution-manifest.json",
+                "size": 246
+              },
+              {
+                "name": "open-rune-1.2.3-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.2.3-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-notices.zip",
+                "size": 531501
+              },
+              {
+                "name": "open-rune-1.2.3-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-linux-x64-client.tar.gz",
+                "size": 55900122
+              },
+              {
+                "name": "open-rune-1.2.3-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-linux-x64-dedicated-server.tar.gz",
+                "size": 55906017
+              },
+              {
+                "name": "open-rune-1.2.3-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-macos-arm64.zip",
+                "size": 74422526
+              },
+              {
+                "name": "open-rune-1.2.3-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-release-notes.md",
+                "size": 3563
+              },
+              {
+                "name": "open-rune-1.2.3-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-source.zip",
+                "size": 486849527
+              },
+              {
+                "name": "open-rune-1.2.3-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-windows-x64-client.zip",
+                "size": 25238692
+              },
+              {
+                "name": "open-rune-1.2.3-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-windows-x64-dedicated-server.zip",
+                "size": 25239129
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/release-manifest.json",
+                "size": 2030
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/SHA256SUMS.txt",
+                "size": 1246
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.2.2 (build 49)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.2",
+            "published_at": "2026-12-05T19:30:41Z",
+            "assets": [
+              {
+                "name": "open-rune-1.2.2-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-arm64.apk",
+                "size": 130242451
+              },
+              {
+                "name": "open-rune-1.2.2-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-distribution-manifest.json",
+                "size": 2844
+              },
+              {
+                "name": "open-rune-1.2.2-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.2.2-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-notices.zip",
+                "size": 531501
+              },
+              {
+                "name": "open-rune-1.2.2-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-linux-x64-client.tar.gz",
+                "size": 55891320
+              },
+              {
+                "name": "open-rune-1.2.2-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-linux-x64-dedicated-server.tar.gz",
+                "size": 55894893
+              },
+              {
+                "name": "open-rune-1.2.2-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-macos-arm64.zip",
+                "size": 74416450
+              },
+              {
+                "name": "open-rune-1.2.2-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-release-notes.md",
+                "size": 1730
+              },
+              {
+                "name": "open-rune-1.2.2-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-source.zip",
+                "size": 486306303
+              },
+              {
+                "name": "open-rune-1.2.2-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-windows-x64-client.zip",
+                "size": 25001363
+              },
+              {
+                "name": "open-rune-1.2.2-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-windows-x64-dedicated-server.zip",
+                "size": 25001800
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/release-manifest.json",
+                "size": 2044
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/SHA256SUMS.txt",
+                "size": 1158
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.2.1 (build 48)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.1",
+            "published_at": "2026-12-05T18:48:00Z",
+            "assets": [
+              {
+                "name": "open-rune-1.2.1-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-arm64.apk",
+                "size": 130193299
+              },
+              {
+                "name": "open-rune-1.2.1-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-distribution-manifest.json",
+                "size": 2844
+              },
+              {
+                "name": "open-rune-1.2.1-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.2.1-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-notices.zip",
+                "size": 531501
+              },
+              {
+                "name": "open-rune-1.2.1-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-linux-x64-client.tar.gz",
+                "size": 55880700
+              },
+              {
+                "name": "open-rune-1.2.1-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-linux-x64-dedicated-server.tar.gz",
+                "size": 55886351
+              },
+              {
+                "name": "open-rune-1.2.1-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-macos-arm64.zip",
+                "size": 74400995
+              },
+              {
+                "name": "open-rune-1.2.1-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-release-notes.md",
+                "size": 1800
+              },
+              {
+                "name": "open-rune-1.2.1-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-source.zip",
+                "size": 482657519
+              },
+              {
+                "name": "open-rune-1.2.1-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-windows-x64-client.zip",
+                "size": 25004693
+              },
+              {
+                "name": "open-rune-1.2.1-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-windows-x64-dedicated-server.zip",
+                "size": 25005130
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/release-manifest.json",
+                "size": 2044
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/SHA256SUMS.txt",
+                "size": 1158
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.2.0 (build 47)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.2.0",
+            "published_at": "2026-12-05T07:19:25Z",
+            "assets": [
+              {
+                "name": "open-rune-1.2.0-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-arm64.apk",
+                "size": 130176915
+              },
+              {
+                "name": "open-rune-1.2.0-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-distribution-manifest.json",
+                "size": 2878
+              },
+              {
+                "name": "open-rune-1.2.0-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.2.0-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-notices.zip",
+                "size": 531501
+              },
+              {
+                "name": "open-rune-1.2.0-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-linux-x64-client.tar.gz",
+                "size": 55880350
+              },
+              {
+                "name": "open-rune-1.2.0-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-linux-x64-dedicated-server.tar.gz",
+                "size": 55884251
+              },
+              {
+                "name": "open-rune-1.2.0-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-macos-arm64.zip",
+                "size": 74396629
+              },
+              {
+                "name": "open-rune-1.2.0-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-release-notes.md",
+                "size": 2993
+              },
+              {
+                "name": "open-rune-1.2.0-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-source.zip",
+                "size": 482656042
+              },
+              {
+                "name": "open-rune-1.2.0-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-windows-x64-client.zip",
+                "size": 24982518
+              },
+              {
+                "name": "open-rune-1.2.0-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-windows-x64-dedicated-server.zip",
+                "size": 24982955
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/release-manifest.json",
+                "size": 2172
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/SHA256SUMS.txt",
+                "size": 1246
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.1.0 (build 46)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.1.0",
+            "published_at": "2026-12-05T06:38:57Z",
+            "assets": [
+              {
+                "name": "open-rune-1.1.0-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-arm64.apk",
+                "size": 130176915
+              },
+              {
+                "name": "open-rune-1.1.0-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-distribution-manifest.json",
+                "size": 2878
+              },
+              {
+                "name": "open-rune-1.1.0-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.1.0-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-notices.zip",
+                "size": 531499
+              },
+              {
+                "name": "open-rune-1.1.0-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-linux-x64-client.tar.gz",
+                "size": 55872809
+              },
+              {
+                "name": "open-rune-1.1.0-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-linux-x64-dedicated-server.tar.gz",
+                "size": 55874547
+              },
+              {
+                "name": "open-rune-1.1.0-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-macos-arm64.zip",
+                "size": 74392929
+              },
+              {
+                "name": "open-rune-1.1.0-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-release-notes.md",
+                "size": 2527
+              },
+              {
+                "name": "open-rune-1.1.0-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-source.zip",
+                "size": 482653084
+              },
+              {
+                "name": "open-rune-1.1.0-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-windows-x64-client.zip",
+                "size": 25122087
+              },
+              {
+                "name": "open-rune-1.1.0-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-windows-x64-dedicated-server.zip",
+                "size": 25122524
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/release-manifest.json",
+                "size": 2172
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/SHA256SUMS.txt",
+                "size": 1246
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.0.9 (build 45)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.0.9",
+            "published_at": "2026-12-05T06:01:16Z",
+            "assets": [
+              {
+                "name": "open-rune-1.0.9-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-arm64.apk",
+                "size": 130144147
+              },
+              {
+                "name": "open-rune-1.0.9-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-distribution-manifest.json",
+                "size": 2878
+              },
+              {
+                "name": "open-rune-1.0.9-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.0.9-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-notices.zip",
+                "size": 531501
+              },
+              {
+                "name": "open-rune-1.0.9-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-linux-x64-client.tar.gz",
+                "size": 55852366
+              },
+              {
+                "name": "open-rune-1.0.9-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-linux-x64-dedicated-server.tar.gz",
+                "size": 55856546
+              },
+              {
+                "name": "open-rune-1.0.9-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-macos-arm64.zip",
+                "size": 74376063
+              },
+              {
+                "name": "open-rune-1.0.9-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-release-notes.md",
+                "size": 3557
+              },
+              {
+                "name": "open-rune-1.0.9-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-source.zip",
+                "size": 482643656
+              },
+              {
+                "name": "open-rune-1.0.9-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-windows-x64-client.zip",
+                "size": 25148257
+              },
+              {
+                "name": "open-rune-1.0.9-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-windows-x64-dedicated-server.zip",
+                "size": 25148694
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/release-manifest.json",
+                "size": 2172
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/SHA256SUMS.txt",
+                "size": 1246
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Open Rune 1.0.8 (build 44)",
+            "url": "https://github.com/Mokomis/open-rune/releases/tag/v1.0.8",
+            "published_at": "2026-12-05T04:54:01Z",
+            "assets": [
+              {
+                "name": "open-rune-1.0.8-android-arm64.apk",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-arm64.apk",
+                "size": 130111379
+              },
+              {
+                "name": "open-rune-1.0.8-android-distribution-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-distribution-manifest.json",
+                "size": 2878
+              },
+              {
+                "name": "open-rune-1.0.8-android-lgpl-sources.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-lgpl-sources.zip",
+                "size": 1157112
+              },
+              {
+                "name": "open-rune-1.0.8-android-notices.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-notices.zip",
+                "size": 531501
+              },
+              {
+                "name": "open-rune-1.0.8-linux-x64-client.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-linux-x64-client.tar.gz",
+                "size": 55837544
+              },
+              {
+                "name": "open-rune-1.0.8-linux-x64-dedicated-server.tar.gz",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-linux-x64-dedicated-server.tar.gz",
+                "size": 55840597
+              },
+              {
+                "name": "open-rune-1.0.8-macos-arm64.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-macos-arm64.zip",
+                "size": 74362116
+              },
+              {
+                "name": "open-rune-1.0.8-release-notes.md",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-release-notes.md",
+                "size": 2309
+              },
+              {
+                "name": "open-rune-1.0.8-source.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-source.zip",
+                "size": 482636335
+              },
+              {
+                "name": "open-rune-1.0.8-windows-x64-client.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-windows-x64-client.zip",
+                "size": 24934303
+              },
+              {
+                "name": "open-rune-1.0.8-windows-x64-dedicated-server.zip",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-windows-x64-dedicated-server.zip",
+                "size": 24934740
+              },
+              {
+                "name": "release-manifest.json",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/release-manifest.json",
+                "size": 2172
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/SHA256SUMS.txt",
+                "size": 1246
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -61,10 +1153,602 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "open-rune-1.2.6-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.2.6-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.6-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.6-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.6-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/open-rune-1.2.6-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.6/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.5-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.2.5-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.5-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.5-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.5-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/open-rune-1.2.5-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.5/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.4-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.2.4-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.4-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.4-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.4-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.4-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.4-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.4-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.4-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.4-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.4-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/open-rune-1.2.4-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.4/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.3-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.2.3-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.3-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.3-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.3-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.3-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.3-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.3-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.3-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.3-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.3-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/open-rune-1.2.3-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.3/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.2-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.2.2-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.2-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.2-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.2-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.2-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.2-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.2-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.2-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.2-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.2-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/open-rune-1.2.2-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.1-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.2.1-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.1-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.1-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.1-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.1-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.1-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.1-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.1-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.1-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.1-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/open-rune-1.2.1-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.0-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.2.0-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.0-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.0-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.0-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.0-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.0-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.0-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.2.0-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.0-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.2.0-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/open-rune-1.2.0-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.2.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.1.0-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.1.0-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.1.0-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.1.0-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.1.0-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.1.0-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.1.0-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.1.0-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.1.0-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.1.0-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.1.0-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/open-rune-1.1.0-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.0.9-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.0.9-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.0.9-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.9-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.9-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.9-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.9-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.9-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.0.9-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.9-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.9-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/open-rune-1.0.9-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.9/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.0.8-android-arm64.apk",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "open-rune-1.0.8-android-distribution-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-distribution-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.0.8-android-lgpl-sources.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-lgpl-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.8-android-notices.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-android-notices.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.8-linux-x64-client.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-linux-x64-client.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.8-linux-x64-dedicated-server.tar.gz",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-linux-x64-dedicated-server.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.8-macos-arm64.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.8-release-notes.md",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-release-notes.md",
+          "type": "other_file"
+        },
+        {
+          "name": "open-rune-1.0.8-source.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.8-windows-x64-client.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-windows-x64-client.zip",
+          "type": "archive"
+        },
+        {
+          "name": "open-rune-1.0.8-windows-x64-dedicated-server.zip",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/open-rune-1.0.8-windows-x64-dedicated-server.zip",
+          "type": "archive"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/release-manifest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mokomis/open-rune/releases/download/v1.0.8/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -82,7 +1766,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T01:34:48.882503+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T14:17:34.224249+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Whiplash (original Xbox, 2003) as a native Windows and Linux PC port: a static recompilation with full resolution, real widescreen, Vulkan, FSR 1 and controller prompts. Bring your own copy of the game. Made with AI (Claude).",
+        "latest_release_url": "https://github.com/whiplash-unchained/Unchained/releases/tag/Unchained",
+        "latest_release_name": "Whiplash | Unchained",
+        "release_assets": [
+          {
+            "name": "Unchained-0.1.3-Windows-x64-Setup.7z",
+            "url": "https://github.com/whiplash-unchained/Unchained/releases/download/Unchained/Unchained-0.1.3-Windows-x64-Setup.7z",
+            "size": 97860021
+          }
+        ],
+        "releases": [
+          {
+            "name": "Whiplash | Unchained",
+            "url": "https://github.com/whiplash-unchained/Unchained/releases/tag/Unchained",
+            "published_at": "2026-12-05T23:54:28Z",
+            "assets": [
+              {
+                "name": "Unchained-0.1.3-Windows-x64-Setup.7z",
+                "url": "https://github.com/whiplash-unchained/Unchained/releases/download/Unchained/Unchained-0.1.3-Windows-x64-Setup.7z",
+                "size": 97860021
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -97,9 +1819,16 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Unchained-0.1.3-Windows-x64-Setup.7z",
+          "url": "https://github.com/whiplash-unchained/Unchained/releases/download/Unchained/Unchained-0.1.3-Windows-x64-Setup.7z",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -117,7 +1846,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T01:34:48.881485+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T14:17:35.716736+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Linux (x86_64) static recompilation port of Tony Hawk's American Wasteland (Xbox 360) powered by ReXGlue and a custom Vulkan renderer (4K/120+ FPS, ultrawide, post-processing & web Mod Studio). Requires a legal Xbox 360 copy — no game assets included.",
+        "latest_release_url": "https://github.com/yishirou-01/wasteland-recomp/releases/tag/v1.0.0",
+        "latest_release_name": "Wasteland Recomp v1.0.0",
+        "release_assets": [
+          {
+            "name": "rexglue-sdk-linux-amd64.tar.xz",
+            "url": "https://github.com/yishirou-01/wasteland-recomp/releases/download/v1.0.0/rexglue-sdk-linux-amd64.tar.xz",
+            "size": 19538560
+          },
+          {
+            "name": "rexglue-sdk-linux-amd64.tar.xz.sha256",
+            "url": "https://github.com/yishirou-01/wasteland-recomp/releases/download/v1.0.0/rexglue-sdk-linux-amd64.tar.xz.sha256",
+            "size": 97
+          }
+        ],
+        "releases": [
+          {
+            "name": "Wasteland Recomp v1.0.0",
+            "url": "https://github.com/yishirou-01/wasteland-recomp/releases/tag/v1.0.0",
+            "published_at": "2026-12-05T22:19:00Z",
+            "assets": [
+              {
+                "name": "rexglue-sdk-linux-amd64.tar.xz",
+                "url": "https://github.com/yishirou-01/wasteland-recomp/releases/download/v1.0.0/rexglue-sdk-linux-amd64.tar.xz",
+                "size": 19538560
+              },
+              {
+                "name": "rexglue-sdk-linux-amd64.tar.xz.sha256",
+                "url": "https://github.com/yishirou-01/wasteland-recomp/releases/download/v1.0.0/rexglue-sdk-linux-amd64.tar.xz.sha256",
+                "size": 97
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -130,9 +1907,21 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "rexglue-sdk-linux-amd64.tar.xz",
+          "url": "https://github.com/yishirou-01/wasteland-recomp/releases/download/v1.0.0/rexglue-sdk-linux-amd64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "rexglue-sdk-linux-amd64.tar.xz.sha256",
+          "url": "https://github.com/yishirou-01/wasteland-recomp/releases/download/v1.0.0/rexglue-sdk-linux-amd64.tar.xz.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -150,7 +1939,301 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T01:34:48.880540+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T14:17:37.289674+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+        "latest_release_url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/st-v0.5.8",
+        "latest_release_name": "Spirit Tracks Recomp v0.5.8",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SHA256SUMS.txt",
+            "size": 261
+          },
+          {
+            "name": "SpiritTracks-x86_64.AppImage",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks-x86_64.AppImage",
+            "size": 21125624
+          },
+          {
+            "name": "SpiritTracks.apk",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks.apk",
+            "size": 78052526
+          },
+          {
+            "name": "SpiritTracks.exe",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks.exe",
+            "size": 150219264
+          }
+        ],
+        "releases": [
+          {
+            "name": "Spirit Tracks Recomp v0.5.8",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/st-v0.5.8",
+            "published_at": "2026-12-06T02:43:16Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SHA256SUMS.txt",
+                "size": 261
+              },
+              {
+                "name": "SpiritTracks-x86_64.AppImage",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks-x86_64.AppImage",
+                "size": 21125624
+              },
+              {
+                "name": "SpiritTracks.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks.apk",
+                "size": 78052526
+              },
+              {
+                "name": "SpiritTracks.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks.exe",
+                "size": 150219264
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.8",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/ph-v0.4.8",
+            "published_at": "2026-12-06T02:41:40Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass-x86_64.AppImage",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/PhantomHourglass-x86_64.AppImage",
+                "size": 20830712
+              },
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/PhantomHourglass.apk",
+                "size": 77596399
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/PhantomHourglass.exe",
+                "size": 147337728
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/SHA256SUMS.txt",
+                "size": 273
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.7",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/v0.4.7",
+            "published_at": "2026-12-02T19:02:57Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass-x86_64.AppImage",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/PhantomHourglass-x86_64.AppImage",
+                "size": 20457976
+              },
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/PhantomHourglass.apk",
+                "size": 77555465
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/PhantomHourglass.exe",
+                "size": 147256320
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/SHA256SUMS.txt",
+                "size": 273
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.6",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/v0.4.6",
+            "published_at": "2026-12-02T18:06:16Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass-x86_64.AppImage",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/PhantomHourglass-x86_64.AppImage",
+                "size": 20339192
+              },
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/PhantomHourglass.apk",
+                "size": 77549805
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/PhantomHourglass.exe",
+                "size": 147221504
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/SHA256SUMS.txt",
+                "size": 273
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.5",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/v0.4.5",
+            "published_at": "2026-12-02T04:13:40Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.5/PhantomHourglass.apk",
+                "size": 77540061
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.5/PhantomHourglass.exe",
+                "size": 147200000
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.5/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Linux test build 1 (clang)",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/linux-test-1",
+            "published_at": "2026-12-02T17:33:05Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass-x86_64.AppImage",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/linux-test-1/PhantomHourglass-x86_64.AppImage",
+                "size": 20580856
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/linux-test-1/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.4 (hotfix)",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/v0.4.4",
+            "published_at": "2026-12-01T18:38:22Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.4/PhantomHourglass.apk",
+                "size": 77539345
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.4/PhantomHourglass.exe",
+                "size": 147200000
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.4/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.3",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/v0.4.3",
+            "published_at": "2026-12-01T16:13:32Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.3/PhantomHourglass.apk",
+                "size": 77538609
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.3/PhantomHourglass.exe",
+                "size": 147199488
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.3/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.2",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/v0.4.2",
+            "published_at": "2026-11-30T15:53:14Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.2/PhantomHourglass.apk",
+                "size": 77516861
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.2/PhantomHourglass.exe",
+                "size": 147155456
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.2/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Hourglass Recomp v0.4.1",
+            "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/v0.4.1",
+            "published_at": "2026-11-30T13:48:56Z",
+            "assets": [
+              {
+                "name": "PhantomHourglass.apk",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.1/PhantomHourglass.apk",
+                "size": 77515249
+              },
+              {
+                "name": "PhantomHourglass.exe",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.1/PhantomHourglass.exe",
+                "size": 147155456
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.1/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -167,10 +2250,177 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SpiritTracks-x86_64.AppImage",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpiritTracks.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpiritTracks.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.5.8/SpiritTracks.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "PhantomHourglass-x86_64.AppImage",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/PhantomHourglass-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/ph-v0.4.8/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass-x86_64.AppImage",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/PhantomHourglass-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.7/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass-x86_64.AppImage",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/PhantomHourglass-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.6/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.5/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.5/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.5/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass-x86_64.AppImage",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/linux-test-1/PhantomHourglass-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/linux-test-1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.4/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.4/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.4/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.3/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.3/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.3/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.2/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.2/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomHourglass.apk",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.1/PhantomHourglass.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PhantomHourglass.exe",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.1/PhantomHourglass.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/v0.4.1/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -188,7 +2438,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T01:34:40.996795+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T14:17:38.893207+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Personal browser port of Max Payne 2: x86 to C to WebAssembly translation with a WebGL 2 host layer. No game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -785,22 +3052,212 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:37.663434+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-06T14:17:40.312433+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Bud Tucker in Double Trouble (DOS, 1996) to native C: HD, 4K, mods. Runs on Windows, Linux, Steam Deck and 64-bit ARM (Raspberry Pi, ClockworkPi), with no tools to install. Works with the French, US, German, Polish and Spanish versions. Original game required",
+        "latest_release_url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/tag/v0.2.0",
+        "latest_release_name": "DoubleTroubleRecomp v0.2.0",
+        "release_assets": [
+          {
+            "name": "DoubleTroubleRecomp-v0.2.0-aarch64.AppImage",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-aarch64.AppImage",
+            "size": 67844616
+          },
+          {
+            "name": "DoubleTroubleRecomp-v0.2.0-Linux-arm64.tar.xz",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-Linux-arm64.tar.xz",
+            "size": 63747156
+          },
+          {
+            "name": "DoubleTroubleRecomp-v0.2.0-Linux-x64.tar.xz",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-Linux-x64.tar.xz",
+            "size": 68932708
+          },
+          {
+            "name": "DoubleTroubleRecomp-v0.2.0-x86_64.AppImage",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-x86_64.AppImage",
+            "size": 71559672
+          },
+          {
+            "name": "DoubleTroubleRecomp-v0.2.0.zip",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0.zip",
+            "size": 101636814
+          }
+        ],
+        "releases": [
+          {
+            "name": "DoubleTroubleRecomp v0.2.0",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/tag/v0.2.0",
+            "published_at": "2026-12-06T11:52:51Z",
+            "assets": [
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-aarch64.AppImage",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-aarch64.AppImage",
+                "size": 67844616
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-Linux-arm64.tar.xz",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-Linux-arm64.tar.xz",
+                "size": 63747156
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-Linux-x64.tar.xz",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-Linux-x64.tar.xz",
+                "size": 68932708
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-x86_64.AppImage",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-x86_64.AppImage",
+                "size": 71559672
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0.zip",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0.zip",
+                "size": 101636814
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DoubleTroubleRecomp v0.2.0-test.3 (test)",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/tag/v0.2.0-test.3",
+            "published_at": "2026-12-06T10:33:47Z",
+            "assets": [
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-test.3-aarch64.AppImage",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-aarch64.AppImage",
+                "size": 54102536
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-test.3-Linux-arm64.tar.xz",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-Linux-arm64.tar.xz",
+                "size": 51177372
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-test.3-Linux-x64.tar.xz",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-Linux-x64.tar.xz",
+                "size": 55919596
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-test.3-x86_64.AppImage",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-x86_64.AppImage",
+                "size": 57448952
+              },
+              {
+                "name": "DoubleTroubleRecomp-v0.2.0-test.3.zip",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3.zip",
+                "size": 101415489
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-06T03:52:03Z",
+            "assets": [
+              {
+                "name": "DoubleTroubleRecomp-v0.1.0.zip",
+                "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.1.0/DoubleTroubleRecomp-v0.1.0.zip",
+                "size": 28046879
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
-      "relevance_score": 11,
+      "build_links": [
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-aarch64.AppImage",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-aarch64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-Linux-arm64.tar.xz",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-Linux-arm64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-Linux-x64.tar.xz",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-Linux-x64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-x86_64.AppImage",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0.zip",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0/DoubleTroubleRecomp-v0.2.0.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-test.3-aarch64.AppImage",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-aarch64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-test.3-Linux-arm64.tar.xz",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-Linux-arm64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-test.3-Linux-x64.tar.xz",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-Linux-x64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-test.3-x86_64.AppImage",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.2.0-test.3.zip",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.2.0-test.3/DoubleTroubleRecomp-v0.2.0-test.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DoubleTroubleRecomp-v0.1.0.zip",
+          "url": "https://github.com/Linkatplug/DoubleTroubleRecomp/releases/download/v0.1.0/DoubleTroubleRecomp-v0.1.0.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
         "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, original game"
+        "Есть игровые/платформенные признаки: game, original game, windows, linux"
       ]
     },
     {
@@ -812,7 +3269,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:37.662496+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T14:17:41.879704+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "KingLife v1.2: native Windows PC port of My Life as a King (WiiWare) by static recompilation. Frame rate up to 120 FPS, texture packs, sun-lit normal maps, modern free camera, keyboard and mouse, controllers, 16:9, DLC. No game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
