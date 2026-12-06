@@ -1,7 +1,220 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-05T14:08:57.345237+00:00",
+  "last_updated": "2026-12-06T01:35:08.793741+00:00",
   "candidates": [
+    {
+      "title": "robertjuniu/mhr-android",
+      "url": "https://github.com/robertjuniu/mhr-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-05T20:26:22Z",
+      "summary": "A native ARM64 port of Monster Hunter Rise: Sunbreak for Android, with a Vulkan renderer, frame generation and a setup that runs entirely on the phone. Bring your own game and keys. Topics: adreno, android, arm64, frame-generation, port, turnip, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T01:34:54.372938+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Mokomis/open-rune",
+      "url": "https://github.com/Mokomis/open-rune",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-05T23:01:05Z",
+      "summary": "Open Rune: native 64-bit Vulkan source port and remaster of Rune Classic for macOS, Windows, Linux, Steam Deck, and Android, with Jolt physics, Crest water, and cross-platform multiplayer. Original game data required. Topics: android, cpp20, game-engine, jolt-physics, linux, macos, multiplayer, open-rune, rune-classic, source-port, steam-deck, surrealengine, unreal-engine-1, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T01:34:50.818665+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port, source-port",
+        "Есть игровые/платформенные признаки: game, original game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "whiplash-unchained/Unchained",
+      "url": "https://github.com/whiplash-unchained/Unchained",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-05T23:54:28Z",
+      "summary": "Whiplash (original Xbox, 2003) as a native Windows and Linux PC port: a static recompilation with full resolution, real widescreen, Vulkan, FSR 1 and controller prompts. Bring your own copy of the game. Made with AI (Claude).",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T01:34:48.882503+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "yishirou-01/wasteland-recomp",
+      "url": "https://github.com/yishirou-01/wasteland-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T00:18:13Z",
+      "summary": "Native Linux (x86_64) static recompilation port of Tony Hawk's American Wasteland (Xbox 360) powered by ReXGlue and a custom Vulkan renderer (4K/120+ FPS, ultrawide, post-processing & web Mod Studio). Requires a legal Xbox 360 copy — no game assets included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T01:34:48.881485+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "dguillot-gh/phantom-tracks",
+      "url": "https://github.com/dguillot-gh/phantom-tracks",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T01:33:07Z",
+      "summary": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T01:34:48.880540+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, android"
+      ]
+    },
+    {
+      "title": "tanmayhutt/max-payne-2-web",
+      "url": "https://github.com/tanmayhutt/max-payne-2-web",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-05T23:31:02Z",
+      "summary": "Personal browser port of Max Payne 2: x86 to C to WebAssembly translation with a WebGL 2 host layer. No game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-06T01:34:40.996795+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, webgl"
+      ]
+    },
     {
       "title": "zwaetschge/superhot-android",
       "url": "https://github.com/zwaetschge/superhot-android",
@@ -11,7 +224,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:43.221291+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:34:58.363580+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Clean-room Android (arm64-v8a) Lazy JIT compatibility port of SUPERHOT (Unity 2020.3 Linux x86-64, Cranelift ARM64 JIT, Native Vulkan + Mono) — bring your own copy, no game files included",
+        "latest_release_url": "https://github.com/zwaetschge/superhot-android/releases/tag/v0.1.0",
+        "latest_release_name": "SUPERHOT Android v0.1.0 (Clean-Room Lazy JIT)",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/zwaetschge/superhot-android/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 98
+          },
+          {
+            "name": "SUPERHOT-Android-Lazy-0.1.0.apk",
+            "url": "https://github.com/zwaetschge/superhot-android/releases/download/v0.1.0/SUPERHOT-Android-Lazy-0.1.0.apk",
+            "size": 3545054
+          }
+        ],
+        "releases": [
+          {
+            "name": "SUPERHOT Android v0.1.0 (Clean-Room Lazy JIT)",
+            "url": "https://github.com/zwaetschge/superhot-android/releases/tag/v0.1.0",
+            "published_at": "2026-12-04T21:44:29Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/superhot-android/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 98
+              },
+              {
+                "name": "SUPERHOT-Android-Lazy-0.1.0.apk",
+                "url": "https://github.com/zwaetschge/superhot-android/releases/download/v0.1.0/SUPERHOT-Android-Lazy-0.1.0.apk",
+                "size": 3545054
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -28,10 +289,22 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/superhot-android/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SUPERHOT-Android-Lazy-0.1.0.apk",
+          "url": "https://github.com/zwaetschge/superhot-android/releases/download/v0.1.0/SUPERHOT-Android-Lazy-0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -49,7 +322,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:43.218110+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:34:59.660511+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Android port of Undertale: Stronger Than You (CYF / LÖVE2D).",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -83,7 +373,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:39.517325+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:35:00.934569+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Experimental Astral Chain PS5 homebrew source port. Build with your own game files.",
+        "latest_release_url": "https://github.com/FSKiller/Prospero-Chain/releases/tag/01.000.001",
+        "latest_release_name": "Prospero Chain PS5 01.000.001",
+        "release_assets": [
+          {
+            "name": "Prospero-Chain-PS5-01.000.001.zip",
+            "url": "https://github.com/FSKiller/Prospero-Chain/releases/download/01.000.001/Prospero-Chain-PS5-01.000.001.zip",
+            "size": 124801
+          }
+        ],
+        "releases": [
+          {
+            "name": "Prospero Chain PS5 01.000.001",
+            "url": "https://github.com/FSKiller/Prospero-Chain/releases/tag/01.000.001",
+            "published_at": "2026-12-05T00:16:21Z",
+            "assets": [
+              {
+                "name": "Prospero-Chain-PS5-01.000.001.zip",
+                "url": "https://github.com/FSKiller/Prospero-Chain/releases/download/01.000.001/Prospero-Chain-PS5-01.000.001.zip",
+                "size": 124801
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -92,8 +420,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "Prospero-Chain-PS5-01.000.001.zip",
+          "url": "https://github.com/FSKiller/Prospero-Chain/releases/download/01.000.001/Prospero-Chain-PS5-01.000.001.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 4,
       "relevance_status": "possible",
       "relevance_reasons": [
@@ -110,7 +446,69 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:37.667168+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:35:02.241040+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A Windows and Linux PC port of the Original Xbox game Breakdown (Namco, 2004), built by static recompilation. No game code or assets included; you supply your own copy",
+        "latest_release_url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/tag/v0.8",
+        "latest_release_name": "Breakdown PC v0.8",
+        "release_assets": [
+          {
+            "name": "Breakdown-Linux-x64.tar.gz",
+            "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8/Breakdown-Linux-x64.tar.gz",
+            "size": 144090812
+          },
+          {
+            "name": "Breakdown-Windows-x64.zip",
+            "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8/Breakdown-Windows-x64.zip",
+            "size": 61599984
+          }
+        ],
+        "releases": [
+          {
+            "name": "Breakdown PC v0.8",
+            "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/tag/v0.8",
+            "published_at": "2026-11-22T12:16:05Z",
+            "assets": [
+              {
+                "name": "Breakdown-Linux-x64.tar.gz",
+                "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8/Breakdown-Linux-x64.tar.gz",
+                "size": 144090812
+              },
+              {
+                "name": "Breakdown-Windows-x64.zip",
+                "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8/Breakdown-Windows-x64.zip",
+                "size": 61599984
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breakdown PC v0.7",
+            "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/tag/v0.7",
+            "published_at": "2026-11-13T11:43:33Z",
+            "assets": [
+              {
+                "name": "Breakdown.zip",
+                "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.7/Breakdown.zip",
+                "size": 61399404
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -125,9 +523,26 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Breakdown-Linux-x64.tar.gz",
+          "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8/Breakdown-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Breakdown-Windows-x64.zip",
+          "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.8/Breakdown-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Breakdown.zip",
+          "url": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/releases/download/v0.7/Breakdown.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -145,7 +560,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:37.666172+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:35:03.638012+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial static recompilation of Sonic Unleashed (Wii) for native PC. Built from scratch to bring the classic Wii/PS2 experience to modern systems with unlocked framerates, widescreen support, customizable controls, and native Linux & Windows compatibility. Requires a legally dumped game ISO.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -180,7 +612,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:37.665387+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:35:04.929865+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Linux port of NCAA Basketball 10 (Xbox 360) via ReXGlue static recompilation. Bring your own game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -213,7 +662,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:37.664788+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:35:06.215027+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "inFAMOUS 2 (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+        "latest_release_url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/tag/v0.1.0",
+        "latest_release_name": "inFAMOUS 2 for iOS 0.1.0",
+        "release_assets": [
+          {
+            "name": "inFAMOUS2-iOS.ipa",
+            "url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+            "size": 32796293
+          }
+        ],
+        "releases": [
+          {
+            "name": "inFAMOUS 2 for iOS 0.1.0",
+            "url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/tag/v0.1.0",
+            "published_at": "2026-12-05T12:34:06Z",
+            "assets": [
+              {
+                "name": "inFAMOUS2-iOS.ipa",
+                "url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+                "size": 32796293
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -222,8 +709,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "inFAMOUS2-iOS.ipa",
+          "url": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+          "type": "ios_package"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -240,7 +735,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-05T14:08:37.664176+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-06T01:35:07.527229+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Static recompilation of Battle Realms: Zen Edition to ARM64 Android (work in progress). No game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
