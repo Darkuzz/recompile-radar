@@ -1,7 +1,464 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-06T14:17:43.322757+00:00",
+  "last_updated": "2026-12-07T01:48:50.821441+00:00",
   "candidates": [
+    {
+      "title": "zwaetschge/assassins-creed-brotherhood-android",
+      "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-06T20:35:09Z",
+      "summary": "Build-it-yourself Android (arm64) port of the PC game Assassin's Creed: Brotherhood via static recompilation & on-device Lazy JIT - bring your own copy, no game files included Topics: android, arm64, assassins-creed-brotherhood, direct3d9, dxvk, game-port, recompilation, static-recompilation, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:34.393979+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android build"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "zwaetschge/schedule-1-android",
+      "url": "https://github.com/zwaetschge/schedule-1-android",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T01:26:16Z",
+      "summary": "Clean-room Android (arm64-v8a) Lazy JIT & static recompilation port of Schedule I (Unity 2022.3 IL2CPP, native Vulkan, Cranelift ARM64 JIT) — Bring Your Own Game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.283312+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "arm64-v8a"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "IGVartolu/halo2-ios-port",
+      "url": "https://github.com/IGVartolu/halo2-ios-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T22:24:36Z",
+      "summary": "Halo 2 iOS: unofficial notes on a native iPad and iPhone port via static recompilation (Metal, MetalFX, touch controls). No game files, code or builds. Not affiliated with Microsoft or Bungie.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.282713+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "jeremybris/Riddick-Recompiled",
+      "url": "https://github.com/jeremybris/Riddick-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T22:32:18Z",
+      "summary": "Unofficial native PC port (static recompilation) of the Xbox version of The Chronicles of Riddick: Escape from Butcher Bay. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.282176+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "ElGuslml/TBRBRecomp",
+      "url": "https://github.com/ElGuslml/TBRBRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T23:03:46Z",
+      "summary": "🎸 The Beatles: Rock Band (Xbox 360, 2009) as a native Windows port. A static recompilation with Vulkan graphics, ultrawide, up to 240 FPS, guitar/drums/mic support and a launcher. No emulator. Requires your own game ISO. Topics: beatles-rock-band, game-preservation, music-game, native-port, pc-port, recompilation, rexglue, rock-band, rythm-game, static-recompilation, the-beatles, vulkan, windows, xbox-360, xbox360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.281377+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "muhammadalp519191-arch/infamous-2-port",
+      "url": "https://github.com/muhammadalp519191-arch/infamous-2-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T01:05:07Z",
+      "summary": "Infamous 2 Port: Static Recompilation and Vulkan Renderer for Local Game Files Topics: infamous-2, linux, ps3, recompilation, static-recompilation, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.280561+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "SideKickSpam/devils-third-recomp",
+      "url": "https://github.com/SideKickSpam/devils-third-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-06T23:58:55Z",
+      "summary": "Native PC port of Devil's Third (Wii U) by static recompilation. Requires your own legally obtained copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.280065+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "chrisvjrooyen/Drakan2PC",
+      "url": "https://github.com/chrisvjrooyen/Drakan2PC",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T01:45:58Z",
+      "summary": "Drakan: The Ancients' Gates (PS2) static recompilation to native Windows and the browser. Bring your own disc; no game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.279584+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "sumeriangod/goodjobrecomp",
+      "url": "https://github.com/sumeriangod/goodjobrecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T00:16:51Z",
+      "summary": "Native Windows port (Linux in testing) of Good Job! (v1.0.0) by static recompilation. Bring your own NSP / XCI or extracted game files: no game code or assets included. Topics: il2cpp, nintendo-switch, pc-port, static-recompilation, unity, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.279031+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "IGVartolu/halo-reach-ios",
+      "url": "https://github.com/IGVartolu/halo-reach-ios",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T00:23:25Z",
+      "summary": "Halo Reach iOS: unofficial notes on a native iPhone and iPad port via static recompilation. No game files or builds.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.278483+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "KG2G/vcop3-recomp",
+      "url": "https://github.com/KG2G/vcop3-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T00:31:11Z",
+      "summary": "Static recompilation of Virtua Cop 3 (Sega Chihiro arcade) to native Windows and Linux, including the Steam Deck. Features: widescreen · up to 8x resolution · Vulkan / OpenGL · lightguns, Wiimotes and gamepads · recoil outputs. No game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.277884+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "eaxiumnet/swbf3-recomp",
+      "url": "https://github.com/eaxiumnet/swbf3-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T01:29:08Z",
+      "summary": "Open static recompilation of Star Wars Battlefront III (Wii r2.91120a) on wiikit. Bring your own disc; no game code or data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.277264+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "asomimlrxd/Starfall",
+      "url": "https://github.com/asomimlrxd/Starfall",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T00:51:34Z",
+      "summary": "Starfall: a fork of Liftoff, the native PC port of Orbitals (Switch 2), built by static recompilation from your own copy. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:28.276746+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Down1oads/HumanFallFlat-WebPort",
+      "url": "https://github.com/Down1oads/HumanFallFlat-WebPort",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-06T18:56:48Z",
+      "summary": "Networking code for a browser port of Human Fall Flat (no game files)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T01:48:19.106361+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
     {
       "title": "ELITEPOPOFF/Lego-Mighty-Micros-Vita",
       "url": "https://github.com/ELITEPOPOFF/Lego-Mighty-Micros-Vita",
@@ -11,7 +468,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:27.373803+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T01:48:38.133229+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "a port of lego mighty micros to the psvita based on the armv7a android game (This IS a WIP it still does not boot but it is expected to be done soon) this is also an AI project",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +518,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:27.372984+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T01:48:39.661862+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Independent Android port of The Last of Us Remastered (PS4). Not affiliated with Sony or Naughty Dog. No game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -78,7 +569,73 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:27.372243+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T01:48:41.174550+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "PES 2018 (Xbox 360) Android port — play from the disc image, full Indonesian game text, Mali support",
+        "latest_release_url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/tag/v1.0.2",
+        "latest_release_name": "PES 2018 Android Port v1.0.2",
+        "release_assets": [
+          {
+            "name": "PES2018.apk",
+            "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/download/v1.0.2/PES2018.apk",
+            "size": 43141095
+          }
+        ],
+        "releases": [
+          {
+            "name": "PES 2018 Android Port v1.0.2",
+            "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/tag/v1.0.2",
+            "published_at": "2026-12-06T11:23:42Z",
+            "assets": [
+              {
+                "name": "PES2018.apk",
+                "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/download/v1.0.2/PES2018.apk",
+                "size": 43141095
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "PES 2018 Android Port v1.0.1",
+            "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/tag/v1.0.1",
+            "published_at": "2026-12-06T06:10:08Z",
+            "assets": [
+              {
+                "name": "PES2018.apk",
+                "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/download/v1.0.1/PES2018.apk",
+                "size": 43141095
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "PES 2018 Android Port v1.0.0",
+            "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/tag/v1.0.0",
+            "published_at": "2026-12-06T04:40:24Z",
+            "assets": [
+              {
+                "name": "PES2018.apk",
+                "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/download/v1.0.0/PES2018.apk",
+                "size": 43141095
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -92,9 +649,26 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "PES2018.apk",
+          "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/download/v1.0.2/PES2018.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PES2018.apk",
+          "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/download/v1.0.1/PES2018.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PES2018.apk",
+          "url": "https://github.com/UnknuwProjects/PES2018-Port-Android/releases/download/v1.0.0/PES2018.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -112,17 +686,218 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:21.319284+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-07T01:48:42.935588+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation toolchain and Dreamcast compatibility layer (KallistiOS / PowerVR2 / AICA) for Age of Empires II: The Age of Kings (PS2). Requires original game assets.",
+        "latest_release_url": "https://github.com/javierbule/aoe2-dc-recomp/releases/tag/v0.1.1",
+        "latest_release_name": "v0.1.1 beta",
+        "release_assets": [
+          {
+            "name": "AoE2DC-Builder-Linux-x86_64.tar.gz",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Linux-x86_64.tar.gz",
+            "size": 110815351
+          },
+          {
+            "name": "AoE2DC-Builder-Linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Linux-x86_64.tar.gz.sha256",
+            "size": 101
+          },
+          {
+            "name": "AoE2DC-Builder-macOS.dmg",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-macOS.dmg",
+            "size": 43146408
+          },
+          {
+            "name": "AoE2DC-Builder-macOS.dmg.sha256",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-macOS.dmg.sha256",
+            "size": 91
+          },
+          {
+            "name": "AoE2DC-Builder-Windows.exe",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Windows.exe",
+            "size": 63690949
+          },
+          {
+            "name": "AoE2DC-Builder-Windows.exe.sha256",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Windows.exe.sha256",
+            "size": 93
+          },
+          {
+            "name": "aoe2dc-payload.zip",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/aoe2dc-payload.zip",
+            "size": 908982
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.1 beta",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-06T08:04:10Z",
+            "assets": [
+              {
+                "name": "AoE2DC-Builder-Linux-x86_64.tar.gz",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Linux-x86_64.tar.gz",
+                "size": 110815351
+              },
+              {
+                "name": "AoE2DC-Builder-Linux-x86_64.tar.gz.sha256",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Linux-x86_64.tar.gz.sha256",
+                "size": 101
+              },
+              {
+                "name": "AoE2DC-Builder-macOS.dmg",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-macOS.dmg",
+                "size": 43146408
+              },
+              {
+                "name": "AoE2DC-Builder-macOS.dmg.sha256",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-macOS.dmg.sha256",
+                "size": 91
+              },
+              {
+                "name": "AoE2DC-Builder-Windows.exe",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Windows.exe",
+                "size": 63690949
+              },
+              {
+                "name": "AoE2DC-Builder-Windows.exe.sha256",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Windows.exe.sha256",
+                "size": 93
+              },
+              {
+                "name": "aoe2dc-payload.zip",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/aoe2dc-payload.zip",
+                "size": 908982
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "v0.1.0 beta",
+            "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-03T06:05:51Z",
+            "assets": [
+              {
+                "name": "AoE2DC-Builder-macOS.dmg",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-macOS.dmg",
+                "size": 44035555
+              },
+              {
+                "name": "AoE2DC-Builder-macOS.dmg.sha256",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-macOS.dmg.sha256",
+                "size": 91
+              },
+              {
+                "name": "AoE2DC-Builder-Windows.exe",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-Windows.exe",
+                "size": 63499241
+              },
+              {
+                "name": "AoE2DC-Builder-Windows.exe.sha256",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-Windows.exe.sha256",
+                "size": 93
+              },
+              {
+                "name": "aoe2dc-payload.zip",
+                "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/aoe2dc-payload.zip",
+                "size": 718930
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "AoE2DC-Builder-Linux-x86_64.tar.gz",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "AoE2DC-Builder-Linux-x86_64.tar.gz.sha256",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Linux-x86_64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "AoE2DC-Builder-macOS.dmg",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "AoE2DC-Builder-macOS.dmg.sha256",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-macOS.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "AoE2DC-Builder-Windows.exe",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "AoE2DC-Builder-Windows.exe.sha256",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/AoE2DC-Builder-Windows.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "aoe2dc-payload.zip",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.1/aoe2dc-payload.zip",
+          "type": "archive"
+        },
+        {
+          "name": "AoE2DC-Builder-macOS.dmg",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "AoE2DC-Builder-macOS.dmg.sha256",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-macOS.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "AoE2DC-Builder-Windows.exe",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-Windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "AoE2DC-Builder-Windows.exe.sha256",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/AoE2DC-Builder-Windows.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "aoe2dc-payload.zip",
+          "url": "https://github.com/javierbule/aoe2-dc-recomp/releases/download/v0.1.0/aoe2dc-payload.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -139,7 +914,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:21.318673+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T01:48:44.642688+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "TimeSplitters: Future Perfect (original Xbox) static-recompilation port for Nintendo Switch. No game data: build from your own disc. Work in progress.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
@@ -170,7 +962,53 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:21.318141+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T01:48:46.168027+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of PC Resident Evil 3 (GOG) for Android, with a dual-screen tracker. No game data.",
+        "latest_release_url": "https://github.com/RetroWave64/re3-recomp/releases/tag/v1.1.2",
+        "latest_release_name": "v1.1.2: builds on the device, The Mercenaries, new start screen",
+        "release_assets": [
+          {
+            "name": "re3-recomp-v1.1.2.apk",
+            "url": "https://github.com/RetroWave64/re3-recomp/releases/download/v1.1.2/re3-recomp-v1.1.2.apk",
+            "size": 91521992
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.1.2: builds on the device, The Mercenaries, new start screen",
+            "url": "https://github.com/RetroWave64/re3-recomp/releases/tag/v1.1.2",
+            "published_at": "2026-12-06T20:07:31Z",
+            "assets": [
+              {
+                "name": "re3-recomp-v1.1.2.apk",
+                "url": "https://github.com/RetroWave64/re3-recomp/releases/download/v1.1.2/re3-recomp-v1.1.2.apk",
+                "size": 91521992
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0: first public release (source only)",
+            "url": "https://github.com/RetroWave64/re3-recomp/releases/tag/v1.0",
+            "published_at": "2026-12-06T17:32:20Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -183,9 +1021,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "re3-recomp-v1.1.2.apk",
+          "url": "https://github.com/RetroWave64/re3-recomp/releases/download/v1.1.2/re3-recomp-v1.1.2.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -203,7 +1048,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:19.103941+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T01:48:47.768949+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Original open-world driving game in the browser: procedural city, traffic and police AI, a police helicopter, taxi fares and story jobs. three.js, no build step.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -239,7 +1101,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-06T14:17:16.703263+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T01:48:49.275318+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Snake in real Python (pygame) running in the browser via WebAssembly (pygbag). Smooth graphics, touch controls.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
