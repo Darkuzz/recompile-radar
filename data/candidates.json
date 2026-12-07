@@ -1,7 +1,333 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T01:48:50.821441+00:00",
+  "last_updated": "2026-12-07T16:48:42.961985+00:00",
   "candidates": [
+    {
+      "title": "AjeshAB/cricket07-tv-port",
+      "url": "https://github.com/AjeshAB/cricket07-tv-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-07T07:20:29Z",
+      "summary": "Android TV port of the cricket07-whymickywhy recompiled engine: native OpenGL ES renderer, Xbox controller support, built for low-end 32-bit TV boxes. Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:27.605216+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "zwaetschge/resident-evil-2-android",
+      "url": "https://github.com/zwaetschge/resident-evil-2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-07T13:22:48Z",
+      "summary": "Clean-room Android (arm64) Lazy JIT port of Resident Evil 2 / Biohazard RE:2 (PC Steam DX11 non-RT) — bring your own copy, zero game files included",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:27.603396+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "ALEX-lgtE/Persona-3-FES-Native-Android-Port",
+      "url": "https://github.com/ALEX-lgtE/Persona-3-FES-Native-Android-Port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-07T14:52:52Z",
+      "summary": "An unofficial, standalone Persona 3 FES Android port project featuring a dedicated native Android frontend, integrated ARM64 PS2 execution core, Vulkan graphics, customizable controls, HD textures, Japanese Undub and game-specific optimizations.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:27.602264+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "7amza17/7amza17.github.io",
+      "url": "https://github.com/7amza17/7amza17.github.io",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T14:34:00Z",
+      "summary": "Port Zelda: The Wind Waker HD to PlayStation 5 via static recompilation and Vulkan, requiring your own game dump and homebrew console.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:20.730824+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "elforeign/nfs-carbon-mac",
+      "url": "https://github.com/elforeign/nfs-carbon-mac",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T14:38:06Z",
+      "summary": "Need for Speed: Carbon (2006), native on Apple Silicon Macs by static recompilation. Bring your own PC game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:20.730004+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "owmyback/super-baseball-2020-recomp",
+      "url": "https://github.com/owmyback/super-baseball-2020-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T15:54:31Z",
+      "summary": "Static recompilation of 2020 Super Baseball (Neo Geo CD) for Linux and Windows. No game data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:20.729217+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "abdiCobos/DivaExtendRecomp",
+      "url": "https://github.com/abdiCobos/DivaExtendRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T16:16:30Z",
+      "summary": "Static recompilation of Hatsune Miku: Project DIVA extend (PSP) to native Windows. No game files included: bring your own copy. / Recompilación estática a Windows nativo; necesitas tu propia copia del juego.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:20.728215+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Sagar-brahaman/AstralChain-PC",
+      "url": "https://github.com/Sagar-brahaman/AstralChain-PC",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T16:19:57Z",
+      "summary": "Play Astral Chain natively on Windows via static recompilation and Vulkan—no emulator or JIT; bring your own game files. Topics: astral, bim, chainid, cmdb, django-project, dusk, evm, moonrise, organize, p2p, redis, stars, sunrise, sunset, tags, threejs-editor, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:20.726910+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webgl, windows"
+      ]
+    },
+    {
+      "title": "Sagar-brahaman/sagar-brahaman.github.io",
+      "url": "https://github.com/Sagar-brahaman/sagar-brahaman.github.io",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-07T16:28:41Z",
+      "summary": "Play Astral Chain natively on Windows via static recompilation and Vulkan—no emulator or JIT, built from your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:20.725685+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "mazsola739/wicked-plan",
+      "url": "https://github.com/mazsola739/wicked-plan",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-07T16:31:50Z",
+      "summary": "51 puzzles and party games in your browser, against bots. An unofficial fan project inspired by the Netflix show The Devil's Plan. Rust + WebAssembly, React 19, TypeScript, Bun Topics: browser-game, game, puzzle, typescript, vite",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-07T16:48:15.364973+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "zwaetschge/assassins-creed-brotherhood-android",
       "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android",
@@ -11,7 +337,93 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:34.393979+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:29.706374+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Build-it-yourself Android (arm64) port of the PC game Assassin's Creed: Brotherhood via static recompilation & on-device Lazy JIT - bring your own copy, no game files included",
+        "latest_release_url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/tag/v0.1.14-lazy",
+        "latest_release_name": "Assassin's Creed: Brotherhood Android v0.1.14 (Clean-Room Lazy JIT — Parallel Multi-Core)",
+        "release_assets": [
+          {
+            "name": "AssassinsCreedBrotherhood-Android-0.1.14-lazy.apk",
+            "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.14-lazy/AssassinsCreedBrotherhood-Android-0.1.14-lazy.apk",
+            "size": 8506685
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.14-lazy/SHA256SUMS.txt",
+            "size": 116
+          }
+        ],
+        "releases": [
+          {
+            "name": "Assassin's Creed: Brotherhood Android v0.1.14 (Clean-Room Lazy JIT — Parallel Multi-Core)",
+            "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/tag/v0.1.14-lazy",
+            "published_at": "2026-12-06T20:35:09Z",
+            "assets": [
+              {
+                "name": "AssassinsCreedBrotherhood-Android-0.1.14-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.14-lazy/AssassinsCreedBrotherhood-Android-0.1.14-lazy.apk",
+                "size": 8506685
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.14-lazy/SHA256SUMS.txt",
+                "size": 116
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.13-lazy — Native Xbox 360 Controller Icons & Keyboard Prompt Fix",
+            "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/tag/v0.1.13-lazy",
+            "published_at": "2026-12-06T19:21:41Z",
+            "assets": [
+              {
+                "name": "AssassinsCreedBrotherhood-Android-0.1.13-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.13-lazy/AssassinsCreedBrotherhood-Android-0.1.13-lazy.apk",
+                "size": 8479841
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.13-lazy/SHA256SUMS.txt",
+                "size": 116
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.12-lazy — Assassin's Creed: Brotherhood Android (Clean-Room Lazy JIT)",
+            "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/tag/v0.1.12-lazy",
+            "published_at": "2026-12-06T16:57:43Z",
+            "assets": [
+              {
+                "name": "AssassinsCreedBrotherhood-Android-0.1.12-lazy.apk",
+                "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.12-lazy/AssassinsCreedBrotherhood-Android-0.1.12-lazy.apk",
+                "size": 8475973
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.12-lazy/SHA256SUMS.txt",
+                "size": 116
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -25,9 +437,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "AssassinsCreedBrotherhood-Android-0.1.14-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.14-lazy/AssassinsCreedBrotherhood-Android-0.1.14-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.14-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "AssassinsCreedBrotherhood-Android-0.1.13-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.13-lazy/AssassinsCreedBrotherhood-Android-0.1.13-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.13-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "AssassinsCreedBrotherhood-Android-0.1.12-lazy.apk",
+          "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.12-lazy/AssassinsCreedBrotherhood-Android-0.1.12-lazy.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/releases/download/v0.1.12-lazy/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -45,7 +489,150 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:28.283312+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:31.898901+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Clean-room Android (arm64-v8a) Lazy JIT & static recompilation port of Schedule I (Unity 2022.3 IL2CPP, native Vulkan, Cranelift ARM64 JIT) — Bring Your Own Game",
+        "latest_release_url": "https://github.com/zwaetschge/schedule-1-android/releases/tag/v0.4.3",
+        "latest_release_name": "v0.4.3 — Launch Crash Hotfix (UnityPlayer Resources)",
+        "release_assets": [
+          {
+            "name": "Schedule1-Android-Lazy-0.4.3.apk",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.3/Schedule1-Android-Lazy-0.4.3.apk",
+            "size": 34399665
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.3/SHA256SUMS.txt",
+            "size": 99
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.4.3 — Launch Crash Hotfix (UnityPlayer Resources)",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/tag/v0.4.3",
+            "published_at": "2026-12-07T16:45:04Z",
+            "assets": [
+              {
+                "name": "Schedule1-Android-Lazy-0.4.3.apk",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.3/Schedule1-Android-Lazy-0.4.3.apk",
+                "size": 34399665
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.3/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.4.2 — Custom Vulkan Driver Support + Crash Fix (#1) & Copy Log",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/tag/v0.4.2",
+            "published_at": "2026-12-07T01:26:21Z",
+            "assets": [
+              {
+                "name": "Schedule1-Android-Lazy-0.4.2.apk",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.2/Schedule1-Android-Lazy-0.4.2.apk",
+                "size": 34399665
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.2/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.4.1 — Verified Latest Steam Build + Lazy JIT Hardening",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/tag/v0.4.1",
+            "published_at": "2026-12-06T22:24:31Z",
+            "assets": [
+              {
+                "name": "Schedule1-Android-Lazy-0.4.1.apk",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.1/Schedule1-Android-Lazy-0.4.1.apk",
+                "size": 33719415
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.1/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.4.0 — LAN & Custom Relay Server Multiplayer + Direct Steam Folder/ZIP Importer",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/tag/v0.4.0",
+            "published_at": "2026-12-06T22:07:40Z",
+            "assets": [
+              {
+                "name": "Schedule1-Android-Lazy-0.4.0.apk",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.0/Schedule1-Android-Lazy-0.4.0.apk",
+                "size": 33719415
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.0/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.0 — Direct Steam Folder & ZIP Importer (On-Device Vulkan Converter + ARM64 Lazy JIT)",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/tag/v0.3.0",
+            "published_at": "2026-12-06T21:51:57Z",
+            "assets": [
+              {
+                "name": "Schedule1-Android-Lazy-0.3.0.apk",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.3.0/Schedule1-Android-Lazy-0.3.0.apk",
+                "size": 33326199
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.3.0/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.0 — Clean-Room ARM64 Lazy JIT & Bilingual Launcher (EN/DE)",
+            "url": "https://github.com/zwaetschge/schedule-1-android/releases/tag/v0.2.0",
+            "published_at": "2026-12-06T21:35:17Z",
+            "assets": [
+              {
+                "name": "Schedule1-Android-Lazy-0.2.0.apk",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.2.0/Schedule1-Android-Lazy-0.2.0.apk",
+                "size": 31490901
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.2.0/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -59,9 +646,71 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Schedule1-Android-Lazy-0.4.3.apk",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.3/Schedule1-Android-Lazy-0.4.3.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.3/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Schedule1-Android-Lazy-0.4.2.apk",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.2/Schedule1-Android-Lazy-0.4.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Schedule1-Android-Lazy-0.4.1.apk",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.1/Schedule1-Android-Lazy-0.4.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Schedule1-Android-Lazy-0.4.0.apk",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.0/Schedule1-Android-Lazy-0.4.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.4.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Schedule1-Android-Lazy-0.3.0.apk",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.3.0/Schedule1-Android-Lazy-0.3.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.3.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Schedule1-Android-Lazy-0.2.0.apk",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.2.0/Schedule1-Android-Lazy-0.2.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/schedule-1-android/releases/download/v0.2.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -79,7 +728,41 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:28.282713+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:33.399963+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Halo 2 iOS: unofficial notes on a native iPad and iPhone port via static recompilation (Metal, MetalFX, touch controls). No game files, code or builds. Not affiliated with Microsoft or Bungie.",
+        "latest_release_url": "https://github.com/IGVartolu/halo2-ios-port/releases/tag/build-28",
+        "latest_release_name": "Halo 2 iOS build 28 (notes only, no IPA)",
+        "release_assets": [],
+        "releases": [
+          {
+            "name": "Halo 2 iOS build 28 (notes only, no IPA)",
+            "url": "https://github.com/IGVartolu/halo2-ios-port/releases/tag/build-28",
+            "published_at": "2026-12-06T22:24:37Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Halo 2 iOS build 25 (notes only, no IPA)",
+            "url": "https://github.com/IGVartolu/halo2-ios-port/releases/tag/build-25",
+            "published_at": "2026-12-05T17:34:47Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найден релиз без прикреплённых файлов.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -106,7 +789,73 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:28.282176+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:34.917641+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native PC port (static recompilation) of the Xbox version of The Chronicles of Riddick: Escape from Butcher Bay. No game files included.",
+        "latest_release_url": "https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.2.0",
+        "latest_release_name": "v1.2.0",
+        "release_assets": [
+          {
+            "name": "Riddick-v1.2.0-Windows-x64.zip",
+            "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/download/v1.2.0/Riddick-v1.2.0-Windows-x64.zip",
+            "size": 140418814
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.2.0",
+            "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.2.0",
+            "published_at": "2026-12-06T22:32:18Z",
+            "assets": [
+              {
+                "name": "Riddick-v1.2.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/download/v1.2.0/Riddick-v1.2.0-Windows-x64.zip",
+                "size": 140418814
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.1.0",
+            "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.1.0",
+            "published_at": "2026-12-06T22:06:42Z",
+            "assets": [
+              {
+                "name": "Riddick-v1.1.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/download/v1.1.0/Riddick-v1.1.0-Windows-x64.zip",
+                "size": 140418267
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.0",
+            "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.0.0",
+            "published_at": "2026-12-06T21:25:05Z",
+            "assets": [
+              {
+                "name": "Riddick-v1.0.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/download/v1.0.0/Riddick-v1.0.0-Windows-x64.zip",
+                "size": 140417328
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -115,14 +864,32 @@
         "browser_terms": [],
         "android_terms": [],
         "pc_terms": [
+          "windows",
           "pc port",
           "native pc"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Riddick-v1.2.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/download/v1.2.0/Riddick-v1.2.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Riddick-v1.1.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/download/v1.1.0/Riddick-v1.1.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Riddick-v1.0.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/Riddick-Recompiled/releases/download/v1.0.0/Riddick-v1.0.0-Windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 10,
       "relevance_status": "promising",
@@ -140,7 +907,133 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:28.281377+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:36.370728+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "🎸 The Beatles: Rock Band (Xbox 360, 2009) as a native Windows port. A static recompilation with Vulkan graphics, ultrawide, up to 240 FPS, guitar/drums/mic support and a launcher. No emulator. Requires your own game ISO.",
+        "latest_release_url": "https://github.com/ElGuslml/TBRBRecomp/releases/tag/v0.1.2",
+        "latest_release_name": "TBRBRecomp v0.1.2",
+        "release_assets": [
+          {
+            "name": "TBRBRecomp-v0.1.2-setup.exe",
+            "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-setup.exe",
+            "size": 20046037
+          },
+          {
+            "name": "TBRBRecomp-v0.1.2-setup.exe.sha256",
+            "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-setup.exe.sha256",
+            "size": 94
+          },
+          {
+            "name": "TBRBRecomp-v0.1.2-win64.zip",
+            "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-win64.zip",
+            "size": 27414495
+          },
+          {
+            "name": "TBRBRecomp-v0.1.2-win64.zip.sha256",
+            "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-win64.zip.sha256",
+            "size": 94
+          }
+        ],
+        "releases": [
+          {
+            "name": "TBRBRecomp v0.1.2",
+            "url": "https://github.com/ElGuslml/TBRBRecomp/releases/tag/v0.1.2",
+            "published_at": "2026-12-07T07:14:59Z",
+            "assets": [
+              {
+                "name": "TBRBRecomp-v0.1.2-setup.exe",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-setup.exe",
+                "size": 20046037
+              },
+              {
+                "name": "TBRBRecomp-v0.1.2-setup.exe.sha256",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-setup.exe.sha256",
+                "size": 94
+              },
+              {
+                "name": "TBRBRecomp-v0.1.2-win64.zip",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-win64.zip",
+                "size": 27414495
+              },
+              {
+                "name": "TBRBRecomp-v0.1.2-win64.zip.sha256",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-win64.zip.sha256",
+                "size": 94
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TBRBRecomp v0.1.1",
+            "url": "https://github.com/ElGuslml/TBRBRecomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-05T06:02:46Z",
+            "assets": [
+              {
+                "name": "TBRBRecomp-v0.1.1-setup.exe",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-setup.exe",
+                "size": 20038809
+              },
+              {
+                "name": "TBRBRecomp-v0.1.1-setup.exe.sha256",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-setup.exe.sha256",
+                "size": 94
+              },
+              {
+                "name": "TBRBRecomp-v0.1.1-win64.zip",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-win64.zip",
+                "size": 27408500
+              },
+              {
+                "name": "TBRBRecomp-v0.1.1-win64.zip.sha256",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-win64.zip.sha256",
+                "size": 94
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TBRBRecomp v0.1.0",
+            "url": "https://github.com/ElGuslml/TBRBRecomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-05T03:55:00Z",
+            "assets": [
+              {
+                "name": "TBRBRecomp-v0.1.0-setup.exe",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-setup.exe",
+                "size": 20040305
+              },
+              {
+                "name": "TBRBRecomp-v0.1.0-setup.exe.sha256",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-setup.exe.sha256",
+                "size": 94
+              },
+              {
+                "name": "TBRBRecomp-v0.1.0-win64.zip",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-win64.zip",
+                "size": 27403379
+              },
+              {
+                "name": "TBRBRecomp-v0.1.0-win64.zip.sha256",
+                "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-win64.zip.sha256",
+                "size": 94
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -149,13 +1042,76 @@
         "browser_terms": [],
         "android_terms": [],
         "pc_terms": [
-          "windows"
+          "windows",
+          "win64"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "TBRBRecomp-v0.1.2-setup.exe",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.2-setup.exe.sha256",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-setup.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.2-win64.zip",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-win64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.2-win64.zip.sha256",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.2/TBRBRecomp-v0.1.2-win64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.1-setup.exe",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.1-setup.exe.sha256",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-setup.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.1-win64.zip",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-win64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.1-win64.zip.sha256",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.1/TBRBRecomp-v0.1.1-win64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.0-setup.exe",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.0-setup.exe.sha256",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-setup.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.0-win64.zip",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-win64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TBRBRecomp-v0.1.0-win64.zip.sha256",
+          "url": "https://github.com/ElGuslml/TBRBRecomp/releases/download/v0.1.0/TBRBRecomp-v0.1.0-win64.zip.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -173,7 +1129,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:28.280561+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:37.916789+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Infamous 2 Port: Static Recompilation and Vulkan Renderer for Local Game Files",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -207,7 +1180,69 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:28.280065+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:39.469177+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native PC port of Devil's Third (Wii U) by static recompilation. Requires your own legally obtained copy of the game.",
+        "latest_release_url": "https://github.com/SideKickSpam/devils-third-recomp/releases/tag/v0.2.0",
+        "latest_release_name": "dt-port v0.2.0",
+        "release_assets": [
+          {
+            "name": "dt-port-v0.2.0-linux-x64.tar.gz",
+            "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.2.0/dt-port-v0.2.0-linux-x64.tar.gz",
+            "size": 99007329
+          },
+          {
+            "name": "dt-port-v0.2.0-windows-x64.zip",
+            "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.2.0/dt-port-v0.2.0-windows-x64.zip",
+            "size": 65759905
+          }
+        ],
+        "releases": [
+          {
+            "name": "dt-port v0.2.0",
+            "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/tag/v0.2.0",
+            "published_at": "2026-12-06T23:53:03Z",
+            "assets": [
+              {
+                "name": "dt-port-v0.2.0-linux-x64.tar.gz",
+                "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.2.0/dt-port-v0.2.0-linux-x64.tar.gz",
+                "size": 99007329
+              },
+              {
+                "name": "dt-port-v0.2.0-windows-x64.zip",
+                "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.2.0/dt-port-v0.2.0-windows-x64.zip",
+                "size": 65759905
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "dt-port v0.1.1",
+            "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-11-24T03:47:50Z",
+            "assets": [
+              {
+                "name": "dt-port-v0.1.1-windows-x64.zip",
+                "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.1.1/dt-port-v0.1.1-windows-x64.zip",
+                "size": 65760515
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -216,14 +1251,33 @@
         "browser_terms": [],
         "android_terms": [],
         "pc_terms": [
+          "windows",
+          "linux",
           "pc port",
           "native pc"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "dt-port-v0.2.0-linux-x64.tar.gz",
+          "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.2.0/dt-port-v0.2.0-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "dt-port-v0.2.0-windows-x64.zip",
+          "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.2.0/dt-port-v0.2.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "dt-port-v0.1.1-windows-x64.zip",
+          "url": "https://github.com/SideKickSpam/devils-third-recomp/releases/download/v0.1.1/dt-port-v0.1.1-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -241,7 +1295,481 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T01:48:28.279584+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-07T16:48:41.143619+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Drakan: The Ancients' Gates (PS2) static recompilation to native Windows and the browser. Bring your own disc; no game data included.",
+        "latest_release_url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.79",
+        "latest_release_name": "Drakan PC v0.1.79",
+        "release_assets": [
+          {
+            "name": "DrakanPC-Builder.zip",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/DrakanPC-Builder.zip",
+            "size": 155412610
+          },
+          {
+            "name": "DrakanPC-Setup.exe",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/DrakanPC-Setup.exe",
+            "size": 254885199
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/SHA256SUMS.txt",
+            "size": 174
+          }
+        ],
+        "releases": [
+          {
+            "name": "Drakan PC v0.1.79",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.79",
+            "published_at": "2026-12-07T07:44:04Z",
+            "assets": [
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/DrakanPC-Builder.zip",
+                "size": 155412610
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/DrakanPC-Setup.exe",
+                "size": 254885199
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.78",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.78",
+            "published_at": "2026-12-07T02:46:54Z",
+            "assets": [
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.78/DrakanPC-Builder.zip",
+                "size": 155409600
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.78/DrakanPC-Setup.exe",
+                "size": 254879924
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.78/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.77",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.77",
+            "published_at": "2026-12-06T23:41:26Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanEditor-Portable.zip",
+                "size": 6615304
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanEditor-Setup.exe",
+                "size": 5997300
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanPC-Builder.zip",
+                "size": 155383143
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanPC-Setup.exe",
+                "size": 254875168
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanSaveEditor-Portable.zip",
+                "size": 6614859
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanSaveEditor-Setup.exe",
+                "size": 5997362
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.76",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.76",
+            "published_at": "2026-12-06T22:28:03Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanEditor-Portable.zip",
+                "size": 6615306
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanEditor-Setup.exe",
+                "size": 5996921
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanPC-Builder.zip",
+                "size": 155379803
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanPC-Setup.exe",
+                "size": 254877516
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanSaveEditor-Portable.zip",
+                "size": 6614860
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanSaveEditor-Setup.exe",
+                "size": 5997009
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.75",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.75",
+            "published_at": "2026-12-06T03:04:20Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanEditor-Portable.zip",
+                "size": 6615307
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanEditor-Setup.exe",
+                "size": 5997884
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanPC-Builder.zip",
+                "size": 155379253
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanPC-Setup.exe",
+                "size": 254861130
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanSaveEditor-Portable.zip",
+                "size": 6614858
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanSaveEditor-Setup.exe",
+                "size": 5996859
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.74",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.74",
+            "published_at": "2026-12-05T23:16:54Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanEditor-Portable.zip",
+                "size": 6615306
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanEditor-Setup.exe",
+                "size": 5996916
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanPC-Builder.zip",
+                "size": 155376926
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanPC-Setup.exe",
+                "size": 254840000
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanSaveEditor-Portable.zip",
+                "size": 6614861
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanSaveEditor-Setup.exe",
+                "size": 5996737
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.73",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.73",
+            "published_at": "2026-12-05T13:51:20Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanEditor-Portable.zip",
+                "size": 6615124
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanEditor-Setup.exe",
+                "size": 5996545
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanPC-Builder.zip",
+                "size": 155364503
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanPC-Setup.exe",
+                "size": 254844268
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanSaveEditor-Portable.zip",
+                "size": 6614929
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanSaveEditor-Setup.exe",
+                "size": 5998181
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.72",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.72",
+            "published_at": "2026-12-05T12:47:05Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanEditor-Portable.zip",
+                "size": 6614858
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanEditor-Setup.exe",
+                "size": 5995971
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanPC-Builder.zip",
+                "size": 155364615
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanPC-Setup.exe",
+                "size": 254863427
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanSaveEditor-Portable.zip",
+                "size": 6614274
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanSaveEditor-Setup.exe",
+                "size": 5996537
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.71",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.71",
+            "published_at": "2026-12-05T11:38:57Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanEditor-Portable.zip",
+                "size": 6614826
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanEditor-Setup.exe",
+                "size": 5996256
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanPC-Builder.zip",
+                "size": 155357028
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanPC-Setup.exe",
+                "size": 254860404
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanSaveEditor-Portable.zip",
+                "size": 6614504
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanSaveEditor-Setup.exe",
+                "size": 5996172
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Drakan PC v0.1.70",
+            "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/tag/v0.1.70",
+            "published_at": "2026-12-04T08:55:56Z",
+            "assets": [
+              {
+                "name": "DrakanEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanEditor-Portable.zip",
+                "size": 6614186
+              },
+              {
+                "name": "DrakanEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanEditor-Setup.exe",
+                "size": 5995990
+              },
+              {
+                "name": "DrakanPC-Builder.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanPC-Builder.zip",
+                "size": 155346548
+              },
+              {
+                "name": "DrakanPC-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanPC-Setup.exe",
+                "size": 254845404
+              },
+              {
+                "name": "DrakanSaveEditor-Portable.zip",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanSaveEditor-Portable.zip",
+                "size": 6613906
+              },
+              {
+                "name": "DrakanSaveEditor-Setup.exe",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanSaveEditor-Setup.exe",
+                "size": 5995600
+              },
+              {
+                "name": "EDITOR-SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/EDITOR-SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/SHA256SUMS.txt",
+                "size": 174
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
@@ -257,10 +1785,362 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.79/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.78/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.78/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.78/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.77/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.76/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.75/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.74/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.73/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.72/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.71/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DrakanEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanPC-Builder.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanPC-Builder.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanPC-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanPC-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "DrakanSaveEditor-Portable.zip",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanSaveEditor-Portable.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DrakanSaveEditor-Setup.exe",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/DrakanSaveEditor-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "EDITOR-SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/EDITOR-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/chrisvjrooyen/Drakan2PC/releases/download/v0.1.70/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
