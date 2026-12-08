@@ -1,7 +1,754 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T06:43:13.281326+00:00",
+  "last_updated": "2026-12-08T23:26:13.084307+00:00",
   "candidates": [
+    {
+      "title": "gminustwo/3DNewLand",
+      "url": "https://github.com/gminustwo/3DNewLand",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-08T08:12:40Z",
+      "summary": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS Topics: 3ds, pc-port, recompilation, static-recompilation, steam-deck, super-mario-3d-land",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:58.982697+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "RetroWave64/re-recomp-collection",
+      "url": "https://github.com/RetroWave64/re-recomp-collection",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-08T12:36:29Z",
+      "summary": "Resident Evil 2 and 3 (static recompilations) in one Android app for the AYN Thor. Tools only: no game code or data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:58.981937+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Lazaer-YZY/ds3-recomp",
+      "url": "https://github.com/Lazaer-YZY/ds3-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-08T20:43:40Z",
+      "summary": "Dark Souls III (PS4) statically recompiled to native Android arm64. Tested on Snapdragon/Adreno only. Dual-screen HUD for the AYN Thor. Bring your own game. Topics: adreno, android, ayn-thor, dark-souls-3, ps4, recompilation, turnip, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:58.981175+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "elipp/ctr-rs",
+      "url": "https://github.com/elipp/ctr-rs",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-08T20:47:25Z",
+      "summary": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999) Topics: android, bevy, crash-team-racing, cross-platform, decompilation, game, iroh, recomp, recompilation, rust, wasm",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:58.980339+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "wasm"
+        ],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, reimplementation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, wasm, android"
+      ]
+    },
+    {
+      "title": "eendor/pirates-android-port",
+      "url": "https://github.com/eendor/pirates-android-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T15:12:22Z",
+      "summary": "Unofficial static-recompilation Android port of Sid Meier's Pirates! (2004). Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.151289+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "xyraport/SuryaPlay",
+      "url": "https://github.com/xyraport/SuryaPlay",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T23:14:58Z",
+      "summary": "SuryaPlay - Android game launcher and native port host. Modified fork of Banana Native / nxnative. Bring your own game dumps.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.150693+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: native port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "suzuya-akari/Ultimate-Spider-Man",
+      "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T15:39:20Z",
+      "summary": "A native port of the Ultimate Spider-Man game on PC on android.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.150143+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "timbocf/pixel-wilds-godot",
+      "url": "https://github.com/timbocf/pixel-wilds-godot",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T15:44:46Z",
+      "summary": "Pixel Wilds in Godot 4 - side-view procedural pixel sandbox: mine, craft, climb. Port of the Android game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.149592+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "popzol/Heavenfall-Ports-recomp",
+      "url": "https://github.com/popzol/Heavenfall-Ports-recomp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T18:55:22Z",
+      "summary": "An android apk that generates a static recompilation and launches the game with 4U heavenfall mod",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.148298+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android apk"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "zwaetschge/baldurs-gate-3-android",
+      "url": "https://github.com/zwaetschge/baldurs-gate-3-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T19:07:26Z",
+      "summary": "Clean-room Dual-Mode Android (arm64-v8a) compatibility port of Baldur's Gate 3 via ARM64 Dynarec/Cranelift Lazy JIT + reproducible Self-Build AOT and direct Vulkan 1.3 — bring your own Linux/Steam Deck copy, no game files included Topics: android, arm64, baldurs-gate-3, cranelift, dynarec, game-port, jit, rust, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.147348+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "arm64-v8a"
+        ],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, linux, android"
+      ]
+    },
+    {
+      "title": "RayluanSilva/ufc3-recomp",
+      "url": "https://github.com/RayluanSilva/ufc3-recomp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T19:18:01Z",
+      "summary": "UFC Undisputed 3 (Xbox 360) port to Android via ReXGlue static recompilation - source only, no game files",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.146393+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "AlpaGit/impacto-rs",
+      "url": "https://github.com/AlpaGit/impacto-rs",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T20:59:17Z",
+      "summary": "Rust port of impacto for STEINS;GATE 0 (Steam) on PC, Android and the web (wgpu), verified against Game.exe",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.145358+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "zwaetschge/sims-legacy-android",
+      "url": "https://github.com/zwaetschge/sims-legacy-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-08T21:06:28Z",
+      "summary": "Clean-room Android (arm64-v8a) Lazy JIT & Self-Build AOT port of The Sims: Legacy Collection (PC Steam, native Vulkan + AAudio) — bring your own copy, zero game files included Topics: android, arm64, cranelift, game-port, jit, recompilation, rust, sims-legacy-collection, static-recompilation, the-sims, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:57.144418+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "arm64-v8a"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "voodatari/Gods-Atari-Recomp",
+      "url": "https://github.com/voodatari/Gods-Atari-Recomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-08T23:21:18Z",
+      "summary": "Native Windows and Linux port of Gods (Atari ST), statically recompiled from 68000 to C: widened 16:9 view, smooth 60 fps, Atari ST or Amiga sound and graphics, save states, gamepad. Needs your own game disks.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:54.880142+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "swordrusty72/2022-a-doom-odyssey-windows-game",
+      "url": "https://github.com/swordrusty72/2022-a-doom-odyssey-windows-game",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-08T13:39:58Z",
+      "summary": "2022 A Doom Odyssey brings Boom/MBF-compatible Doom maps, exploration and a dedicated soundtrack to Windows, with clear setup guidance for loading its WAD through a compatible source port. Topics: action-game, boom-engine, custom-maps, doom, doom-ii, doom-wad, mbf-engine, pwad, source-port, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:52.739977+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port, source-port",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "psyrax/child-of-eden-recomp",
+      "url": "https://github.com/psyrax/child-of-eden-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T21:14:23Z",
+      "summary": "Unofficial static recompilation of Child of Eden (Xbox 360) for Linux, Windows and Xbox Series X|S (Developer Mode): build scripts, runtime patches, hooks and docs. No game code or data. Topics: child-of-eden, linux, recomp, recompilation, rexglue, rog-ally, static-recompilation, uwp, windows, xbox-360, xbox-series-x, xbox360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:50.787806+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "Joshspeakman/OpenPark",
+      "url": "https://github.com/Joshspeakman/OpenPark",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T22:03:21Z",
+      "summary": "Bullfrog's Theme Park (1994) as native code: a static recompilation of your own copy of the game, with a native host. macOS (Apple Silicon); Windows and Linux in beta. Topics: apple-silicon, bullfrog, bullfrog-productions, dos-games, game-port, linux, macos, native-port, recompilation, retro-gaming, simulation-game, static-recompilation, theme-park, tycoon, widescreen, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:50.786716+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "jorgespfear/NoXblivion",
+      "url": "https://github.com/jorgespfear/NoXblivion",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T22:13:54Z",
+      "summary": "Unofficial native Nintendo Switch port of Oblivion (Xbox 360) by static recompilation, on deko3d. No game data or code. | Port nativo no oficial de Oblivion (Xbox 360) para Switch por recompilación estática, con deko3d. Sin datos ni código del juego. Topics: deko3d, homebrew, nintendo-switch, oblivion, static-recompilation, xbox360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:50.785535+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch",
+          "switch port"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Dittobyte/Crest",
+      "url": "https://github.com/Dittobyte/Crest",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T22:19:08Z",
+      "summary": "Native Windows PC port of Fire Emblem: Fortune's Weave by static recompilation. Bring your own dump; no game files included. Topics: fire-emblem-fortunes-weave, native, static-recomp, static-recompilation, switch-2, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:50.784535+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/enter-the-matrix-recomp",
+      "url": "https://github.com/jeremybris/enter-the-matrix-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T22:34:55Z",
+      "summary": "Enter the Matrix (Xbox) static recompilation port for Windows, built on xboxrecomp. No game content included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:50.783843+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Wasongas/QuackAttack",
+      "url": "https://github.com/Wasongas/QuackAttack",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T23:09:15Z",
+      "summary": "Unofficial, experimental native Windows port of Disney's Donald Duck: Quack Attack (PS1), built with the psxrecomp static recompilation framework. Fan project, no game data included: you need your own copy. Topics: donald-duck, fan-project, playstation, ps1, psxrecomp, static-recompilation, windows, windows-11",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:50.783007+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "NostalgiaRealm/KAO-the-Kangaroo",
+      "url": "https://github.com/NostalgiaRealm/KAO-the-Kangaroo",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-08T18:07:27Z",
+      "summary": "Browser port of KAO the Kangaroo (Titus/X-Ray Interactive, 2000) in WebGL and Three.js: original levels, models, music and videos converted from the Windows disc edition, behaviour checked and corrected against a decompile of kao.exe. Includes the decompile and the original game files. Developed through AI-assisted reverse engineering with Claude. Topics: decompilation, game-port, platformer, preservation, reverse-engineering, threejs, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T23:25:41.886344+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, browser port, port of, reverse engineering, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, webgl, windows"
+      ]
+    },
     {
       "title": "paveltrpn/kuake",
       "url": "https://github.com/paveltrpn/kuake",
@@ -11,7 +758,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:54.621056+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T23:26:00.801471+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Quake 1 source port.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -38,7 +802,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:52.155556+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T23:26:02.148760+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Jet Set Radio Future PC port: static recompilation for Windows (bring your own ISO; no game code or assets included)",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -72,7 +853,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:52.154437+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T23:26:03.450835+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Pokémon Omega Ruby / Alpha Sapphire to native PC code. Requires your own legally dumped game; no game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -105,7 +903,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:52.153257+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T23:26:04.789812+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Early work in progress: PC static recompilation of Mat Hoffman's Pro BMX 2 (PS2). No game data included; bring your own disc.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -132,7 +947,226 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:52.152140+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T23:26:06.130036+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A static recompilation of the Sega 32X game Knuckles' Chaotix into native C++. This is not an emulator: the 68000 and both SH-2 CPUs' game code is translated ahead of time into C++ that is compiled for the host. A small hardware compatibility layer (32X and Mega Drive registers)",
+        "latest_release_url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v1.0.4",
+        "latest_release_name": "Knuckles' Chaotix Recompiled — Nintendo Switch v1.0.4",
+        "release_assets": [
+          {
+            "name": "ChaotixRecompiled-v1.0.4.zip",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.4/ChaotixRecompiled-v1.0.4.zip",
+            "size": 11485825
+          },
+          {
+            "name": "ChaotixRecompiled.nro",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.4/ChaotixRecompiled.nro",
+            "size": 22509732
+          }
+        ],
+        "releases": [
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v1.0.4",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v1.0.4",
+            "published_at": "2026-12-08T05:02:40Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v1.0.4.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.4/ChaotixRecompiled-v1.0.4.zip",
+                "size": 11485825
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.4/ChaotixRecompiled.nro",
+                "size": 22509732
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v1.0.3",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v1.0.3",
+            "published_at": "2026-11-24T00:24:09Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-1.0.3.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.3/ChaotixRecompiled-1.0.3.zip",
+                "size": 14491301
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.3/ChaotixRecompiled.nro",
+                "size": 22390948
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v1.0.2",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v1.0.2",
+            "published_at": "2026-11-23T10:55:10Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v1.0.2.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.2/ChaotixRecompiled-v1.0.2.zip",
+                "size": 11417110
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.2/ChaotixRecompiled.nro",
+                "size": 22386852
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v1.0.1",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v1.0.1",
+            "published_at": "2026-11-23T09:26:13Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v1.0.1.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.1/ChaotixRecompiled-v1.0.1.zip",
+                "size": 11417159
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.1/ChaotixRecompiled.nro",
+                "size": 22386852
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v0.15.23-switch.2",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v0.15.23-switch.2",
+            "published_at": "2026-11-23T06:16:05Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v0.15.23-switch.2.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.2/ChaotixRecompiled-v0.15.23-switch.2.zip",
+                "size": 11412227
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.2/ChaotixRecompiled.nro",
+                "size": 22378660
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v0.15.23-switch.1",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v0.15.23-switch.1",
+            "published_at": "2026-11-23T04:39:33Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v0.15.23-switch.1.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.1/ChaotixRecompiled-v0.15.23-switch.1.zip",
+                "size": 11412828
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.1/ChaotixRecompiled.nro",
+                "size": 22378660
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v0.15.22-switch.6",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v0.15.22-switch.6",
+            "published_at": "2026-11-22T03:48:23Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v0.15.22-switch.6.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.6/ChaotixRecompiled-v0.15.22-switch.6.zip",
+                "size": 11392301
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.6/ChaotixRecompiled.nro",
+                "size": 22341796
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v0.15.22-switch.5",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v0.15.22-switch.5",
+            "published_at": "2026-11-22T00:15:29Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v0.15.22-switch.5.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.5/ChaotixRecompiled-v0.15.22-switch.5.zip",
+                "size": 11481496
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.5/ChaotixRecompiled.nro",
+                "size": 22429597
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v0.15.22-switch.4",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v0.15.22-switch.4",
+            "published_at": "2026-11-21T10:27:52Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v0.15.22-switch.4.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.4/ChaotixRecompiled-v0.15.22-switch.4.zip",
+                "size": 11496738
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.4/ChaotixRecompiled.nro",
+                "size": 22438280
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Knuckles' Chaotix Recompiled — Nintendo Switch v0.15.22-switch.3",
+            "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/tag/v0.15.22-switch.3",
+            "published_at": "2026-11-18T02:06:52Z",
+            "assets": [
+              {
+                "name": "ChaotixRecompiled-v0.15.22-switch.3.zip",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.3/ChaotixRecompiled-v0.15.22-switch.3.zip",
+                "size": 11491831
+              },
+              {
+                "name": "ChaotixRecompiled.nro",
+                "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.3/ChaotixRecompiled.nro",
+                "size": 22430088
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -141,8 +1175,111 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "ChaotixRecompiled-v1.0.4.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.4/ChaotixRecompiled-v1.0.4.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.4/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-1.0.3.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.3/ChaotixRecompiled-1.0.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.3/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v1.0.2.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.2/ChaotixRecompiled-v1.0.2.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.2/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v1.0.1.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.1/ChaotixRecompiled-v1.0.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.1/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v0.15.23-switch.2.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.2/ChaotixRecompiled-v0.15.23-switch.2.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.2/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v0.15.23-switch.1.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.1/ChaotixRecompiled-v0.15.23-switch.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.23-switch.1/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v0.15.22-switch.6.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.6/ChaotixRecompiled-v0.15.22-switch.6.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.6/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v0.15.22-switch.5.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.5/ChaotixRecompiled-v0.15.22-switch.5.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.5/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v0.15.22-switch.4.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.4/ChaotixRecompiled-v0.15.22-switch.4.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.4/ChaotixRecompiled.nro",
+          "type": "other_file"
+        },
+        {
+          "name": "ChaotixRecompiled-v0.15.22-switch.3.zip",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.3/ChaotixRecompiled-v0.15.22-switch.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ChaotixRecompiled.nro",
+          "url": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v0.15.22-switch.3/ChaotixRecompiled.nro",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -159,7 +1296,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:52.151045+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T23:26:07.872113+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An unofficial static recompilation project aiming to bring Rayman 3: Hoodlum Havoc (GameCube) natively to PC, without emulation, while preserving the original game's identity and introducing modern enhancements.",
+        "latest_release_url": "https://github.com/kaelixssmodz/Rayman-3-Recompiled/releases/tag/0.1.0",
+        "latest_release_name": "Rayman 3 Recompiled (EA-0.1.0) non-active product",
+        "release_assets": [
+          {
+            "name": "Rayman.3.Recompiled.Setup.0.1.0.exe",
+            "url": "https://github.com/kaelixssmodz/Rayman-3-Recompiled/releases/download/0.1.0/Rayman.3.Recompiled.Setup.0.1.0.exe",
+            "size": 106921883
+          }
+        ],
+        "releases": [
+          {
+            "name": "Rayman 3 Recompiled (EA-0.1.0) non-active product",
+            "url": "https://github.com/kaelixssmodz/Rayman-3-Recompiled/releases/tag/0.1.0",
+            "published_at": "2026-12-08T05:39:20Z",
+            "assets": [
+              {
+                "name": "Rayman.3.Recompiled.Setup.0.1.0.exe",
+                "url": "https://github.com/kaelixssmodz/Rayman-3-Recompiled/releases/download/0.1.0/Rayman.3.Recompiled.Setup.0.1.0.exe",
+                "size": 106921883
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -168,8 +1343,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "Rayman.3.Recompiled.Setup.0.1.0.exe",
+          "url": "https://github.com/kaelixssmodz/Rayman-3-Recompiled/releases/download/0.1.0/Rayman.3.Recompiled.Setup.0.1.0.exe",
+          "type": "windows_installer_or_executable"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -186,7 +1369,175 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:52.150185+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T23:26:09.320935+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Project Gauntlet: native PC port by static recompilation. Bring your own game disc.",
+        "latest_release_url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/tag/v0.2.8",
+        "latest_release_name": "v0.2.8",
+        "release_assets": [
+          {
+            "name": "ProjectGauntlet-0.2.8-Windows-x64.zip",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-0.2.8-Windows-x64.zip",
+            "size": 26352551
+          },
+          {
+            "name": "ProjectGauntlet-Linux-x64-0.2.8.tar.gz",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-Linux-x64-0.2.8.tar.gz",
+            "size": 13818269
+          },
+          {
+            "name": "ProjectGauntlet-Setup-0.2.8.exe",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-Setup-0.2.8.exe",
+            "size": 26812416
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.2.8",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/tag/v0.2.8",
+            "published_at": "2026-12-08T05:33:45Z",
+            "assets": [
+              {
+                "name": "ProjectGauntlet-0.2.8-Windows-x64.zip",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-0.2.8-Windows-x64.zip",
+                "size": 26352551
+              },
+              {
+                "name": "ProjectGauntlet-Linux-x64-0.2.8.tar.gz",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-Linux-x64-0.2.8.tar.gz",
+                "size": 13818269
+              },
+              {
+                "name": "ProjectGauntlet-Setup-0.2.8.exe",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-Setup-0.2.8.exe",
+                "size": 26812416
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.7",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/tag/v0.2.7",
+            "published_at": "2026-12-06T16:35:41Z",
+            "assets": [
+              {
+                "name": "ProjectGauntlet-0.2.7-Windows-x64.zip",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.7/ProjectGauntlet-0.2.7-Windows-x64.zip",
+                "size": 26337136
+              },
+              {
+                "name": "ProjectGauntlet-Linux-x64-0.2.7.tar.gz",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.7/ProjectGauntlet-Linux-x64-0.2.7.tar.gz",
+                "size": 13709805
+              },
+              {
+                "name": "ProjectGauntlet-Setup-0.2.7.exe",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.7/ProjectGauntlet-Setup-0.2.7.exe",
+                "size": 26797056
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.6",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/tag/v0.2.6",
+            "published_at": "2026-12-06T02:22:32Z",
+            "assets": [
+              {
+                "name": "ProjectGauntlet-0.2.6-Windows-x64.zip",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.6/ProjectGauntlet-0.2.6-Windows-x64.zip",
+                "size": 26332845
+              },
+              {
+                "name": "ProjectGauntlet-Linux-x64-0.2.6.tar.gz",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.6/ProjectGauntlet-Linux-x64-0.2.6.tar.gz",
+                "size": 13720077
+              },
+              {
+                "name": "ProjectGauntlet-Setup-0.2.6.exe",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.6/ProjectGauntlet-Setup-0.2.6.exe",
+                "size": 26792448
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.5",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/tag/v0.2.5",
+            "published_at": "2026-12-06T02:07:06Z",
+            "assets": [
+              {
+                "name": "ProjectGauntlet-0.2.5-Windows-x64.zip",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.5/ProjectGauntlet-0.2.5-Windows-x64.zip",
+                "size": 26332827
+              },
+              {
+                "name": "ProjectGauntlet-Linux-x64-0.2.5.tar.gz",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.5/ProjectGauntlet-Linux-x64-0.2.5.tar.gz",
+                "size": 13719605
+              },
+              {
+                "name": "ProjectGauntlet-Setup-0.2.5.exe",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.5/ProjectGauntlet-Setup-0.2.5.exe",
+                "size": 26792448
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.4",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/tag/v0.2.4",
+            "published_at": "2026-12-04T12:25:16Z",
+            "assets": [
+              {
+                "name": "ProjectGauntlet-0.2.4-Windows-x64.zip",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.4/ProjectGauntlet-0.2.4-Windows-x64.zip",
+                "size": 26210492
+              },
+              {
+                "name": "ProjectGauntlet-Linux-x64-0.2.4.tar.gz",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.4/ProjectGauntlet-Linux-x64-0.2.4.tar.gz",
+                "size": 13536012
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Project Gauntlet 0.2.2",
+            "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/tag/v0.2.2",
+            "published_at": "2026-11-25T19:26:04Z",
+            "assets": [
+              {
+                "name": "ProjectGauntlet-0.2.2-Windows-x64.zip",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.2/ProjectGauntlet-0.2.2-Windows-x64.zip",
+                "size": 26204729
+              },
+              {
+                "name": "ProjectGauntlet-Linux-x64-0.2.2.tar.gz",
+                "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.2/ProjectGauntlet-Linux-x64-0.2.2.tar.gz",
+                "size": 13535871
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -195,14 +1546,98 @@
         "browser_terms": [],
         "android_terms": [],
         "pc_terms": [
+          "windows",
+          "linux",
           "pc port",
           "native pc"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ProjectGauntlet-0.2.8-Windows-x64.zip",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-0.2.8-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Linux-x64-0.2.8.tar.gz",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-Linux-x64-0.2.8.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Setup-0.2.8.exe",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.8/ProjectGauntlet-Setup-0.2.8.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "ProjectGauntlet-0.2.7-Windows-x64.zip",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.7/ProjectGauntlet-0.2.7-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Linux-x64-0.2.7.tar.gz",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.7/ProjectGauntlet-Linux-x64-0.2.7.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Setup-0.2.7.exe",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.7/ProjectGauntlet-Setup-0.2.7.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "ProjectGauntlet-0.2.6-Windows-x64.zip",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.6/ProjectGauntlet-0.2.6-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Linux-x64-0.2.6.tar.gz",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.6/ProjectGauntlet-Linux-x64-0.2.6.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Setup-0.2.6.exe",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.6/ProjectGauntlet-Setup-0.2.6.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "ProjectGauntlet-0.2.5-Windows-x64.zip",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.5/ProjectGauntlet-0.2.5-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Linux-x64-0.2.5.tar.gz",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.5/ProjectGauntlet-Linux-x64-0.2.5.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Setup-0.2.5.exe",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.5/ProjectGauntlet-Setup-0.2.5.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "ProjectGauntlet-0.2.4-Windows-x64.zip",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.4/ProjectGauntlet-0.2.4-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Linux-x64-0.2.4.tar.gz",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.4/ProjectGauntlet-Linux-x64-0.2.4.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-0.2.2-Windows-x64.zip",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.2/ProjectGauntlet-0.2.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectGauntlet-Linux-x64-0.2.2.tar.gz",
+          "url": "https://github.com/760hdz-creator/Project-Gauntlet/releases/download/v0.2.2/ProjectGauntlet-Linux-x64-0.2.2.tar.gz",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 10,
       "relevance_status": "promising",
@@ -220,17 +1655,83 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T06:42:52.149336+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-08T23:26:11.702785+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Recoil (1999, Zipper Interactive) from its Win32 binary to C. Lifted code compiles; runtime bring-up next. Built on pcrecomp. Bring your own copy; no game files included.",
+        "latest_release_url": "https://github.com/sp00nznet/recoil-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "v0.1.0",
+        "release_assets": [
+          {
+            "name": "Recoil-Recomp-Installer-windows-x64.exe",
+            "url": "https://github.com/sp00nznet/recoil-recomp/releases/download/v0.1.0/Recoil-Recomp-Installer-windows-x64.exe",
+            "size": 19272704
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/sp00nznet/recoil-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 106
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/sp00nznet/recoil-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-08T08:06:08Z",
+            "assets": [
+              {
+                "name": "Recoil-Recomp-Installer-windows-x64.exe",
+                "url": "https://github.com/sp00nznet/recoil-recomp/releases/download/v0.1.0/Recoil-Recomp-Installer-windows-x64.exe",
+                "size": 19272704
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/sp00nznet/recoil-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 106
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "Recoil-Recomp-Installer-windows-x64.exe",
+          "url": "https://github.com/sp00nznet/recoil-recomp/releases/download/v0.1.0/Recoil-Recomp-Installer-windows-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/sp00nznet/recoil-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
