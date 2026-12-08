@@ -1,7 +1,309 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T16:48:42.961985+00:00",
+  "last_updated": "2026-12-08T06:43:13.281326+00:00",
   "candidates": [
+    {
+      "title": "paveltrpn/kuake",
+      "url": "https://github.com/paveltrpn/kuake",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-08T06:12:55Z",
+      "summary": "Quake 1 source port. Topics: cpp20, cppmodules, engine, game, libuv, quake, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:54.621056+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "moff3tt/jsrf-pc-recomp",
+      "url": "https://github.com/moff3tt/jsrf-pc-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T03:37:43Z",
+      "summary": "Jet Set Radio Future PC port: static recompilation for Windows (bring your own ISO; no game code or assets included)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.155556+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "lovinitvernon/eonRS",
+      "url": "https://github.com/lovinitvernon/eonRS",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T04:37:50Z",
+      "summary": "Static recompilation of Pokémon Omega Ruby / Alpha Sapphire to native PC code. Requires your own legally dumped game; no game files included. Topics: 3ds, alpha-sapphire, arm, decompilation, omega-ruby, oras, pc-port, pokemon, recompilation, reverse-enginnering, rust, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.154437+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "ADHD-TISM/Mat-Hoffman-2-Recomp",
+      "url": "https://github.com/ADHD-TISM/Mat-Hoffman-2-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T04:58:42Z",
+      "summary": "Early work in progress: PC static recompilation of Mat Hoffman's Pro BMX 2 (PS2). No game data included; bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.153257+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Thorhax/ChaotixRecompiled",
+      "url": "https://github.com/Thorhax/ChaotixRecompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T05:02:40Z",
+      "summary": "A static recompilation of the Sega 32X game Knuckles' Chaotix into native C++. This is not an emulator: the 68000 and both SH-2 CPUs' game code is translated ahead of time into C++ that is compiled for the host. A small hardware compatibility layer (32X and Mega Drive registers)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.152140+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "kaelixssmodz/Rayman-3-Recompiled",
+      "url": "https://github.com/kaelixssmodz/Rayman-3-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T05:39:19Z",
+      "summary": "An unofficial static recompilation project aiming to bring Rayman 3: Hoodlum Havoc (GameCube) natively to PC, without emulation, while preserving the original game's identity and introducing modern enhancements.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.151045+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game"
+      ]
+    },
+    {
+      "title": "760hdz-creator/Project-Gauntlet",
+      "url": "https://github.com/760hdz-creator/Project-Gauntlet",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T05:46:22Z",
+      "summary": "Project Gauntlet: native PC port by static recompilation. Bring your own game disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.150185+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "sp00nznet/recoil-recomp",
+      "url": "https://github.com/sp00nznet/recoil-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T06:37:54Z",
+      "summary": "Static recompilation of Recoil (1999, Zipper Interactive) from its Win32 binary to C. Lifted code compiles; runtime bring-up next. Built on pcrecomp. Bring your own copy; no game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.149336+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Zumoly/ts2-xbox-nx",
+      "url": "https://github.com/Zumoly/ts2-xbox-nx",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-08T06:22:16Z",
+      "summary": "TimeSplitters 2 (original Xbox) for Nintendo Switch: static recompilation port source. No game code or data; build from your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:52.148400+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "santinohicke/icarus",
+      "url": "https://github.com/santinohicke/icarus",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-08T06:08:58Z",
+      "summary": "Reusable-rocket landing simulator: deterministic Rust physics shared by Python (RL training) and WebAssembly (play in the browser) Topics: game, physics, pid-controller, pyo3, reinforcement-learning, rocket, rust, simulation, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-08T06:42:47.373797+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "AjeshAB/cricket07-tv-port",
       "url": "https://github.com/AjeshAB/cricket07-tv-port",
@@ -11,7 +313,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:27.605216+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:42:59.398566+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android TV port of the cricket07-whymickywhy recompiled engine: native OpenGL ES renderer, Xbox controller support, built for low-end 32-bit TV boxes. Bring your own copy of the game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +363,93 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:27.603396+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:43:01.036166+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Clean-room Android (arm64) Lazy JIT port of Resident Evil 2 / Biohazard RE:2 (PC Steam DX11 non-RT) — bring your own copy, zero game files included",
+        "latest_release_url": "https://github.com/zwaetschge/resident-evil-2-android/releases/tag/v0.3.2",
+        "latest_release_name": "v0.3.2 — 1080p Balanced @ 30 fps on Tab S8 Ultra, DXVK TBDR & RP-Safe Flush, Zero-Syscall _setjmp, Dual-Mode AOT & Log Export",
+        "release_assets": [
+          {
+            "name": "ResidentEvil2-Android-Lazy-0.3.2.apk",
+            "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/ResidentEvil2-Android-Lazy-0.3.2.apk",
+            "size": 8344956
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/SHA256SUMS.txt",
+            "size": 103
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.3.2 — 1080p Balanced @ 30 fps on Tab S8 Ultra, DXVK TBDR & RP-Safe Flush, Zero-Syscall _setjmp, Dual-Mode AOT & Log Export",
+            "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/tag/v0.3.2",
+            "published_at": "2026-12-07T21:39:28Z",
+            "assets": [
+              {
+                "name": "ResidentEvil2-Android-Lazy-0.3.2.apk",
+                "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/ResidentEvil2-Android-Lazy-0.3.2.apk",
+                "size": 8344956
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/SHA256SUMS.txt",
+                "size": 103
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.1 — Locked 30 fps on Galaxy Tab S8 Ultra (Adreno 730 · Mesa Turnip 26)",
+            "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/tag/v0.3.1",
+            "published_at": "2026-12-07T17:58:33Z",
+            "assets": [
+              {
+                "name": "ResidentEvil2-Android-Lazy-0.3.1.apk",
+                "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.1/ResidentEvil2-Android-Lazy-0.3.1.apk",
+                "size": 7669116
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.1/SHA256SUMS.txt",
+                "size": 103
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.0 — 60 fps Balanced & High Graphics (NEON JIT v4 · DXVK TBDR · 8 GB VRAM)",
+            "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/tag/v0.3.0",
+            "published_at": "2026-12-07T13:22:51Z",
+            "assets": [
+              {
+                "name": "ResidentEvil2-Android-Lazy-0.3.0.apk",
+                "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.0/ResidentEvil2-Android-Lazy-0.3.0.apk",
+                "size": 6907260
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.0/SHA256SUMS.txt",
+                "size": 103
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -57,9 +462,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ResidentEvil2-Android-Lazy-0.3.2.apk",
+          "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/ResidentEvil2-Android-Lazy-0.3.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "ResidentEvil2-Android-Lazy-0.3.1.apk",
+          "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.1/ResidentEvil2-Android-Lazy-0.3.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "ResidentEvil2-Android-Lazy-0.3.0.apk",
+          "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.0/ResidentEvil2-Android-Lazy-0.3.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -77,7 +514,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:27.602264+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:43:02.761723+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An unofficial, standalone Persona 3 FES Android port project featuring a dedicated native Android frontend, integrated ARM64 PS2 execution core, Vulkan graphics, customizable controls, HD textures, Japanese Undub and game-specific optimizations.",
+        "latest_release_url": "https://github.com/ALEX-lgtE/Persona-3-FES-Native-Android-Port/releases/tag/v0.1.0",
+        "latest_release_name": "Persona 3 FES — Android Port v0.1.0",
+        "release_assets": [
+          {
+            "name": "Persona3FES-Port-0.1.0.apk",
+            "url": "https://github.com/ALEX-lgtE/Persona-3-FES-Native-Android-Port/releases/download/v0.1.0/Persona3FES-Port-0.1.0.apk",
+            "size": 35074773
+          }
+        ],
+        "releases": [
+          {
+            "name": "Persona 3 FES — Android Port v0.1.0",
+            "url": "https://github.com/ALEX-lgtE/Persona-3-FES-Native-Android-Port/releases/tag/v0.1.0",
+            "published_at": "2026-12-07T14:52:53Z",
+            "assets": [
+              {
+                "name": "Persona3FES-Port-0.1.0.apk",
+                "url": "https://github.com/ALEX-lgtE/Persona-3-FES-Native-Android-Port/releases/download/v0.1.0/Persona3FES-Port-0.1.0.apk",
+                "size": 35074773
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -91,9 +566,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Persona3FES-Port-0.1.0.apk",
+          "url": "https://github.com/ALEX-lgtE/Persona-3-FES-Native-Android-Port/releases/download/v0.1.0/Persona3FES-Port-0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -111,7 +593,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:20.730824+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:43:04.536314+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Port Zelda: The Wind Waker HD to PlayStation 5 via static recompilation and Vulkan, requiring your own game dump and homebrew console.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -138,7 +637,277 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:20.730004+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:43:06.208558+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Need for Speed: Carbon (2006), native on Apple Silicon Macs by static recompilation. Bring your own PC game.",
+        "latest_release_url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.6.1",
+        "latest_release_name": "NFS Carbon Native 1.6.1",
+        "release_assets": [
+          {
+            "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg",
+            "size": 116362300
+          },
+          {
+            "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest",
+            "size": 317
+          },
+          {
+            "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest.sig",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest.sig",
+            "size": 72
+          },
+          {
+            "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.sha256",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.sha256",
+            "size": 101
+          },
+          {
+            "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest",
+            "size": 328
+          },
+          {
+            "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest.sig",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest.sig",
+            "size": 71
+          }
+        ],
+        "releases": [
+          {
+            "name": "NFS Carbon Native 1.6.1",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.6.1",
+            "published_at": "2026-12-07T14:38:07Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg",
+                "size": 116362300
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest",
+                "size": 317
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest.sig",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest.sig",
+                "size": 72
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.sha256",
+                "size": 101
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest",
+                "size": 328
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest.sig",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest.sig",
+                "size": 71
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.6.0",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.6.0",
+            "published_at": "2026-12-05T20:13:36Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg",
+                "size": 116754638
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest",
+                "size": 317
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest.sig",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest.sig",
+                "size": 72
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.5.0",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.5.0",
+            "published_at": "2026-11-27T18:18:12Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg",
+                "size": 113463384
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest",
+                "size": 317
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest.sig",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest.sig",
+                "size": 71
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.4.0",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.4.0",
+            "published_at": "2026-11-25T22:15:58Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg",
+                "size": 113499438
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest",
+                "size": 317
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest.sig",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest.sig",
+                "size": 70
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.3.0",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.3.0",
+            "published_at": "2026-11-23T08:54:07Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.3.0.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.3.0/NFS-Carbon-Native-Setup-v1.3.0.dmg",
+                "size": 112115418
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.3.0.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.3.0/NFS-Carbon-Native-Setup-v1.3.0.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.2.0",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.2.0",
+            "published_at": "2026-11-22T13:37:52Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.2.0.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.2.0/NFS-Carbon-Native-Setup-v1.2.0.dmg",
+                "size": 111388973
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.2.0.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.2.0/NFS-Carbon-Native-Setup-v1.2.0.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.1.0",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.1.0",
+            "published_at": "2026-11-18T21:05:45Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.1.0.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.1.0/NFS-Carbon-Native-Setup-v1.1.0.dmg",
+                "size": 110983185
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.1.0.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.1.0/NFS-Carbon-Native-Setup-v1.1.0.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.0.1",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.0.1",
+            "published_at": "2026-11-17T20:43:46Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.0.1.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.1/NFS-Carbon-Native-Setup-v1.0.1.dmg",
+                "size": 112071573
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.0.1.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.1/NFS-Carbon-Native-Setup-v1.0.1.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS Carbon Native 1.0.0",
+            "url": "https://github.com/elforeign/nfs-carbon-mac/releases/tag/v1.0.0",
+            "published_at": "2026-11-17T19:15:13Z",
+            "assets": [
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.0.0.dmg",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.0/NFS-Carbon-Native-Setup-v1.0.0.dmg",
+                "size": 109274924
+              },
+              {
+                "name": "NFS-Carbon-Native-Setup-v1.0.0.dmg.sha256",
+                "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.0/NFS-Carbon-Native-Setup-v1.0.0.dmg.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -147,8 +916,151 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest.sig",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.manifest.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest.sig",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.1/NFS-Carbon-Native-Setup-v1.6.1.dmg.smanifest.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest.sig",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg.manifest.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.6.0.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.6.0/NFS-Carbon-Native-Setup-v1.6.0.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest.sig",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg.manifest.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.5.0.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.5.0/NFS-Carbon-Native-Setup-v1.5.0.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest.sig",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg.manifest.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.4.0.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.4.0/NFS-Carbon-Native-Setup-v1.4.0.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.3.0.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.3.0/NFS-Carbon-Native-Setup-v1.3.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.3.0.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.3.0/NFS-Carbon-Native-Setup-v1.3.0.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.2.0.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.2.0/NFS-Carbon-Native-Setup-v1.2.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.2.0.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.2.0/NFS-Carbon-Native-Setup-v1.2.0.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.1.0.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.1.0/NFS-Carbon-Native-Setup-v1.1.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.1.0.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.1.0/NFS-Carbon-Native-Setup-v1.1.0.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.0.1.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.1/NFS-Carbon-Native-Setup-v1.0.1.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.0.1.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.1/NFS-Carbon-Native-Setup-v1.0.1.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.0.0.dmg",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.0/NFS-Carbon-Native-Setup-v1.0.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "NFS-Carbon-Native-Setup-v1.0.0.dmg.sha256",
+          "url": "https://github.com/elforeign/nfs-carbon-mac/releases/download/v1.0.0/NFS-Carbon-Native-Setup-v1.0.0.dmg.sha256",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -165,7 +1077,75 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:20.729217+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:43:08.081601+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of 2020 Super Baseball (Neo Geo CD) for Linux and Windows. No game data.",
+        "latest_release_url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "2020 Super Baseball v0.1.0",
+        "release_assets": [
+          {
+            "name": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
+            "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
+            "size": 100362744
+          },
+          {
+            "name": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.tar.xz",
+            "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-linux-x86_64.tar.xz",
+            "size": 68668232
+          },
+          {
+            "name": "super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
+            "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
+            "size": 78553426
+          },
+          {
+            "name": "third-party-sources.tar.xz",
+            "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/third-party-sources.tar.xz",
+            "size": 4592596
+          }
+        ],
+        "releases": [
+          {
+            "name": "2020 Super Baseball v0.1.0",
+            "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-07T04:34:28Z",
+            "assets": [
+              {
+                "name": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
+                "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
+                "size": 100362744
+              },
+              {
+                "name": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.tar.xz",
+                "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-linux-x86_64.tar.xz",
+                "size": 68668232
+              },
+              {
+                "name": "super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
+                "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
+                "size": 78553426
+              },
+              {
+                "name": "third-party-sources.tar.xz",
+                "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/third-party-sources.tar.xz",
+                "size": 4592596
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -179,9 +1159,31 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
+          "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.tar.xz",
+          "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-linux-x86_64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
+          "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "third-party-sources.tar.xz",
+          "url": "https://github.com/owmyback/super-baseball-2020-recomp/releases/download/v0.1.0/third-party-sources.tar.xz",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -199,7 +1201,143 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:20.728215+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:43:09.802085+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Hatsune Miku: Project DIVA extend (PSP) to native Windows. No game files included: bring your own copy. / Recompilación estática a Windows nativo; necesitas tu propia copia del juego.",
+        "latest_release_url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.8",
+        "latest_release_name": "DivaExtendRecomp 0.8",
+        "release_assets": [
+          {
+            "name": "DivaExtendRecomp-0.8.zip",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.8/DivaExtendRecomp-0.8.zip",
+            "size": 3901310
+          }
+        ],
+        "releases": [
+          {
+            "name": "DivaExtendRecomp 0.8",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.8",
+            "published_at": "2026-12-07T20:17:01Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.8.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.8/DivaExtendRecomp-0.8.zip",
+                "size": 3901310
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DivaExtendRecomp 0.7",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.7",
+            "published_at": "2026-12-07T16:55:54Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.7.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.7/DivaExtendRecomp-0.7.zip",
+                "size": 3888354
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DivaExtendRecomp 0.6",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.6",
+            "published_at": "2026-12-07T07:40:34Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.6.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.6/DivaExtendRecomp-0.6.zip",
+                "size": 3885647
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DivaExtendRecomp 0.5",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.5",
+            "published_at": "2026-12-07T07:15:21Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.5.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.5/DivaExtendRecomp-0.5.zip",
+                "size": 3883367
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DivaExtendRecomp 0.4",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.4",
+            "published_at": "2026-12-07T06:37:07Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.4.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.4/DivaExtendRecomp-0.4.zip",
+                "size": 3878781
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DivaExtendRecomp 0.3",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.3",
+            "published_at": "2026-12-07T04:51:09Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.3.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.3/DivaExtendRecomp-0.3.zip",
+                "size": 3873442
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DivaExtendRecomp 0.2 - Español / English",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.2",
+            "published_at": "2026-12-03T04:28:14Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.2.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.2/DivaExtendRecomp-0.2.zip",
+                "size": 2714177
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DivaExtendRecomp 0.1",
+            "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/tag/v0.1",
+            "published_at": "2026-11-30T17:26:34Z",
+            "assets": [
+              {
+                "name": "DivaExtendRecomp-0.1.zip",
+                "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.1/DivaExtendRecomp-0.1.zip",
+                "size": 915728
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -212,9 +1350,51 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "DivaExtendRecomp-0.8.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.8/DivaExtendRecomp-0.8.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DivaExtendRecomp-0.7.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.7/DivaExtendRecomp-0.7.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DivaExtendRecomp-0.6.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.6/DivaExtendRecomp-0.6.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DivaExtendRecomp-0.5.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.5/DivaExtendRecomp-0.5.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DivaExtendRecomp-0.4.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.4/DivaExtendRecomp-0.4.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DivaExtendRecomp-0.3.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.3/DivaExtendRecomp-0.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DivaExtendRecomp-0.2.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.2/DivaExtendRecomp-0.2.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DivaExtendRecomp-0.1.zip",
+          "url": "https://github.com/abdiCobos/DivaExtendRecomp/releases/download/v0.1/DivaExtendRecomp-0.1.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -232,7 +1412,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-07T16:48:20.726910+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-08T06:43:11.641614+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Play Astral Chain natively on Windows via static recompilation and Vulkan—no emulator or JIT; bring your own game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
