@@ -1,7 +1,319 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T23:26:13.084307+00:00",
+  "last_updated": "2026-12-09T18:46:24.543460+00:00",
   "candidates": [
+    {
+      "title": "hrrzjhnny/smo-recomp",
+      "url": "https://github.com/hrrzjhnny/smo-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-09T15:58:17Z",
+      "summary": "Super Mario Odyssey 1.3.0 static recompilation for PC, forked from PokeV-Recomp (no game files included)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:46:06.535158+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen",
+      "url": "https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-09T17:41:19Z",
+      "summary": "Need for Speed: Most Wanted (2012), Wii U edition, running natively on Apple silicon Macs: static recompilation, native Metal renderer, 60 fps on macOS 26+. Beta. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:46:06.534517+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "MorpheusCode117/xc3-ns2-recomp",
+      "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-09T18:25:58Z",
+      "summary": "Static recompilation of Xenoblade Chronicles 3 (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:46:06.533826+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "STS78721/WildWinds",
+      "url": "https://github.com/STS78721/WildWinds",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-09T18:30:11Z",
+      "summary": "Native Windows PC static recompilation of The Legend of Zelda: Breath of the Wild — Switch 2 Edition (v1.9.0) with Pure-Rust toolchain, SM86 Vulkan 1.3 shader compiler, DLSS/FSR/XeSS/FG, and Sheikah Slate F1 menu. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:46:06.532961+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "freeze-man-1/SFC-Recomp",
+      "url": "https://github.com/freeze-man-1/SFC-Recomp",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-09T16:03:05Z",
+      "summary": "Spectral Force Chronicle (PS2) as a native PC game for Windows and Linux: 60 fps, widescreen, 4x resolution, language packs, save states, and an experimental browser build. Built from your own disc; no game data included. Unofficial fan project, not affiliated with Idea Factory. Topics: decompilation, emscripten, fan-translation, game-preservation, idea-factory, pc-port, playstation-2, ps2, recompilation, sdl3, spectral-force, spectral-force-chronicle, srpg, static-recompilation, strategy-rpg, webassembly, widescreen",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:46:01.568229+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, windows, linux"
+      ]
+    },
+    {
+      "title": "matthieuclor/retro",
+      "url": "https://github.com/matthieuclor/retro",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-09T17:25:38Z",
+      "summary": "Game console emulators written in Rust and designed for the web first: WebAssembly, WebGPU, wasm SIMD and recompilation to wasm. One crate per console, starting with the Nintendo 64.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:46:01.563070+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, wasm"
+      ]
+    },
+    {
+      "title": "wasmcart/wasmcart",
+      "url": "https://github.com/wasmcart/wasmcart",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-09T18:38:57Z",
+      "summary": "A virtual game cartridge format: one sandboxed .wasc file runs on browser, desktop, Android, RetroArch and handhelds. Spec + JS reference hosts. Topics: browser-games, cross-platform, fantasy-console, game-cartridge, game-development, game-runtime, gamedev, homebrew, indie-game, javascript, open-source, portable-games, retro-gaming, sandbox, wasm, wasmcart, webassembly, webgl, webgpu",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:46:01.561488+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "wasm"
+        ],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm, webgl, android",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "diproadhikary01-arch/TRAP-OF-DIE-",
+      "url": "https://github.com/diproadhikary01-arch/TRAP-OF-DIE-",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-09T16:03:39Z",
+      "summary": "TRAP OF DIE - A Level Devil style troll platformer game with 4 tricky levels. Play in browser or on phone.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:45:59.032233+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "jpeckenpaugh/lumentera",
+      "url": "https://github.com/jpeckenpaugh/lumentera",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-09T04:13:29Z",
+      "summary": "Elemental restoration platformer prototype: four painterly Pygame hero forms, spells, tiered worlds, pipes, collectibles, and procedural sound — plus a deterministic Rust/WASM browser port with fixed-step simulation, per-world sprite atlases, record/replay, and native↔wasm parity tests. Topics: determinism, game, game-development, github-pages, platformer, procedural-generation, pygame, pygame-ce, python, rust, sprite-atlas, wasm, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-09T18:45:56.294811+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "browser port",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, wasm"
+      ]
+    },
     {
       "title": "gminustwo/3DNewLand",
       "url": "https://github.com/gminustwo/3DNewLand",
@@ -11,7 +323,103 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:58.982697+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:11.155487+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Super Mario 3D Land (3DS) on PC, Steam Deck, Mac and Android without an emulator: the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS",
+        "latest_release_url": "https://github.com/gminustwo/3DNewLand/releases/tag/v0.1.2",
+        "latest_release_name": "3DNewLand 0.1.2 (Android)",
+        "release_assets": [
+          {
+            "name": "3dnewland-0.1.2-android-arm64.apk",
+            "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.2/3dnewland-0.1.2-android-arm64.apk",
+            "size": 6322151
+          }
+        ],
+        "releases": [
+          {
+            "name": "3DNewLand 0.1.2 (Android)",
+            "url": "https://github.com/gminustwo/3DNewLand/releases/tag/v0.1.2",
+            "published_at": "2026-12-09T07:15:08Z",
+            "assets": [
+              {
+                "name": "3dnewland-0.1.2-android-arm64.apk",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.2/3dnewland-0.1.2-android-arm64.apk",
+                "size": 6322151
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "3DNewLand 0.1.1",
+            "url": "https://github.com/gminustwo/3DNewLand/releases/tag/v0.1.1",
+            "published_at": "2026-12-07T18:27:59Z",
+            "assets": [
+              {
+                "name": "3dnewland-0.1.1-android-arm64.apk",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-android-arm64.apk",
+                "size": 6226031
+              },
+              {
+                "name": "3dnewland-0.1.1-macos-arm64.zip",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-macos-arm64.zip",
+                "size": 6748180
+              },
+              {
+                "name": "3dnewland-0.1.1-windows-x64.zip",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-windows-x64.zip",
+                "size": 10061131
+              },
+              {
+                "name": "3dnewland-0.1.1-x86_64.AppImage",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-x86_64.AppImage",
+                "size": 4852216
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "3DNewLand 0.1.0",
+            "url": "https://github.com/gminustwo/3DNewLand/releases/tag/v0.1.0",
+            "published_at": "2026-12-07T08:59:02Z",
+            "assets": [
+              {
+                "name": "3dnewland-0.1.0-android-arm64.apk",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-android-arm64.apk",
+                "size": 6223559
+              },
+              {
+                "name": "3dnewland-0.1.0-macos-arm64.zip",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-macos-arm64.zip",
+                "size": 6746526
+              },
+              {
+                "name": "3dnewland-0.1.0-windows-x64.zip",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-windows-x64.zip",
+                "size": 10057418
+              },
+              {
+                "name": "3dnewland-0.1.0-x86_64.AppImage",
+                "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-x86_64.AppImage",
+                "size": 4839928
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -24,9 +432,56 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "3dnewland-0.1.2-android-arm64.apk",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.2/3dnewland-0.1.2-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "3dnewland-0.1.1-android-arm64.apk",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "3dnewland-0.1.1-macos-arm64.zip",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "3dnewland-0.1.1-windows-x64.zip",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "3dnewland-0.1.1-x86_64.AppImage",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.1/3dnewland-0.1.1-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "3dnewland-0.1.0-android-arm64.apk",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "3dnewland-0.1.0-macos-arm64.zip",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "3dnewland-0.1.0-windows-x64.zip",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "3dnewland-0.1.0-x86_64.AppImage",
+          "url": "https://github.com/gminustwo/3DNewLand/releases/download/v0.1.0/3dnewland-0.1.0-x86_64.AppImage",
+          "type": "desktop_package"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -44,7 +499,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:58.981937+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:12.887416+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Resident Evil 2 and 3 (static recompilations) in one Android app for the AYN Thor. Tools only: no game code or data.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -77,7 +549,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:58.981175+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:14.498420+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Dark Souls III (PS4) statically recompiled to native Android arm64. Tested on Snapdragon/Adreno only. Dual-screen HUD for the AYN Thor. Bring your own game.",
+        "latest_release_url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/tag/v0.2",
+        "latest_release_name": "DS3 Recomp v0.2 (preview)",
+        "release_assets": [
+          {
+            "name": "ds3-recomp-v0.2.apk",
+            "url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/download/v0.2/ds3-recomp-v0.2.apk",
+            "size": 45051279
+          }
+        ],
+        "releases": [
+          {
+            "name": "DS3 Recomp v0.2 (preview)",
+            "url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/tag/v0.2",
+            "published_at": "2026-12-09T12:16:34Z",
+            "assets": [
+              {
+                "name": "ds3-recomp-v0.2.apk",
+                "url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/download/v0.2/ds3-recomp-v0.2.apk",
+                "size": 45051279
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DS3 Recomp v0.1 (preview)",
+            "url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/tag/v0.1",
+            "published_at": "2026-12-08T02:20:35Z",
+            "assets": [
+              {
+                "name": "ds3-recomp-v0.1.apk",
+                "url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/download/v0.1/ds3-recomp-v0.1.apk",
+                "size": 45047183
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -90,9 +614,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ds3-recomp-v0.2.apk",
+          "url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/download/v0.2/ds3-recomp-v0.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "ds3-recomp-v0.1.apk",
+          "url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/download/v0.1/ds3-recomp-v0.1.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -110,11 +646,325 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:58.980339+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:16.166350+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+        "latest_release_url": "https://github.com/elipp/ctr-rs/releases/tag/v0.3.5",
+        "latest_release_name": "v0.3.5 - Minor bug fixes / improvements",
+        "release_assets": [
+          {
+            "name": "ctr-rs-aarch64-apple-darwin.zip",
+            "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-aarch64-apple-darwin.zip",
+            "size": 34486196
+          },
+          {
+            "name": "ctr-rs-android-beta.apk",
+            "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-android-beta.apk",
+            "size": 85595961
+          },
+          {
+            "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-x86_64-pc-windows-msvc.zip",
+            "size": 34866491
+          },
+          {
+            "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+            "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+            "size": 36973048
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.3.5 - Minor bug fixes / improvements",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.3.5",
+            "published_at": "2026-12-08T20:06:44Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-aarch64-apple-darwin.zip",
+                "size": 34486196
+              },
+              {
+                "name": "ctr-rs-android-beta.apk",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-android-beta.apk",
+                "size": 85595961
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 34866491
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 36973048
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.4 - Beta Android build + optimization work",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.3.4",
+            "published_at": "2026-12-07T15:52:22Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 34364563
+              },
+              {
+                "name": "ctr-rs-android-beta.apk",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-android-beta.apk",
+                "size": 85427657
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 34788518
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 36895224
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 40418114
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.3",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.3.3",
+            "published_at": "2026-12-04T20:47:15Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 33066679
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 33249796
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 35564024
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 38857448
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.2",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.3.2",
+            "published_at": "2026-11-30T21:14:34Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 32925158
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 33077179
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 35387896
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 38680590
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.1",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.3.1",
+            "published_at": "2026-11-30T20:29:03Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.0 - Quick play (\"matchmaking\")",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.3.0",
+            "published_at": "2026-11-29T22:18:47Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 32889852
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 33027423
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 35318264
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 38630135
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.13",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.2.13",
+            "published_at": "2026-11-24T22:18:55Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 32563925
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 32676669
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 35006968
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 38276921
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.12",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.2.12",
+            "published_at": "2026-11-22T21:16:32Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 32521555
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 32623514
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 34990584
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 38229205
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.11",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.2.11",
+            "published_at": "2026-11-19T19:44:54Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 32494963
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 32588821
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 34933240
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 38187638
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.10 - UX improvements, leaderboards",
+            "url": "https://github.com/elipp/ctr-rs/releases/tag/v0.2.10",
+            "published_at": "2026-11-18T12:05:59Z",
+            "assets": [
+              {
+                "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-aarch64-apple-darwin.tar.gz",
+                "size": 32400595
+              },
+              {
+                "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-x86_64-pc-windows-msvc.zip",
+                "size": 32500106
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+                "size": 34859512
+              },
+              {
+                "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+                "size": 38085946
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
-        "Android"
+        "Android",
+        "PC"
       ],
       "category_evidence": {
         "browser_terms": [
@@ -123,13 +973,204 @@
         "android_terms": [
           "android"
         ],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-aarch64-apple-darwin.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-android-beta.apk",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-android-beta.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.5/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-android-beta.apk",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-android-beta.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.4/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.3/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.2/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.0/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.13/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.12/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.11/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-aarch64-apple-darwin.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-x86_64-pc-windows-msvc.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-x86_64-unknown-linux-gnu.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "url": "https://github.com/elipp/ctr-rs/releases/download/v0.2.10/ctr-rs-x86_64-unknown-linux-gnu.tar.gz",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -147,7 +1188,101 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:57.151289+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:17.961520+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial ARM64 Android port of Sid Meier's Pirates! (2004) via static x86-to-Rust recompilation. Lean APK auto-downloads game data from a mirror and plays immediately; GitHub releases carry the auto-updater manifest.",
+        "latest_release_url": "https://github.com/eendor/pirates-android-port/releases/tag/v1.0.2",
+        "latest_release_name": "v1.0.2 - performance and texture hotfix",
+        "release_assets": [
+          {
+            "name": "PiratesRecomp-arm64.apk",
+            "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.2/PiratesRecomp-arm64.apk",
+            "size": 20456800
+          },
+          {
+            "name": "version.json",
+            "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.2/version.json",
+            "size": 249946
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.0.2 - performance and texture hotfix",
+            "url": "https://github.com/eendor/pirates-android-port/releases/tag/v1.0.2",
+            "published_at": "2026-12-09T04:50:49Z",
+            "assets": [
+              {
+                "name": "PiratesRecomp-arm64.apk",
+                "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.2/PiratesRecomp-arm64.apk",
+                "size": 20456800
+              },
+              {
+                "name": "version.json",
+                "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.2/version.json",
+                "size": 249946
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.1 - hotfix: updater crash, missing audio/intros",
+            "url": "https://github.com/eendor/pirates-android-port/releases/tag/v1.0.1",
+            "published_at": "2026-12-09T04:21:00Z",
+            "assets": [
+              {
+                "name": "PiratesRecomp-arm64.apk",
+                "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.1/PiratesRecomp-arm64.apk",
+                "size": 20874592
+              },
+              {
+                "name": "version.json",
+                "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.1/version.json",
+                "size": 249946
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.0 - standalone APK with auto-downloaded game data",
+            "url": "https://github.com/eendor/pirates-android-port/releases/tag/v1.0.0",
+            "published_at": "2026-12-09T01:37:06Z",
+            "assets": [
+              {
+                "name": "PiratesRecomp-arm64.apk",
+                "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.0/PiratesRecomp-arm64.apk",
+                "size": 20870496
+              },
+              {
+                "name": "version.json",
+                "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.0/version.json",
+                "size": 2736
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/eendor/pirates-android-port/releases/tag/v0.1.0",
+            "published_at": "2026-12-08T15:12:23Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -161,15 +1296,47 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+      "build_links": [
+        {
+          "name": "PiratesRecomp-arm64.apk",
+          "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.2/PiratesRecomp-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "version.json",
+          "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.2/version.json",
+          "type": "other_file"
+        },
+        {
+          "name": "PiratesRecomp-arm64.apk",
+          "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.1/PiratesRecomp-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "version.json",
+          "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.1/version.json",
+          "type": "other_file"
+        },
+        {
+          "name": "PiratesRecomp-arm64.apk",
+          "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.0/PiratesRecomp-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "version.json",
+          "url": "https://github.com/eendor/pirates-android-port/releases/download/v1.0.0/version.json",
+          "type": "other_file"
+        }
       ],
-      "relevance_score": 12,
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 13,
       "relevance_status": "promising",
       "relevance_reasons": [
         "Есть прямые признаки порта/рекомпиляции: recompil, port of, android port, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, android"
+        "Есть игровые/платформенные признаки: game, android, apk"
       ]
     },
     {
@@ -181,7 +1348,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:57.150693+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:19.688861+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "SuryaPlay - Android game launcher and native port host. Modified fork of Banana Native / nxnative. Bring your own game dumps.",
+        "latest_release_url": "https://github.com/xyraport/SuryaPlay/releases/tag/v1.0.0",
+        "latest_release_name": "SuryaPlay v1.0.0",
+        "release_assets": [
+          {
+            "name": "SuryaPlay.apk",
+            "url": "https://github.com/xyraport/SuryaPlay/releases/download/v1.0.0/SuryaPlay.apk",
+            "size": 34268756
+          }
+        ],
+        "releases": [
+          {
+            "name": "SuryaPlay v1.0.0",
+            "url": "https://github.com/xyraport/SuryaPlay/releases/tag/v1.0.0",
+            "published_at": "2026-12-08T14:22:15Z",
+            "assets": [
+              {
+                "name": "SuryaPlay.apk",
+                "url": "https://github.com/xyraport/SuryaPlay/releases/download/v1.0.0/SuryaPlay.apk",
+                "size": 34268756
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -194,9 +1399,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SuryaPlay.apk",
+          "url": "https://github.com/xyraport/SuryaPlay/releases/download/v1.0.0/SuryaPlay.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -214,7 +1426,101 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:57.150143+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:21.327570+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A native port of the Ultimate Spider-Man game on PC on android.",
+        "latest_release_url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/tag/optimization",
+        "latest_release_name": "1.1 Optimization for Mali And Android Fixed",
+        "release_assets": [
+          {
+            "name": "usm-android-apk.5.zip",
+            "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/optimization/usm-android-apk.5.zip",
+            "size": 10300818
+          }
+        ],
+        "releases": [
+          {
+            "name": "1.1 Optimization for Mali And Android Fixed",
+            "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/tag/optimization",
+            "published_at": "2026-12-09T14:10:03Z",
+            "assets": [
+              {
+                "name": "usm-android-apk.5.zip",
+                "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/optimization/usm-android-apk.5.zip",
+                "size": 10300818
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "1.1 Hotfixing",
+            "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/tag/hotfixbutbetter",
+            "published_at": "2026-12-09T07:41:46Z",
+            "assets": [
+              {
+                "name": "usm-android-apk.3.zip",
+                "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/hotfixbutbetter/usm-android-apk.3.zip",
+                "size": 10312598
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "1.1",
+            "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/tag/1.1",
+            "published_at": "2026-12-08T15:37:00Z",
+            "assets": [
+              {
+                "name": "app-release.apk",
+                "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/1.1/app-release.apk",
+                "size": 25109466
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "1.0 Release",
+            "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/tag/1.0",
+            "published_at": "2026-12-08T10:50:39Z",
+            "assets": [
+              {
+                "name": "usmdroid.apk",
+                "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/1.0/usmdroid.apk",
+                "size": 24752608
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "HOTFIX FOR ANDROID 16 AND 17",
+            "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/tag/fix",
+            "published_at": "2026-12-08T12:18:49Z",
+            "assets": [
+              {
+                "name": "usm-android-apk.6.zip",
+                "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/fix/usm-android-apk.6.zip",
+                "size": 10587955
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -227,9 +1533,36 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "usm-android-apk.5.zip",
+          "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/optimization/usm-android-apk.5.zip",
+          "type": "archive"
+        },
+        {
+          "name": "usm-android-apk.3.zip",
+          "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/hotfixbutbetter/usm-android-apk.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "app-release.apk",
+          "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/1.1/app-release.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "usmdroid.apk",
+          "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/1.0/usmdroid.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "usm-android-apk.6.zip",
+          "url": "https://github.com/suzuya-akari/Ultimate-Spider-Man/releases/download/fix/usm-android-apk.6.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -247,7 +1580,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-08T23:25:57.149592+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-09T18:46:22.967835+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Pixel Wilds in Godot 4 - side-view procedural pixel sandbox: mine, craft, climb. Port of the Android game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
