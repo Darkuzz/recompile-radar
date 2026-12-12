@@ -1,54 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T05:41:41.515210+00:00",
+  "last_updated": "2026-12-12T05:40:53.108705+00:00",
   "candidates": [
     {
-      "title": "ArtemSupa/sims-bustin-out-recomp",
-      "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp",
+      "title": "aynthor-recomps/tearaway-vita",
+      "url": "https://github.com/aynthor-recomps/tearaway-vita",
       "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-11T00:29:07Z",
-      "summary": "Recompilacion estatica de The Sims: Bustin' Out (Game Boy Advance) a un ejecutable nativo: el codigo ARM del juego se traduce a C y un runtime propio reimplementa el hardware de la GBA sobre SDL. Windows, Linux y Android. No es un emulador. Requiere tu propia copia de la ROM. Topics: android, arm7tdmi, c, decompilation, game-boy-advance, gba, recompilation, reverse-engineering, sdl2, static-recompilation, the-sims",
+      "published": "2026-12-11T12:50:42Z",
+      "summary": "Tearaway (PS Vita) native on the AYN Thor, with both screens. A converter makes the game from your own copy. Topics: android, ayn-thor, dual-screen, ps-vita, recompilation, tearaway",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-11T05:41:35.175595+00:00",
-      "check": null,
-      "category": "pc",
-      "platforms_guess": [
-        "Android",
-        "PC"
-      ],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [
-          "android"
-        ],
-        "pc_terms": [
-          "windows",
-          "linux"
-        ],
-        "other_platform_terms": []
-      },
-      "build_links": [],
-      "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
-      ],
-      "relevance_score": 12,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, rom, windows, linux, android"
-      ]
-    },
-    {
-      "title": "aynthor-recomps/littlebigplanet-vita",
-      "url": "https://github.com/aynthor-recomps/littlebigplanet-vita",
-      "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-11T00:32:04Z",
-      "summary": "LittleBigPlanet PS Vita native on the AYN Thor, with both screens. A converter makes the game from your own copy. Topics: android, ayn-thor, dual-screen, littlebigplanet, ps-vita, recompilation",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-11T05:41:35.174889+00:00",
+      "found_at": "2026-12-12T05:40:43.480763+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -77,6 +39,919 @@
       ]
     },
     {
+      "title": "VinTeRuS/flatout2-re",
+      "url": "https://github.com/VinTeRuS/flatout2-re",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-11T18:44:40Z",
+      "summary": "FlatOut 2 for Android: static recompilation of the PC game (bring your own copy)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:43.480157+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "ghjicb/mcd-shell",
+      "url": "https://github.com/ghjicb/mcd-shell",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-11T19:17:02Z",
+      "summary": "Modified launcher shell for the Android port of Minecraft Dungeons — shell source only, no game content.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:41.753159+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "stiben7/Bounty-Hounds-Android-Recomp",
+      "url": "https://github.com/stiben7/Bounty-Hounds-Android-Recomp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-11T23:39:28Z",
+      "summary": "Experimental native Android port (static recomp) of the PSP game Bounty Hounds. No game data included: build it from your own dump.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:41.751797+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "KazI4000/ff7fs-android",
+      "url": "https://github.com/KazI4000/ff7fs-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-12T02:41:56Z",
+      "summary": "Offline preservation port of Final Fantasy VII: The First Soldier (v1.0.28) for flatscreen Android devices. Bring your own game files; zero game assets included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:41.750250+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "quinaaa/DMC4SE-Android",
+      "url": "https://github.com/quinaaa/DMC4SE-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-12T04:04:46Z",
+      "summary": "Experimental Android port of Devil May Cry 4 Special Edition, based on zFitness/gow3_android. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:41.749683+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "vVKamiVv/Open-Catbox-Project",
+      "url": "https://github.com/vVKamiVv/Open-Catbox-Project",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-11T19:46:48Z",
+      "summary": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original Topics: android, game, game-port, ios, linux, macos, nintendo-switch, pc-port, reverse-engineering, rust, ryukishi07, umineko, umineko-no-naku-koro-ni, visual-novel, visual-novel-engine, when-they-cry, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:39.913012+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, reverse engineering",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "bmbowdish/bioshock-infinite-recomp",
+      "url": "https://github.com/bmbowdish/bioshock-infinite-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-12T00:39:01Z",
+      "summary": "BioShock Infinite (2013 Mac build) on Apple Silicon by static recompilation. Port source only: bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:36.296124+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Grabisoft/UnrealChampionshipPC",
+      "url": "https://github.com/Grabisoft/UnrealChampionshipPC",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-12T01:40:30Z",
+      "summary": "Unreal Championship (Xbox, 2002) running natively on Windows by static recompilation. Bring your own disc image: the setup builds the game on your PC.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:36.295542+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "ADHD-TISM/South-Park-Recomp-Brazil",
+      "url": "https://github.com/ADHD-TISM/South-Park-Recomp-Brazil",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-12T05:16:01Z",
+      "summary": "PC static recompilation of South Park (Nintendo 64, Brazilian Portuguese). Releases only; source in ADHD-TISM/South-Park-Recomp. No game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:36.294897+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "larsbrubaker/antidote",
+      "url": "https://github.com/larsbrubaker/antidote",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-11T22:41:56Z",
+      "summary": "Rust port of the Antidote bubble-trap puzzle game. Rendered with agg-gui; Supabase Postgres backend; runs natively (winit + wgpu) and in the browser (WebAssembly). Topics: agg-gui, browser-game, game, puzzle-game, rust, wasm, webassembly, wgpu",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:32.668481+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, wasm"
+      ]
+    },
+    {
+      "title": "larsbrubaker/AstroRock",
+      "url": "https://github.com/larsbrubaker/AstroRock",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-11T22:57:21Z",
+      "summary": "Rust port of AstroRock, the 1997 Win95 asteroids game — agg-gui rendering, native + WebAssembly Topics: agg-gui, arcade-game, asteroids, browser-game, game, retro-game, rust, wasm",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:32.667710+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, wasm"
+      ]
+    },
+    {
+      "title": "larsbrubaker/Critters",
+      "url": "https://github.com/larsbrubaker/Critters",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-11T23:11:17Z",
+      "summary": "Critter Stack: a physics stacking game ported to Rust on agg-gui + box2d-rust, native and WebAssembly Topics: agg-gui, box2d, browser-game, game, physics-game, rust, stacking-game, wasm",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:32.667018+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Abelo9996/web-revive",
+      "url": "https://github.com/Abelo9996/web-revive",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-11T23:31:28Z",
+      "summary": "Browser game launcher for Flash and Java. Turn an archived game into a playable page and record the result. Try Math Slash or Reversi. Topics: ai-agents, cheerpj, claude-code, flash, game-preservation, games, java-applet, mcp, mcp-server, ruffle, wayback-machine, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:32.666002+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, playable, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt",
+      "url": "https://github.com/NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-11T18:22:20Z",
+      "summary": "Browser port of RedCat Kleuter - In de Supermarkt (Davilex, 2000): the original Director 6.5 projector and its Xtras recompiled from x86 to WebAssembly, running the original Lingo and game data unmodified. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:28.544502+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, browser port, port of, reverse engineering",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
+    {
+      "title": "ArtemSupa/sims-bustin-out-recomp",
+      "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-11T00:29:07Z",
+      "summary": "Recompilacion estatica de The Sims: Bustin' Out (Game Boy Advance) a un ejecutable nativo: el codigo ARM del juego se traduce a C y un runtime propio reimplementa el hardware de la GBA sobre SDL. Windows, Linux y Android. No es un emulador. Requiere tu propia copia de la ROM. Topics: android, arm7tdmi, c, decompilation, game-boy-advance, gba, recompilation, reverse-engineering, sdl2, static-recompilation, the-sims",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-11T05:41:35.175595+00:00",
+      "check": {
+        "checked_at": "2026-12-12T05:40:45.230772+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Recompilacion estatica de The Sims: Bustin' Out (Game Boy Advance) a un ejecutable nativo: el codigo ARM del juego se traduce a C y un runtime propio reimplementa el hardware de la GBA sobre SDL. Windows, Linux y Android. No es un emulador. Requiere tu propia copia de la ROM.",
+        "latest_release_url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "v0.1.0 — primera versión jugable",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 155
+          },
+          {
+            "name": "sims.apk",
+            "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/sims.apk",
+            "size": 56521247
+          },
+          {
+            "name": "sims_play.exe",
+            "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/sims_play.exe",
+            "size": 10925027
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.0 — primera versión jugable",
+            "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-11T00:22:10Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 155
+              },
+              {
+                "name": "sims.apk",
+                "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/sims.apk",
+                "size": 56521247
+              },
+              {
+                "name": "sims_play.exe",
+                "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/sims_play.exe",
+                "size": 10925027
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "sims.apk",
+          "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/sims.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "sims_play.exe",
+          "url": "https://github.com/ArtemSupa/sims-bustin-out-recomp/releases/download/v0.1.0/sims_play.exe",
+          "type": "windows_installer_or_executable"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, windows, linux, android"
+      ]
+    },
+    {
+      "title": "aynthor-recomps/littlebigplanet-vita",
+      "url": "https://github.com/aynthor-recomps/littlebigplanet-vita",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-11T00:32:04Z",
+      "summary": "LittleBigPlanet PS Vita native on the AYN Thor, with both screens. A converter makes the game from your own copy. Topics: android, ayn-thor, dual-screen, littlebigplanet, ps-vita, recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-11T05:41:35.174889+00:00",
+      "check": {
+        "checked_at": "2026-12-12T05:40:46.660040+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "LittleBigPlanet PS Vita native on the AYN Thor, with both screens. An .apk that makes the game from your own copy: on the Thor, Windows or Mac.",
+        "latest_release_url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.5",
+        "latest_release_name": "v1.5",
+        "release_assets": [
+          {
+            "name": "LittleBigPlanet-Converter-macOS.zip",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet-Converter-macOS.zip",
+            "size": 396958
+          },
+          {
+            "name": "LittleBigPlanet-Converter-Windows.zip",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet-Converter-Windows.zip",
+            "size": 77818269
+          },
+          {
+            "name": "LittleBigPlanet.apk",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet.apk",
+            "size": 75249407
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.5",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.5",
+            "published_at": "2026-12-12T04:48:59Z",
+            "assets": [
+              {
+                "name": "LittleBigPlanet-Converter-macOS.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet-Converter-macOS.zip",
+                "size": 396958
+              },
+              {
+                "name": "LittleBigPlanet-Converter-Windows.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet-Converter-Windows.zip",
+                "size": 77818269
+              },
+              {
+                "name": "LittleBigPlanet.apk",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet.apk",
+                "size": 75249407
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.4",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.4",
+            "published_at": "2026-12-11T17:25:14Z",
+            "assets": [
+              {
+                "name": "LittleBigPlanet-Converter-macOS.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.4/LittleBigPlanet-Converter-macOS.zip",
+                "size": 393287
+              },
+              {
+                "name": "LittleBigPlanet-Converter-Windows.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.4/LittleBigPlanet-Converter-Windows.zip",
+                "size": 77814598
+              },
+              {
+                "name": "LittleBigPlanet.apk",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.4/LittleBigPlanet.apk",
+                "size": 75192063
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.3.1",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.3.1",
+            "published_at": "2026-12-11T16:54:57Z",
+            "assets": [
+              {
+                "name": "LittleBigPlanet-Converter-macOS.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3.1/LittleBigPlanet-Converter-macOS.zip",
+                "size": 393287
+              },
+              {
+                "name": "LittleBigPlanet-Converter-Windows.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3.1/LittleBigPlanet-Converter-Windows.zip",
+                "size": 77814598
+              },
+              {
+                "name": "LittleBigPlanet.apk",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3.1/LittleBigPlanet.apk",
+                "size": 75192063
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.3",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.3",
+            "published_at": "2026-12-11T16:20:17Z",
+            "assets": [
+              {
+                "name": "LittleBigPlanet-Converter-macOS.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3/LittleBigPlanet-Converter-macOS.zip",
+                "size": 393287
+              },
+              {
+                "name": "LittleBigPlanet-Converter-Windows.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3/LittleBigPlanet-Converter-Windows.zip",
+                "size": 77814598
+              },
+              {
+                "name": "LittleBigPlanet.apk",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3/LittleBigPlanet.apk",
+                "size": 75187967
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.2.1",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.2.1",
+            "published_at": "2026-12-11T15:48:24Z",
+            "assets": [
+              {
+                "name": "LittleBigPlanet-Converter-macOS.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2.1/LittleBigPlanet-Converter-macOS.zip",
+                "size": 392944
+              },
+              {
+                "name": "LittleBigPlanet-Converter-Windows.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2.1/LittleBigPlanet-Converter-Windows.zip",
+                "size": 77814255
+              },
+              {
+                "name": "LittleBigPlanet.apk",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2.1/LittleBigPlanet.apk",
+                "size": 75183871
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.2",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.2",
+            "published_at": "2026-12-11T13:26:54Z",
+            "assets": [
+              {
+                "name": "LittleBigPlanet-Converter-macOS.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2/LittleBigPlanet-Converter-macOS.zip",
+                "size": 392816
+              },
+              {
+                "name": "LittleBigPlanet-Converter-Windows.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2/LittleBigPlanet-Converter-Windows.zip",
+                "size": 77813997
+              },
+              {
+                "name": "LittleBigPlanet.apk",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2/LittleBigPlanet.apk",
+                "size": 75183871
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "LittleBigPlanet Converter 1.1",
+            "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/tag/v1.1",
+            "published_at": "2026-12-11T00:32:04Z",
+            "assets": [
+              {
+                "name": "LittleBigPlanet-Converter.zip",
+                "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.1/LittleBigPlanet-Converter.zip",
+                "size": 6812324
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [
+        {
+          "name": "LittleBigPlanet-Converter-macOS.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet-Converter-macOS.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-Windows.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet-Converter-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet.apk",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.5/LittleBigPlanet.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-macOS.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.4/LittleBigPlanet-Converter-macOS.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-Windows.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.4/LittleBigPlanet-Converter-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet.apk",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.4/LittleBigPlanet.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-macOS.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3.1/LittleBigPlanet-Converter-macOS.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-Windows.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3.1/LittleBigPlanet-Converter-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet.apk",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3.1/LittleBigPlanet.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-macOS.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3/LittleBigPlanet-Converter-macOS.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-Windows.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3/LittleBigPlanet-Converter-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet.apk",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.3/LittleBigPlanet.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-macOS.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2.1/LittleBigPlanet-Converter-macOS.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-Windows.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2.1/LittleBigPlanet-Converter-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet.apk",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2.1/LittleBigPlanet.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-macOS.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2/LittleBigPlanet-Converter-macOS.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet-Converter-Windows.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2/LittleBigPlanet-Converter-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LittleBigPlanet.apk",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.2/LittleBigPlanet.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "LittleBigPlanet-Converter.zip",
+          "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.1/LittleBigPlanet-Converter.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android, apk"
+      ]
+    },
+    {
       "title": "Rifat-Rashid/Raft-Wars-Android-Port",
       "url": "https://github.com/Rifat-Rashid/Raft-Wars-Android-Port",
       "source_name": "GitHub: Android ports",
@@ -85,7 +960,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-11T05:41:33.324410+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-12T05:40:48.192844+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android port of the Flash game Raft Wars, reverse-engineered from its AVM1 bytecode. Pure-Java simulation checked against the original in Ruffle, libGDX renderer, no emulation.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -119,7 +1011,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-11T05:41:33.323928+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-12T05:40:49.612963+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "This is an Android port of the \"Mutant Fridge Mayhem\" game",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Не удалось проверить релизы (HTTP 403).",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -153,7 +1062,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-11T05:41:33.322632+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-12T05:40:50.918224+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -190,7 +1115,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-11T05:41:33.321485+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-12T05:40:51.465066+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -224,7 +1165,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-11T05:41:33.321026+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-12T05:40:52.014796+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -258,7 +1215,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-11T05:41:31.447930+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-12T05:40:52.561222+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
