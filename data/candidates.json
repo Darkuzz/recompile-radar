@@ -1,16 +1,87 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T05:40:53.108705+00:00",
+  "last_updated": "2026-12-13T04:13:11.003794+00:00",
   "candidates": [
     {
-      "title": "aynthor-recomps/tearaway-vita",
-      "url": "https://github.com/aynthor-recomps/tearaway-vita",
+      "title": "Betax24/Tokyo-Xanadu-eX-Plus-Native-Android-Port",
+      "url": "https://github.com/Betax24/Tokyo-Xanadu-eX-Plus-Native-Android-Port",
       "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-11T12:50:42Z",
-      "summary": "Tearaway (PS Vita) native on the AYN Thor, with both screens. A converter makes the game from your own copy. Topics: android, ayn-thor, dual-screen, ps-vita, recompilation, tearaway",
+      "published": "2026-12-12T07:21:56Z",
+      "summary": "An unofficial ARM64 Android port of the Nintendo Switch version of Tokyo Xanadu eX+, powered by binary recompilation, an integrated compatibility runtime, Vulkan rendering and a dedicated game-themed frontend.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-12T05:40:43.480763+00:00",
+      "found_at": "2026-12-13T04:12:58.376120+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "VHBC/acnl-recomp",
+      "url": "https://github.com/VHBC/acnl-recomp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-13T01:29:59Z",
+      "summary": "Static recompiler and build scripts for the ACNL PC / Android port (no game code or files)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:56.679326+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Rinto02/shadow-of-the-tomb-raider-android",
+      "url": "https://github.com/Rinto02/shadow-of-the-tomb-raider-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-13T03:26:50Z",
+      "summary": "Clean-room Android (arm64) Lazy JIT port of Shadow Of The Tomb Raider (PC Steam DX11) — bring your own copy, zero game files included",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:56.677775+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -22,31 +93,130 @@
           "android"
         ],
         "pc_terms": [],
-        "other_platform_terms": [
-          "ps vita"
-        ]
+        "other_platform_terms": []
       },
       "build_links": [],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "В описании обнаружены признаки Android-поддержки."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "VinTeRuS/flatout2-re",
-      "url": "https://github.com/VinTeRuS/flatout2-re",
-      "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-11T18:44:40Z",
-      "summary": "FlatOut 2 for Android: static recompilation of the PC game (bring your own copy)",
+      "title": "lorransouzaaguiar/Digimon-World-Data-Squad-Recomp",
+      "url": "https://github.com/lorransouzaaguiar/Digimon-World-Data-Squad-Recomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-12T20:38:18Z",
+      "summary": "Native Linux & Windows port of Digimon World Data Squad (PS2, NTSC-U) by static recompilation. Widescreen, up to 4K, launcher with updates. Bring your own disc: no game files included. Topics: digimon, linux, pc-port, playstation-2, port, ps2, recompilation, static-recompilation, vulkan, widescreen, windows",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-12T05:40:43.480157+00:00",
+      "found_at": "2026-12-13T04:12:54.989235+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "ComfyShorts/Carnage-Heart-EXA-Decomp",
+      "url": "https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-13T02:51:56Z",
+      "summary": "Non-matching decompilation of Carnage Heart EXA (PSP) and a native Windows/Linux port on SDL3. Bring your own legally dumped copy; no game files included. Topics: c, carnage-heart, decompilation, game-preservation, pc-port, psp, reverse-engineering-games, sdl3, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:54.988387+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "Fiqiri-Arifi/MHGURecomp-PS5",
+      "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-13T02:26:36Z",
+      "summary": "Native PlayStation 5 homebrew port of MHGURecomp (PPSA99888) — split zero-game-code runtime, 120 Hz auto-detect, native PS5 keyboard, and self-contained Windows/Linux PC Helpers.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:54.987237+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "stiben7/ArmoredCore-VerdictDay-Android-Recomp",
+      "url": "https://github.com/stiben7/ArmoredCore-VerdictDay-Android-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-13T01:04:08Z",
+      "summary": "Static recompilation of Armored Core: Verdict Day (PS3) to arm64 Android. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:51.486021+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -72,6 +242,513 @@
       ]
     },
     {
+      "title": "BenGlut/MicroMachinesV3Recomp",
+      "url": "https://github.com/BenGlut/MicroMachinesV3Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-13T01:08:15Z",
+      "summary": "Micro Machines V3 (PS1, PAL) native port by static recompilation with psxrecomp. No game data: bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:51.485449+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "stiben7/PSOBB-Android-Recomp",
+      "url": "https://github.com/stiben7/PSOBB-Android-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-13T01:50:14Z",
+      "summary": "Native Android port of Phantasy Star Online Blue Burst (static recompilation). Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:51.484892+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "jadekitten/trials-hd-recomp",
+      "url": "https://github.com/jadekitten/trials-hd-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-13T02:52:15Z",
+      "summary": "Native Windows port of Trials HD (Xbox 360) by static recompilation. Bring your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:51.484356+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "ogdanimal/FFDimensions-Recomp",
+      "url": "https://github.com/ogdanimal/FFDimensions-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-13T03:45:04Z",
+      "summary": "Native port of Final Fantasy Dimensions (Android) for Windows, Linux, macOS and Android via static recompilation. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:51.483793+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "sp00nznet/simthemepark-recomp",
+      "url": "https://github.com/sp00nznet/simthemepark-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-13T03:52:18Z",
+      "summary": "Static recompilation of Sim Theme Park / Theme Park World (Bullfrog, 1999) to native C on pcrecomp native32. No game files or generated code included. Topics: bullfrog, electronic-arts, game-preservation, pcrecomp, recompilation, static-recompilation, theme-park-world, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:51.483027+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "andrewyao/lightandseek",
+      "url": "https://github.com/andrewyao/lightandseek",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-13T01:35:55Z",
+      "summary": "Multiplayer hide-and-seek game that runs in the browser. Built in Rust and compiled to WebAssembly. Topics: browser-game, browser-game-multiplayer, game-dev, game-development, multiplayer, multiplayer-game, rust, wasm, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:48.021911+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "chayuto/pipe-er",
+      "url": "https://github.com/chayuto/pipe-er",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-13T03:01:24Z",
+      "summary": "Browser game: triage HL7 v2 messages before the ACK timeout. Hand-rolled Rust scanner compiled to WebAssembly, React + TypeScript UI, zero backend. Topics: browser-game, game, health-it, healthcare, hl7, hl7v2, interoperability, mllp, parser, puzzle-game, react, rust, typescript, vite, wasm, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:48.018698+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "fadi-labib/dx8wasm",
+      "url": "https://github.com/fadi-labib/dx8wasm",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-13T03:23:46Z",
+      "summary": "DirectX 8 to WebGL2 translation layer for WebAssembly: run D3D8-era game engines in the browser. Independent reimplementation, GPL-3.0-or-later. Topics: d3d8, direct3d, directx8, emscripten, game-port, graphics, translation-layer, wasm, webassembly, webgl2",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:48.016845+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: reimplementation",
+        "Есть игровые/платформенные признаки: game, webassembly, wasm"
+      ]
+    },
+    {
+      "title": "fadi-labib/generals-dx8wasm",
+      "url": "https://github.com/fadi-labib/generals-dx8wasm",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-13T03:23:44Z",
+      "summary": "GeneralsX for Web: an unofficial browser port of the open-source Command & Conquer Generals: Zero Hour engine. WebAssembly, WebGL2 via a D3D8 translation layer, WebRTC multiplayer. Bring your own game data. Topics: browser-game, command-and-conquer, direct3d, emscripten, game-port, generals, rts, wasm, webassembly, webgl2, webrtc, zero-hour",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-13T04:12:44.169126+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "browser port",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, wasm"
+      ]
+    },
+    {
+      "title": "aynthor-recomps/tearaway-vita",
+      "url": "https://github.com/aynthor-recomps/tearaway-vita",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-11T12:50:42Z",
+      "summary": "Tearaway (PS Vita) native on the AYN Thor, with both screens. A converter makes the game from your own copy. Topics: android, ayn-thor, dual-screen, ps-vita, recompilation, tearaway",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:43.480763+00:00",
+      "check": {
+        "checked_at": "2026-12-13T04:13:00.085921+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Tearaway (PS Vita) native on the AYN Thor, with both screens. A converter makes the game from your own copy.",
+        "latest_release_url": "https://github.com/aynthor-recomps/tearaway-vita/releases/tag/v1.1",
+        "latest_release_name": "Tearaway Converter 1.1",
+        "release_assets": [
+          {
+            "name": "Tearaway-Converter.zip",
+            "url": "https://github.com/aynthor-recomps/tearaway-vita/releases/download/v1.1/Tearaway-Converter.zip",
+            "size": 7059369
+          }
+        ],
+        "releases": [
+          {
+            "name": "Tearaway Converter 1.1",
+            "url": "https://github.com/aynthor-recomps/tearaway-vita/releases/tag/v1.1",
+            "published_at": "2026-12-12T17:06:57Z",
+            "assets": [
+              {
+                "name": "Tearaway-Converter.zip",
+                "url": "https://github.com/aynthor-recomps/tearaway-vita/releases/download/v1.1/Tearaway-Converter.zip",
+                "size": 7059369
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Tearaway Converter 1.0",
+            "url": "https://github.com/aynthor-recomps/tearaway-vita/releases/tag/v1.0",
+            "published_at": "2026-12-11T12:50:42Z",
+            "assets": [
+              {
+                "name": "Tearaway-Converter.zip",
+                "url": "https://github.com/aynthor-recomps/tearaway-vita/releases/download/v1.0/Tearaway-Converter.zip",
+                "size": 7094494
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [
+        {
+          "name": "Tearaway-Converter.zip",
+          "url": "https://github.com/aynthor-recomps/tearaway-vita/releases/download/v1.1/Tearaway-Converter.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Tearaway-Converter.zip",
+          "url": "https://github.com/aynthor-recomps/tearaway-vita/releases/download/v1.0/Tearaway-Converter.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "VinTeRuS/flatout2-re",
+      "url": "https://github.com/VinTeRuS/flatout2-re",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-11T18:44:40Z",
+      "summary": "FlatOut 2 for Android: static recompilation of the PC game (bring your own copy)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-12T05:40:43.480157+00:00",
+      "check": {
+        "checked_at": "2026-12-13T04:13:01.435590+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "bringup",
+        "description": "FlatOut 2 for Android: static recompilation of the PC game (bring your own copy)",
+        "latest_release_url": "https://github.com/VinTeRuS/flatout2-re/releases/tag/v0.1.1",
+        "latest_release_name": "v0.1.1",
+        "release_assets": [
+          {
+            "name": "flatout2.apk",
+            "url": "https://github.com/VinTeRuS/flatout2-re/releases/download/v0.1.1/flatout2.apk",
+            "size": 46853227
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.1",
+            "url": "https://github.com/VinTeRuS/flatout2-re/releases/tag/v0.1.1",
+            "published_at": "2026-12-12T09:03:09Z",
+            "assets": [
+              {
+                "name": "flatout2.apk",
+                "url": "https://github.com/VinTeRuS/flatout2-re/releases/download/v0.1.1/flatout2.apk",
+                "size": 46853227
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FlatOut 2 for Android v0.1.0",
+            "url": "https://github.com/VinTeRuS/flatout2-re/releases/tag/v0.1.0",
+            "published_at": "2026-12-11T17:56:03Z",
+            "assets": [
+              {
+                "name": "flatout2.apk",
+                "url": "https://github.com/VinTeRuS/flatout2-re/releases/download/v0.1.0/flatout2.apk",
+                "size": 44927902
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "flatout2.apk",
+          "url": "https://github.com/VinTeRuS/flatout2-re/releases/download/v0.1.1/flatout2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "flatout2.apk",
+          "url": "https://github.com/VinTeRuS/flatout2-re/releases/download/v0.1.0/flatout2.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
       "title": "ghjicb/mcd-shell",
       "url": "https://github.com/ghjicb/mcd-shell",
       "source_name": "GitHub: Android ports",
@@ -80,7 +757,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-12T05:40:41.753159+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-13T04:13:02.793254+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Modified launcher shell for the Android port of Minecraft Dungeons — shell source only, no game content.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -114,7 +808,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-12T05:40:41.751797+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-13T04:13:04.118614+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "playable",
+        "description": "Experimental native Android port (static recomp) of the PSP game Bounty Hounds. No game data included: build it from your own dump.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -148,7 +859,69 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-12T05:40:41.750250+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-13T04:13:05.440169+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Offline preservation port of Final Fantasy VII: The First Soldier (v1.0.28) for flatscreen Android devices. Bring your own game files; zero game assets included.",
+        "latest_release_url": "https://github.com/KazI4000/ff7fs-android/releases/tag/v1.1.0",
+        "latest_release_name": "v1.1.0 — In-Game Phone-to-Phone Multiplayer & Live GitHub Main Updater",
+        "release_assets": [
+          {
+            "name": "ff7fs-android-setup.apk",
+            "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.1.0/ff7fs-android-setup.apk",
+            "size": 19755059
+          },
+          {
+            "name": "mods.tar",
+            "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.1.0/mods.tar",
+            "size": 10936320
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.1.0 — In-Game Phone-to-Phone Multiplayer & Live GitHub Main Updater",
+            "url": "https://github.com/KazI4000/ff7fs-android/releases/tag/v1.1.0",
+            "published_at": "2026-12-12T17:23:10Z",
+            "assets": [
+              {
+                "name": "ff7fs-android-setup.apk",
+                "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.1.0/ff7fs-android-setup.apk",
+                "size": 19755059
+              },
+              {
+                "name": "mods.tar",
+                "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.1.0/mods.tar",
+                "size": 10936320
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FF7FS Android Setup v1.0.0",
+            "url": "https://github.com/KazI4000/ff7fs-android/releases/tag/v1.0.0",
+            "published_at": "2026-12-12T02:41:56Z",
+            "assets": [
+              {
+                "name": "ff7fs-android-setup.apk",
+                "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.0.0/ff7fs-android-setup.apk",
+                "size": 19751046
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -161,9 +934,26 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ff7fs-android-setup.apk",
+          "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.1.0/ff7fs-android-setup.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "mods.tar",
+          "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.1.0/mods.tar",
+          "type": "other_file"
+        },
+        {
+          "name": "ff7fs-android-setup.apk",
+          "url": "https://github.com/KazI4000/ff7fs-android/releases/download/v1.0.0/ff7fs-android-setup.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -181,7 +971,73 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-12T05:40:41.749683+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-13T04:13:06.790269+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Experimental Android port of Devil May Cry 4 Special Edition, based on zFitness/gow3_android. No game files included.",
+        "latest_release_url": "https://github.com/quinaaa/DMC4SE-Android/releases/tag/v0.3.0",
+        "latest_release_name": "Devil May Cry 4 SE Android v0.3.0",
+        "release_assets": [
+          {
+            "name": "Devil-May-Cry-4-SE-v0.3.0.apk",
+            "url": "https://github.com/quinaaa/DMC4SE-Android/releases/download/v0.3.0/Devil-May-Cry-4-SE-v0.3.0.apk",
+            "size": 99542928
+          }
+        ],
+        "releases": [
+          {
+            "name": "Devil May Cry 4 SE Android v0.3.0",
+            "url": "https://github.com/quinaaa/DMC4SE-Android/releases/tag/v0.3.0",
+            "published_at": "2026-12-12T04:10:10Z",
+            "assets": [
+              {
+                "name": "Devil-May-Cry-4-SE-v0.3.0.apk",
+                "url": "https://github.com/quinaaa/DMC4SE-Android/releases/download/v0.3.0/Devil-May-Cry-4-SE-v0.3.0.apk",
+                "size": 99542928
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DMC4 SE Android v0.2.0-alpha",
+            "url": "https://github.com/quinaaa/DMC4SE-Android/releases/tag/v0.2.0-alpha",
+            "published_at": "2026-12-09T02:00:09Z",
+            "assets": [
+              {
+                "name": "Devil-May-Cry-4-SE-v0.2.0-alpha.apk",
+                "url": "https://github.com/quinaaa/DMC4SE-Android/releases/download/v0.2.0-alpha/Devil-May-Cry-4-SE-v0.2.0-alpha.apk",
+                "size": 85327663
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DMC4 SE Android v0.1.0-alpha",
+            "url": "https://github.com/quinaaa/DMC4SE-Android/releases/tag/v0.1.0-alpha",
+            "published_at": "2026-12-03T16:24:43Z",
+            "assets": [
+              {
+                "name": "DMC4SE-Android-v0.1.0-alpha.apk.apk",
+                "url": "https://github.com/quinaaa/DMC4SE-Android/releases/download/v0.1.0-alpha/DMC4SE-Android-v0.1.0-alpha.apk.apk",
+                "size": 85152881
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -195,9 +1051,26 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Devil-May-Cry-4-SE-v0.3.0.apk",
+          "url": "https://github.com/quinaaa/DMC4SE-Android/releases/download/v0.3.0/Devil-May-Cry-4-SE-v0.3.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Devil-May-Cry-4-SE-v0.2.0-alpha.apk",
+          "url": "https://github.com/quinaaa/DMC4SE-Android/releases/download/v0.2.0-alpha/Devil-May-Cry-4-SE-v0.2.0-alpha.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "DMC4SE-Android-v0.1.0-alpha.apk.apk",
+          "url": "https://github.com/quinaaa/DMC4SE-Android/releases/download/v0.1.0-alpha/DMC4SE-Android-v0.1.0-alpha.apk.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -215,7 +1088,1156 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-12T05:40:39.913012+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-13T04:13:08.175522+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
+        "latest_release_url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.2",
+        "latest_release_name": "v1.2.2",
+        "release_assets": [
+          {
+            "name": "altstore.json",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/altstore.json",
+            "size": 1531
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/latest.json",
+            "size": 4588
+          },
+          {
+            "name": "OpenCatbox-1.2.2-linux-x86_64.AppImage",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-linux-x86_64.AppImage",
+            "size": 95332856
+          },
+          {
+            "name": "OpenCatbox-1.2.2-linux-x86_64.tar.gz",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-linux-x86_64.tar.gz",
+            "size": 113871110
+          },
+          {
+            "name": "OpenCatbox-1.2.2-macos-arm64.zip",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-macos-arm64.zip",
+            "size": 30059895
+          },
+          {
+            "name": "OpenCatbox-1.2.2-windows-x64.zip",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-windows-x64.zip",
+            "size": 22973367
+          },
+          {
+            "name": "OpenCatbox-amd64.deb",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-amd64.deb",
+            "size": 18503830
+          },
+          {
+            "name": "OpenCatbox-amd64.deb.sig",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-amd64.deb.sig",
+            "size": 436
+          },
+          {
+            "name": "OpenCatbox-macOS.app.tar.gz",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.app.tar.gz",
+            "size": 30849913
+          },
+          {
+            "name": "OpenCatbox-macOS.app.tar.gz.sig",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.app.tar.gz.sig",
+            "size": 428
+          },
+          {
+            "name": "OpenCatbox-macOS.dmg",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.dmg",
+            "size": 30130657
+          },
+          {
+            "name": "OpenCatbox-Setup.exe",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-Setup.exe",
+            "size": 40616448
+          },
+          {
+            "name": "OpenCatbox-Setup.exe.sig",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-Setup.exe.sig",
+            "size": 428
+          },
+          {
+            "name": "OpenCatbox-x86_64.AppImage",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.AppImage",
+            "size": 95332856
+          },
+          {
+            "name": "OpenCatbox-x86_64.AppImage.sig",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.AppImage.sig",
+            "size": 424
+          },
+          {
+            "name": "OpenCatbox-x86_64.rpm",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.rpm",
+            "size": 18514113
+          },
+          {
+            "name": "OpenCatbox-x86_64.rpm.sig",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.rpm.sig",
+            "size": 440
+          },
+          {
+            "name": "OpenCatbox.apk",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox.apk",
+            "size": 109010754
+          },
+          {
+            "name": "OpenCatbox.ipa",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox.ipa",
+            "size": 9656498
+          },
+          {
+            "name": "sdu-extractor-linux-x86_64.tar.gz",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-linux-x86_64.tar.gz",
+            "size": 3317730
+          },
+          {
+            "name": "sdu-extractor-macos-universal.tar.gz",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-macos-universal.tar.gz",
+            "size": 6202933
+          },
+          {
+            "name": "sdu-extractor-windows-x64.zip",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-windows-x64.zip",
+            "size": 2752365
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/SHA256SUMS.txt",
+            "size": 451
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.2.2",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.2",
+            "published_at": "2026-12-12T17:15:59Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/altstore.json",
+                "size": 1531
+              },
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/latest.json",
+                "size": 4588
+              },
+              {
+                "name": "OpenCatbox-1.2.2-linux-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-linux-x86_64.AppImage",
+                "size": 95332856
+              },
+              {
+                "name": "OpenCatbox-1.2.2-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-linux-x86_64.tar.gz",
+                "size": 113871110
+              },
+              {
+                "name": "OpenCatbox-1.2.2-macos-arm64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-macos-arm64.zip",
+                "size": 30059895
+              },
+              {
+                "name": "OpenCatbox-1.2.2-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-windows-x64.zip",
+                "size": 22973367
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-amd64.deb",
+                "size": 18503830
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.app.tar.gz",
+                "size": 30849913
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.dmg",
+                "size": 30130657
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-Setup.exe",
+                "size": 40616448
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.AppImage",
+                "size": 95332856
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.AppImage.sig",
+                "size": 424
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.rpm",
+                "size": 18514113
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox.apk",
+                "size": 109010754
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox.ipa",
+                "size": 9656498
+              },
+              {
+                "name": "sdu-extractor-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-linux-x86_64.tar.gz",
+                "size": 3317730
+              },
+              {
+                "name": "sdu-extractor-macos-universal.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-macos-universal.tar.gz",
+                "size": 6202933
+              },
+              {
+                "name": "sdu-extractor-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-windows-x64.zip",
+                "size": 2752365
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/SHA256SUMS.txt",
+                "size": 451
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.2.1",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.1",
+            "published_at": "2026-12-04T15:35:12Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/altstore.json",
+                "size": 1531
+              },
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/latest.json",
+                "size": 4642
+              },
+              {
+                "name": "OpenCatbox-1.2.1-linux-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-linux-x86_64.AppImage",
+                "size": 95320568
+              },
+              {
+                "name": "OpenCatbox-1.2.1-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-linux-x86_64.tar.gz",
+                "size": 113828446
+              },
+              {
+                "name": "OpenCatbox-1.2.1-macos-arm64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-macos-arm64.zip",
+                "size": 29986788
+              },
+              {
+                "name": "OpenCatbox-1.2.1-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-windows-x64.zip",
+                "size": 22932940
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-amd64.deb",
+                "size": 18467784
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-macOS.app.tar.gz",
+                "size": 30777188
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-macOS.dmg",
+                "size": 30065740
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-Setup.exe",
+                "size": 40580096
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.AppImage",
+                "size": 95320568
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.AppImage.sig",
+                "size": 424
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.rpm",
+                "size": 18477081
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox.apk",
+                "size": 108949314
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox.ipa",
+                "size": 9604580
+              },
+              {
+                "name": "sdu-extractor-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/sdu-extractor-linux-x86_64.tar.gz",
+                "size": 3266171
+              },
+              {
+                "name": "sdu-extractor-macos-universal.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/sdu-extractor-macos-universal.tar.gz",
+                "size": 6150412
+              },
+              {
+                "name": "sdu-extractor-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/sdu-extractor-windows-x64.zip",
+                "size": 2699886
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/SHA256SUMS.txt",
+                "size": 451
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.2.0",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.2.0",
+            "published_at": "2026-12-04T03:13:28Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/altstore.json",
+                "size": 1531
+              },
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/latest.json",
+                "size": 4831
+              },
+              {
+                "name": "OpenCatbox-1.2.0-linux-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-linux-x86_64.AppImage",
+                "size": 95304184
+              },
+              {
+                "name": "OpenCatbox-1.2.0-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-linux-x86_64.tar.gz",
+                "size": 113833967
+              },
+              {
+                "name": "OpenCatbox-1.2.0-macos-arm64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-macos-arm64.zip",
+                "size": 29982377
+              },
+              {
+                "name": "OpenCatbox-1.2.0-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-windows-x64.zip",
+                "size": 22942261
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-amd64.deb",
+                "size": 18468240
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-macOS.app.tar.gz",
+                "size": 30776498
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-macOS.dmg",
+                "size": 30053869
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-Setup.exe",
+                "size": 40609792
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.AppImage",
+                "size": 95304184
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.AppImage.sig",
+                "size": 424
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.rpm",
+                "size": 18477637
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox.apk",
+                "size": 108887874
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox.ipa",
+                "size": 9605587
+              },
+              {
+                "name": "sdu-extractor-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/sdu-extractor-linux-x86_64.tar.gz",
+                "size": 3266172
+              },
+              {
+                "name": "sdu-extractor-macos-universal.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/sdu-extractor-macos-universal.tar.gz",
+                "size": 6150408
+              },
+              {
+                "name": "sdu-extractor-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/sdu-extractor-windows-x64.zip",
+                "size": 2699886
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/SHA256SUMS.txt",
+                "size": 451
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.1.0",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.1.0",
+            "published_at": "2026-12-02T22:25:30Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/altstore.json",
+                "size": 1532
+              },
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/latest.json",
+                "size": 5951
+              },
+              {
+                "name": "OpenCatbox-1.1.0-linux-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-linux-x86_64.AppImage",
+                "size": 95070712
+              },
+              {
+                "name": "OpenCatbox-1.1.0-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-linux-x86_64.tar.gz",
+                "size": 113617882
+              },
+              {
+                "name": "OpenCatbox-1.1.0-macos-arm64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-macos-arm64.zip",
+                "size": 29791093
+              },
+              {
+                "name": "OpenCatbox-1.1.0-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-windows-x64.zip",
+                "size": 22828885
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-amd64.deb",
+                "size": 18221782
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-macOS.app.tar.gz",
+                "size": 30567518
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-macOS.dmg",
+                "size": 30265119
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-Setup.exe",
+                "size": 40295424
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.AppImage",
+                "size": 95070712
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.AppImage.sig",
+                "size": 424
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.rpm",
+                "size": 18224896
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox.apk",
+                "size": 108228418
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox.ipa",
+                "size": 11030348
+              },
+              {
+                "name": "sdu-extractor-linux-x86_64.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/sdu-extractor-linux-x86_64.tar.gz",
+                "size": 3263947
+              },
+              {
+                "name": "sdu-extractor-macos-universal.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/sdu-extractor-macos-universal.tar.gz",
+                "size": 6151274
+              },
+              {
+                "name": "sdu-extractor-windows-x64.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/sdu-extractor-windows-x64.zip",
+                "size": 2701078
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/SHA256SUMS.txt",
+                "size": 451
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.2",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.0.2",
+            "published_at": "2026-12-02T17:42:45Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/altstore.json",
+                "size": 1532
+              },
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/latest.json",
+                "size": 5775
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-amd64.deb",
+                "size": 17221786
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-macOS.app.tar.gz",
+                "size": 28867489
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-macOS.dmg",
+                "size": 28591954
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-Setup.exe",
+                "size": 37614592
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.AppImage",
+                "size": 94214648
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.AppImage.sig",
+                "size": 444
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.rpm",
+                "size": 17226001
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox.apk",
+                "size": 107831106
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox.ipa",
+                "size": 10964884
+              },
+              {
+                "name": "sdu-linux.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/sdu-linux.tar.gz",
+                "size": 3263947
+              },
+              {
+                "name": "sdu-macos.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/sdu-macos.tar.gz",
+                "size": 6151274
+              },
+              {
+                "name": "sdu-windows.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/sdu-windows.zip",
+                "size": 2701078
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/SHA256SUMS.txt",
+                "size": 338
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.1",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.0.1",
+            "published_at": "2026-12-02T15:42:13Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/altstore.json",
+                "size": 1532
+              },
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/latest.json",
+                "size": 5156
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-amd64.deb",
+                "size": 17202702
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-macOS.app.tar.gz",
+                "size": 28874827
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-macOS.dmg",
+                "size": 28607546
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-Setup.exe",
+                "size": 37655552
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.AppImage",
+                "size": 94181880
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.AppImage.sig",
+                "size": 444
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.rpm",
+                "size": 17206700
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox.apk",
+                "size": 108023618
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox.ipa",
+                "size": 10966921
+              },
+              {
+                "name": "sdu-linux.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/sdu-linux.tar.gz",
+                "size": 3267948
+              },
+              {
+                "name": "sdu-macos.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/sdu-macos.tar.gz",
+                "size": 6157383
+              },
+              {
+                "name": "sdu-windows.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/sdu-windows.zip",
+                "size": 2700394
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/SHA256SUMS.txt",
+                "size": 338
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.0",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v1.0.0",
+            "published_at": "2026-12-02T06:19:21Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/altstore.json",
+                "size": 1421
+              },
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/latest.json",
+                "size": 5910
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-amd64.deb",
+                "size": 17200974
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-macOS.app.tar.gz",
+                "size": 28870289
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-macOS.dmg",
+                "size": 28604467
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-Setup.exe",
+                "size": 37649920
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.AppImage",
+                "size": 94181880
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.AppImage.sig",
+                "size": 444
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.rpm",
+                "size": 17204959
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox.apk",
+                "size": 108007234
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox.ipa",
+                "size": 9207954
+              },
+              {
+                "name": "sdu-linux.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/sdu-linux.tar.gz",
+                "size": 3267950
+              },
+              {
+                "name": "sdu-macos.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/sdu-macos.tar.gz",
+                "size": 6157383
+              },
+              {
+                "name": "sdu-windows.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/sdu-windows.zip",
+                "size": 2700394
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/SHA256SUMS.txt",
+                "size": 338
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "iOS test build",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/ios-beta",
+            "published_at": "2026-12-02T01:15:05Z",
+            "assets": [
+              {
+                "name": "altstore.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/ios-beta/altstore.json",
+                "size": 1535
+              },
+              {
+                "name": "OpenCatbox.ipa",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/ios-beta/OpenCatbox.ipa",
+                "size": 9604580
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "v0.6.0",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v0.6.0",
+            "published_at": "2026-12-01T20:30:55Z",
+            "assets": [
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/latest.json",
+                "size": 5799
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-amd64.deb",
+                "size": 17006184
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-macOS.app.tar.gz",
+                "size": 28435210
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-macOS.dmg",
+                "size": 28178194
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-Setup.exe",
+                "size": 37108736
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.AppImage",
+                "size": 94009848
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.AppImage.sig",
+                "size": 444
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.rpm",
+                "size": 17010920
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox.apk",
+                "size": 106483522
+              },
+              {
+                "name": "sdu-linux.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/sdu-linux.tar.gz",
+                "size": 3267950
+              },
+              {
+                "name": "sdu-macos.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/sdu-macos.tar.gz",
+                "size": 6157379
+              },
+              {
+                "name": "sdu-windows.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/sdu-windows.zip",
+                "size": 2700393
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/SHA256SUMS.txt",
+                "size": 338
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.5.1",
+            "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/tag/v0.5.1",
+            "published_at": "2026-12-01T05:13:00Z",
+            "assets": [
+              {
+                "name": "latest.json",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/latest.json",
+                "size": 5589
+              },
+              {
+                "name": "OpenCatbox-amd64.deb",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-amd64.deb",
+                "size": 17091614
+              },
+              {
+                "name": "OpenCatbox-amd64.deb.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-amd64.deb.sig",
+                "size": 436
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-macOS.app.tar.gz",
+                "size": 28578886
+              },
+              {
+                "name": "OpenCatbox-macOS.app.tar.gz.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-macOS.app.tar.gz.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-macOS.dmg",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-macOS.dmg",
+                "size": 28320588
+              },
+              {
+                "name": "OpenCatbox-Setup.exe",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-Setup.exe",
+                "size": 37188608
+              },
+              {
+                "name": "OpenCatbox-Setup.exe.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-Setup.exe.sig",
+                "size": 428
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.AppImage",
+                "size": 94095864
+              },
+              {
+                "name": "OpenCatbox-x86_64.AppImage.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.AppImage.sig",
+                "size": 444
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.rpm",
+                "size": 17098337
+              },
+              {
+                "name": "OpenCatbox-x86_64.rpm.sig",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.rpm.sig",
+                "size": 440
+              },
+              {
+                "name": "OpenCatbox.apk",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox.apk",
+                "size": 106508098
+              },
+              {
+                "name": "sdu-linux.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/sdu-linux.tar.gz",
+                "size": 3267947
+              },
+              {
+                "name": "sdu-macos.tar.gz",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/sdu-macos.tar.gz",
+                "size": 6157380
+              },
+              {
+                "name": "sdu-windows.zip",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/sdu-windows.zip",
+                "size": 2700392
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/SHA256SUMS.txt",
+                "size": 338
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -234,10 +2256,937 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-1.2.2-linux-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-1.2.2-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.2.2-macos-arm64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.2.2-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-1.2.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "sdu-extractor-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-macos-universal.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-macos-universal.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/sdu-extractor-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-1.2.1-linux-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-1.2.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.2.1-macos-arm64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.2.1-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-1.2.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "sdu-extractor-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/sdu-extractor-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-macos-universal.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/sdu-extractor-macos-universal.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/sdu-extractor-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-1.2.0-linux-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-1.2.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.2.0-macos-arm64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.2.0-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-1.2.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "sdu-extractor-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/sdu-extractor-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-macos-universal.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/sdu-extractor-macos-universal.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/sdu-extractor-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-1.1.0-linux-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-1.1.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.1.0-macos-arm64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-1.1.0-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-1.1.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "sdu-extractor-linux-x86_64.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/sdu-extractor-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-macos-universal.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/sdu-extractor-macos-universal.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-extractor-windows-x64.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/sdu-extractor-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "sdu-linux.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/sdu-linux.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-macos.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/sdu-macos.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-windows.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/sdu-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "sdu-linux.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/sdu-linux.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-macos.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/sdu-macos.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-windows.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/sdu-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "sdu-linux.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/sdu-linux.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-macos.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/sdu-macos.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-windows.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/sdu-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.0.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "altstore.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/ios-beta/altstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.ipa",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/ios-beta/OpenCatbox.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "sdu-linux.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/sdu-linux.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-macos.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/sdu-macos.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-windows.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/sdu-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.6.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "latest.json",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/latest.json",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-amd64.deb.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-amd64.deb.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-macOS.app.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "OpenCatbox-macOS.app.tar.gz.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-macOS.app.tar.gz.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-macOS.dmg",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-macOS.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "OpenCatbox-Setup.exe.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-Setup.exe.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "OpenCatbox-x86_64.AppImage.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.AppImage.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.rpm",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox-x86_64.rpm.sig",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox-x86_64.rpm.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenCatbox.apk",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/OpenCatbox.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "sdu-linux.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/sdu-linux.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-macos.tar.gz",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/sdu-macos.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "sdu-windows.zip",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/sdu-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v0.5.1/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -255,7 +3204,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-12T05:40:36.296124+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-13T04:13:09.649983+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "BioShock Infinite (2013 Mac build) on Apple Silicon by static recompilation. Port source only: bring your own copy of the game.",
+        "latest_release_url": "https://github.com/bmbowdish/bioshock-infinite-recomp/releases/tag/v1.0",
+        "latest_release_name": "BioShock Infinite for Apple Silicon 1.0",
+        "release_assets": [
+          {
+            "name": "BioShock.Mac.Installer.zip",
+            "url": "https://github.com/bmbowdish/bioshock-infinite-recomp/releases/download/v1.0/BioShock.Mac.Installer.zip",
+            "size": 888354
+          }
+        ],
+        "releases": [
+          {
+            "name": "BioShock Infinite for Apple Silicon 1.0",
+            "url": "https://github.com/bmbowdish/bioshock-infinite-recomp/releases/tag/v1.0",
+            "published_at": "2026-12-12T00:39:02Z",
+            "assets": [
+              {
+                "name": "BioShock.Mac.Installer.zip",
+                "url": "https://github.com/bmbowdish/bioshock-infinite-recomp/releases/download/v1.0/BioShock.Mac.Installer.zip",
+                "size": 888354
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -264,8 +3251,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "BioShock.Mac.Installer.zip",
+          "url": "https://github.com/bmbowdish/bioshock-infinite-recomp/releases/download/v1.0/BioShock.Mac.Installer.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
