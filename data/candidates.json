@@ -1,7 +1,489 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15T09:56:22.025339+00:00",
+  "last_updated": "2026-12-16T05:49:36.552945+00:00",
   "candidates": [
+    {
+      "title": "Jous99/simpsons-recomp",
+      "url": "https://github.com/Jous99/simpsons-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-16T00:39:57Z",
+      "summary": "Static recompilation of The Simpsons Game (PS3) into a native Windows program, with Android planned.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:22.359697+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "SomeoneIsWorking/AdventuresOfMana",
+      "url": "https://github.com/SomeoneIsWorking/AdventuresOfMana",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-15T18:12:28Z",
+      "summary": "A from-scratch PC port of Adventures of Mana, reimplemented in C++ from the shipping Android engine. No emulation, no ARM execution. Game assets not included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:20.410349+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "roxas458/DeadAir-Android",
+      "url": "https://github.com/roxas458/DeadAir-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-15T19:44:19Z",
+      "summary": "Native Android port of S.T.A.L.K.E.R. Dead Air, targeting ARM64 devices with Vulkan rendering, touchscreen controls and original game asset compatibility.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:20.409593+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port",
+        "Есть игровые/платформенные признаки: game, original game, android"
+      ]
+    },
+    {
+      "title": "Plastiquewind/BatmanArkhamOriginsRecomp",
+      "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-16T01:18:48Z",
+      "summary": "Native Android ARM64 port of Batman: Arkham Origins (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:20.408234+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "arlan7m-dot/TAWOG-Battle-Bowlers-Android",
+      "url": "https://github.com/arlan7m-dot/TAWOG-Battle-Bowlers-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-16T02:52:00Z",
+      "summary": "TAWOG:Battle Bowlers Android is an Android port of the game created by AI assistance",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:20.406710+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "sindufha/DMC-Android",
+      "url": "https://github.com/sindufha/DMC-Android",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-16T03:59:04Z",
+      "summary": "A static recompilation of the game DMC : Devil May Cry from PC, Android builds, Native controls, And vulkan Support",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:13.548641+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android build"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "ZacheerKour/TheBouncerRecomp",
+      "url": "https://github.com/ZacheerKour/TheBouncerRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-16T05:24:23Z",
+      "summary": "Native PC port of The Bouncer (PS2, USA SLUS-20069) by static recompilation with ps2-native-recomp. No game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:13.548036+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Lucas-blip-png/smg2-pc-recomp",
+      "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-16T05:43:34Z",
+      "summary": "Static recompilation of Super Mario Galaxy 2 (Switch) to a native PC exe; the game's own Vulkan runs on your driver. Boots to the title screen, not playable yet. Roadmap: docs/galaxy-plan.md. No game files included. Topics: arm64, game-port, nintendo-switch, recompilation, reverse-engineering, static-recompilation, super-mario-galaxy-2, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:13.547162+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable"
+      ]
+    },
+    {
+      "title": "DavLink/egg-island",
+      "url": "https://github.com/DavLink/egg-island",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-16T05:49:09Z",
+      "summary": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:13.546282+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom"
+      ]
+    },
+    {
+      "title": "Audrey-cn/dqb-port",
+      "url": "https://github.com/Audrey-cn/dqb-port",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-15T14:19:01Z",
+      "summary": "Dragon Quest Builders WebGL port research with Three.js, touch controls and save integrity checks. Bring your own game assets (BYOG). Topics: game-port, game-preservation, mobile-touch, threejs, typescript, vite, voxel, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:11.516439+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webgl"
+      ]
+    },
+    {
+      "title": "Whirlw/gregtory",
+      "url": "https://github.com/Whirlw/gregtory",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T00:12:34Z",
+      "summary": "格雷工厂：浏览器里的工厂自动化沙盒，从空手敲燧石一路走到通电 · A GregTech-inspired factory automation game in the browser Topics: automation, factory, game, gregtech, pixel-art, rust, threejs, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:09.081566+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "InvicTooth/opentyrian2000-pwa",
+      "url": "https://github.com/InvicTooth/opentyrian2000-pwa",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T00:21:40Z",
+      "summary": "WebAssembly and Svelte PWA port of OpenTyrian2000 with localization support. Game data not included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:09.080871+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
+    {
+      "title": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure",
+      "url": "https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T02:10:55Z",
+      "summary": "Browser and desktop port of Bear in the Big Blue House: Bear's Sense of Adventure (1999). The original Windows game and Smacker decoder recompiled from x86 to WebAssembly. Topics: bear-in-the-big-blue-house, game-port, preservation, reverse-engineering, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:09.079084+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, windows"
+      ]
+    },
+    {
+      "title": "Otacon-spec/mgs1port",
+      "url": "https://github.com/Otacon-spec/mgs1port",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T05:39:19Z",
+      "summary": "Open-source PC / WebAssembly port of Metal Gear Solid: Integral (no game assets included)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T05:49:09.072784+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
     {
       "title": "nestorrente/eptatron-js",
       "url": "https://github.com/nestorrente/eptatron-js",
@@ -11,7 +493,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:08.991946+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:24.257868+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "JS port of the Eptraton Android game https://www.indiedb.com/games/eptatron",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +543,131 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:08.988690+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:25.760325+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Elden Native is an unofficial Android port of Elden Ring Tarnished Edition for Nintendo Switch 2, built on Banana Native. Features on-device game preparation, shader precompilation, bundled Turnip drivers, and Vulkan rendering optimizations. Requires your own game files.",
+        "latest_release_url": "https://github.com/0xm3trix/elden-native/releases/tag/v0.20",
+        "latest_release_name": "Elden Native 0.20",
+        "release_assets": [
+          {
+            "name": "Elden-Native.apk",
+            "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.20/Elden-Native.apk",
+            "size": 33339581
+          },
+          {
+            "name": "Elden-Native.apk.sha256",
+            "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.20/Elden-Native.apk.sha256",
+            "size": 84
+          }
+        ],
+        "releases": [
+          {
+            "name": "Elden Native 0.20",
+            "url": "https://github.com/0xm3trix/elden-native/releases/tag/v0.20",
+            "published_at": "2026-12-16T04:12:36Z",
+            "assets": [
+              {
+                "name": "Elden-Native.apk",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.20/Elden-Native.apk",
+                "size": 33339581
+              },
+              {
+                "name": "Elden-Native.apk.sha256",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.20/Elden-Native.apk.sha256",
+                "size": 84
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Elden Native 0.14",
+            "url": "https://github.com/0xm3trix/elden-native/releases/tag/v0.14",
+            "published_at": "2026-12-16T01:56:32Z",
+            "assets": [
+              {
+                "name": "Elden-Native.apk",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.14/Elden-Native.apk",
+                "size": 34760687
+              },
+              {
+                "name": "Elden-Native.apk.sha256",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.14/Elden-Native.apk.sha256",
+                "size": 84
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Elden Native 0.13",
+            "url": "https://github.com/0xm3trix/elden-native/releases/tag/v0.13",
+            "published_at": "2026-12-15T22:33:26Z",
+            "assets": [
+              {
+                "name": "Elden-Native.apk",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.13/Elden-Native.apk",
+                "size": 36855967
+              },
+              {
+                "name": "Elden-Native.apk.sha256",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.13/Elden-Native.apk.sha256",
+                "size": 84
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Elden Native 0.12",
+            "url": "https://github.com/0xm3trix/elden-native/releases/tag/v0.12",
+            "published_at": "2026-12-15T04:12:49Z",
+            "assets": [
+              {
+                "name": "Elden-Native.apk",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.12/Elden-Native.apk",
+                "size": 33202479
+              },
+              {
+                "name": "Elden-Native.apk.sha256",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.12/Elden-Native.apk.sha256",
+                "size": 84
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Elden Native 0.1",
+            "url": "https://github.com/0xm3trix/elden-native/releases/tag/v0.1-bringup",
+            "published_at": "2026-12-15T03:38:08Z",
+            "assets": [
+              {
+                "name": "Elden-Native.apk",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.1-bringup/Elden-Native.apk",
+                "size": 33202495
+              },
+              {
+                "name": "Elden-Native.apk.sha256",
+                "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.1-bringup/Elden-Native.apk.sha256",
+                "size": 84
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -60,10 +683,62 @@
           "nintendo switch"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Elden-Native.apk",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.20/Elden-Native.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Elden-Native.apk.sha256",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.20/Elden-Native.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Elden-Native.apk",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.14/Elden-Native.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Elden-Native.apk.sha256",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.14/Elden-Native.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Elden-Native.apk",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.13/Elden-Native.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Elden-Native.apk.sha256",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.13/Elden-Native.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Elden-Native.apk",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.12/Elden-Native.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Elden-Native.apk.sha256",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.12/Elden-Native.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Elden-Native.apk",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.1-bringup/Elden-Native.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Elden-Native.apk.sha256",
+          "url": "https://github.com/0xm3trix/elden-native/releases/download/v0.1-bringup/Elden-Native.apk.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -81,7 +756,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:08.987420+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:27.373642+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Independent Android port of Zelda: Time to Triumph with touch controls, gamepad support, and configurable on-screen controls. Original game by Vincent Jouillat; Android adaptation by The Soim, building on prior Vita and 3DS ports.",
+        "latest_release_url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/releases/tag/1.0",
+        "latest_release_name": "1.0.0",
+        "release_assets": [
+          {
+            "name": "Zelda.Time.to.Triumph.apk",
+            "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/releases/download/1.0/Zelda.Time.to.Triumph.apk",
+            "size": 45731078
+          }
+        ],
+        "releases": [
+          {
+            "name": "1.0.0",
+            "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/releases/tag/1.0",
+            "published_at": "2026-12-15T07:46:42Z",
+            "assets": [
+              {
+                "name": "Zelda.Time.to.Triumph.apk",
+                "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/releases/download/1.0/Zelda.Time.to.Triumph.apk",
+                "size": 45731078
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -97,10 +810,17 @@
           "3ds port"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Zelda.Time.to.Triumph.apk",
+          "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/releases/download/1.0/Zelda.Time.to.Triumph.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -118,7 +838,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:08.986405+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:28.934924+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "android port of the 3d flash game super drift.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -152,7 +889,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:08.985338+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:30.439707+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Fate/stay night & Fate/hollow ataraxia on phones: unofficial Android port built on the krkr2 (Kirikiri) engine. Bring your own game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -186,7 +940,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:08.983825+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:31.922599+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "WHITE ALBUM 2 in English on phones: unofficial Android port, a fork of wa2port that reads the Todokanai fan translation. Bring your own game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -220,7 +991,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:08.982175+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:33.436555+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Marco & The Galaxy Dragon on phones: unofficial Android port built on the krkr2 (Kirikiri) engine. Bring your own game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -254,7 +1042,104 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-15T09:56:07.063156+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T05:49:34.945210+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A native port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590) for Windows, Linux and macOS: the game's code recompiled to C++, drawn natively. Bring your own disc.",
+        "latest_release_url": "https://github.com/Minty1804/miami-stories-recompiled/releases/tag/v0.5.0",
+        "latest_release_name": "Miami Stories Recompiled v0.5.0",
+        "release_assets": [
+          {
+            "name": "Miami-Stories-Recompiled-0.5.0-windows.zip",
+            "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-windows.zip",
+            "size": 87123130
+          },
+          {
+            "name": "Miami-Stories-Recompiled-0.5.0-windows.zip.sha256",
+            "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-windows.zip.sha256",
+            "size": 110
+          },
+          {
+            "name": "Miami-Stories-Recompiled-0.5.0-x86_64.AppImage",
+            "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-x86_64.AppImage",
+            "size": 39864824
+          },
+          {
+            "name": "Miami-Stories-Recompiled-0.5.0-x86_64.AppImage.sha256",
+            "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-x86_64.AppImage.sha256",
+            "size": 113
+          }
+        ],
+        "releases": [
+          {
+            "name": "Miami Stories Recompiled v0.5.0",
+            "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/tag/v0.5.0",
+            "published_at": "2026-12-14T21:05:04Z",
+            "assets": [
+              {
+                "name": "Miami-Stories-Recompiled-0.5.0-windows.zip",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-windows.zip",
+                "size": 87123130
+              },
+              {
+                "name": "Miami-Stories-Recompiled-0.5.0-windows.zip.sha256",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-windows.zip.sha256",
+                "size": 110
+              },
+              {
+                "name": "Miami-Stories-Recompiled-0.5.0-x86_64.AppImage",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-x86_64.AppImage",
+                "size": 39864824
+              },
+              {
+                "name": "Miami-Stories-Recompiled-0.5.0-x86_64.AppImage.sha256",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-x86_64.AppImage.sha256",
+                "size": 113
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "GTA Vice City Stories Launcher v0.4.0",
+            "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/tag/v0.4.0",
+            "published_at": "2026-12-14T18:01:13Z",
+            "assets": [
+              {
+                "name": "VCS-Recomp-0.4.0-windows.zip",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-windows.zip",
+                "size": 87037705
+              },
+              {
+                "name": "VCS-Recomp-0.4.0-windows.zip.sha256",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-windows.zip.sha256",
+                "size": 96
+              },
+              {
+                "name": "VCS-Recomp-0.4.0-x86_64.AppImage",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-x86_64.AppImage",
+                "size": 39946744
+              },
+              {
+                "name": "VCS-Recomp-0.4.0-x86_64.AppImage.sha256",
+                "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-x86_64.AppImage.sha256",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -268,9 +1153,51 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Miami-Stories-Recompiled-0.5.0-windows.zip",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Miami-Stories-Recompiled-0.5.0-windows.zip.sha256",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Miami-Stories-Recompiled-0.5.0-x86_64.AppImage",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Miami-Stories-Recompiled-0.5.0-x86_64.AppImage.sha256",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.5.0/Miami-Stories-Recompiled-0.5.0-x86_64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "VCS-Recomp-0.4.0-windows.zip",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "VCS-Recomp-0.4.0-windows.zip.sha256",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "VCS-Recomp-0.4.0-x86_64.AppImage",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "VCS-Recomp-0.4.0-x86_64.AppImage.sha256",
+          "url": "https://github.com/Minty1804/miami-stories-recompiled/releases/download/v0.4.0/VCS-Recomp-0.4.0-x86_64.AppImage.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
