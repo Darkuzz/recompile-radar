@@ -1,7 +1,466 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T05:49:36.552945+00:00",
+  "last_updated": "2026-12-16T20:57:20.472749+00:00",
   "candidates": [
+    {
+      "title": "eendor/mystery-pi-android",
+      "url": "https://github.com/eendor/mystery-pi-android",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-16T07:34:31Z",
+      "summary": "Mystery P.I. Collection (four hidden-object games) ported to Android by static x86 recompilation, one APK with a game chooser",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:57:07.349648+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "idontwannabe520/X-B-HD-android-port",
+      "url": "https://github.com/idontwannabe520/X-B-HD-android-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-16T14:08:55Z",
+      "summary": "android port vibed by claude to play some old school hack and slash game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:57:05.372828+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "081944/HardCorpsURPort",
+      "url": "https://github.com/081944/HardCorpsURPort",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-16T14:44:26Z",
+      "summary": "Hard Corps: Uprising Android ARM64 static recompilation port with native Vulkan renderer (bring your own Xbox 360 game data).",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:57:05.371157+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Plastiquewind/RisenRecomp",
+      "url": "https://github.com/Plastiquewind/RisenRecomp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-16T17:18:29Z",
+      "summary": "Native Android ARM64 port of Risen (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:57:05.369173+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "NL-Retro-Decomps/a2racer2-re",
+      "url": "https://github.com/NL-Retro-Decomps/a2racer2-re",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-16T11:19:42Z",
+      "summary": "Reverse engineering of A2 Racer II (1998, Windows) and a from-scratch C port for Linux and the browser (WebAssembly). Needs your own copy of the game data. Topics: c, emscripten, game-port, opengl, racing-game, retro-gaming, reverse-engineering, sdl2, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:57:03.507458+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: reverse engineering",
+        "Есть игровые/платформенные признаки: game, webassembly, windows, linux"
+      ]
+    },
+    {
+      "title": "ptitSeb/stuntcarremake",
+      "url": "https://github.com/ptitSeb/stuntcarremake",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-16T20:21:03Z",
+      "summary": "A port of Stunt Car Remake to OpenPandora, Linux, Windows, macOS and Emscripten. Status: Working Topics: amiga, atarist, driving, game, gl4es, linux, openpandora, remake, stunt-car-remake",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:57:03.505165+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "tokeneffortports/PacificRecompiled",
+      "url": "https://github.com/tokeneffortports/PacificRecompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-16T18:57:09Z",
+      "summary": "Pacific Rim: The Video Game (Xbox 360) running natively on Windows, Linux / Steam Deck and Android through static recompilation, with a native Vulkan renderer. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:56:59.486126+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "Sanabrea/PSP_MTennis64_MultiplayerAdHoc_Recomp",
+      "url": "https://github.com/Sanabrea/PSP_MTennis64_MultiplayerAdHoc_Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-16T19:05:35Z",
+      "summary": "Native PSP port of Mario Tennis (Nintendo 64, USA) with 2-PSP ad hoc multiplayer, built with N64Recomp static recompilation. Bring your own ROM: no game data included. Topics: adhoc, mario-tennis, multiplayer, n64, n64recomp, psp, psp-homebrew, recompilation, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:56:59.485042+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom"
+      ]
+    },
+    {
+      "title": "philippberk3l-ops/lethal-alliance-pc-port",
+      "url": "https://github.com/philippberk3l-ops/lethal-alliance-pc-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-16T20:33:15Z",
+      "summary": "Unofficial native Windows port of Star Wars: Lethal Alliance (PSP), by static recompilation. No game files included - bring your own copy.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:56:59.483957+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "NL-Retro-Decomps/redcat-rrr-re",
+      "url": "https://github.com/NL-Retro-Decomps/redcat-rrr-re",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T18:36:36Z",
+      "summary": "Reverse engineering of RedCat's Razende Rekenrace (1996, DOS) and a from-scratch C port for Linux and the browser (WebAssembly). Needs your own copy of the game data. Topics: c, dos, educational-game, emscripten, game-port, racing-game, retro-gaming, reverse-engineering, sdl2, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:56:55.493491+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: reverse engineering",
+        "Есть игровые/платформенные признаки: game, webassembly, linux"
+      ]
+    },
+    {
+      "title": "getgameable/gameable-engine",
+      "url": "https://github.com/getgameable/gameable-engine",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T18:47:36Z",
+      "summary": "A browser game engine where the world is a gaussian splat, the renderer is WebGPU, and all game logic is a WebAssembly component. Topics: game-engine, gaussian-splatting, multiplayer, threejs, webassembly, webgpu",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:56:55.492385+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, game engine, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "NostalgiaRealm/RedCat-Spookkasteel",
+      "url": "https://github.com/NostalgiaRealm/RedCat-Spookkasteel",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T19:34:50Z",
+      "summary": "RedCat Spookkasteel (Davilex, 2000) as a static recompilation: the original game module RcHcGame.dat, with its Genesis3D engine and Davi-Script runtime, recompiled from x86 to WebAssembly. Runs in the browser and as Linux, Windows, macOS and Android builds. Includes the full decompile. The earlier JavaScript reconstruction stays at classic/. Topics: porting-game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:56:55.489719+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [
+          "android",
+          "android build"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, webassembly, windows, linux"
+      ]
+    },
+    {
+      "title": "NostalgiaRealm/Barbie-Paardrijclub",
+      "url": "https://github.com/NostalgiaRealm/Barbie-Paardrijclub",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-16T19:35:51Z",
+      "summary": "Browser and desktop port of the Dutch Barbie Paardrijclub CD-ROM game: the original main program and its Miles and Smacker libraries recompiled from x86 to WebAssembly, running the original data unmodified. Includes the full decompile.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-16T20:56:55.488505+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, webassembly"
+      ]
+    },
     {
       "title": "Jous99/simpsons-recomp",
       "url": "https://github.com/Jous99/simpsons-recomp",
@@ -11,7 +470,205 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:22.359697+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:09.522900+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of The Simpsons Game (PS3) into a native Windows program, with Android planned.",
+        "latest_release_url": "https://github.com/Jous99/simpsons-recomp/releases/tag/v0.4",
+        "latest_release_name": "simpsons-recomp v0.4",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/SHA256SUMS.txt",
+            "size": 310
+          },
+          {
+            "name": "simpsons-recomp-v0.4-source.zip",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-source.zip",
+            "size": 303853
+          },
+          {
+            "name": "simpsons-recomp-v0.4-windows-x64-tools.zip",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-windows-x64-tools.zip",
+            "size": 2201462
+          },
+          {
+            "name": "simpsons-recomp-v0.4-windows-x64.zip",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-windows-x64.zip",
+            "size": 345209
+          }
+        ],
+        "releases": [
+          {
+            "name": "simpsons-recomp v0.4",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/tag/v0.4",
+            "published_at": "2026-12-15T19:49:26Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/SHA256SUMS.txt",
+                "size": 310
+              },
+              {
+                "name": "simpsons-recomp-v0.4-source.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-source.zip",
+                "size": 303853
+              },
+              {
+                "name": "simpsons-recomp-v0.4-windows-x64-tools.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-windows-x64-tools.zip",
+                "size": 2201462
+              },
+              {
+                "name": "simpsons-recomp-v0.4-windows-x64.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-windows-x64.zip",
+                "size": 345209
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "simpsons-recomp v0.3.1",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/tag/v0.3.1",
+            "published_at": "2026-12-08T00:43:14Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/SHA256SUMS.txt",
+                "size": 316
+              },
+              {
+                "name": "simpsons-recomp-v0.3.1-source.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/simpsons-recomp-v0.3.1-source.zip",
+                "size": 288536
+              },
+              {
+                "name": "simpsons-recomp-v0.3.1-windows-x64-tools.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/simpsons-recomp-v0.3.1-windows-x64-tools.zip",
+                "size": 2199342
+              },
+              {
+                "name": "simpsons-recomp-v0.3.1-windows-x64.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/simpsons-recomp-v0.3.1-windows-x64.zip",
+                "size": 330065
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "simpsons-recomp v0.3",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/tag/v0.3",
+            "published_at": "2026-12-08T00:36:55Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/SHA256SUMS.txt",
+                "size": 310
+              },
+              {
+                "name": "simpsons-recomp-v0.3-source.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/simpsons-recomp-v0.3-source.zip",
+                "size": 287338
+              },
+              {
+                "name": "simpsons-recomp-v0.3-windows-x64-tools.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/simpsons-recomp-v0.3-windows-x64-tools.zip",
+                "size": 2199116
+              },
+              {
+                "name": "simpsons-recomp-v0.3-windows-x64.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/simpsons-recomp-v0.3-windows-x64.zip",
+                "size": 328165
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "simpsons-recomp v0.2.1",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/tag/v0.2.1",
+            "published_at": "2026-12-07T21:08:54Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2.1/SHA256SUMS.txt",
+                "size": 211
+              },
+              {
+                "name": "simpsons-recomp-v0.2.1-source.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2.1/simpsons-recomp-v0.2.1-source.zip",
+                "size": 237770
+              },
+              {
+                "name": "simpsons-recomp-v0.2.1-windows-x64-tools.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2.1/simpsons-recomp-v0.2.1-windows-x64-tools.zip",
+                "size": 2141469
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "simpsons-recomp v0.2",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/tag/v0.2",
+            "published_at": "2026-12-07T20:50:45Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2/SHA256SUMS.txt",
+                "size": 207
+              },
+              {
+                "name": "simpsons-recomp-v0.2-source.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2/simpsons-recomp-v0.2-source.zip",
+                "size": 230361
+              },
+              {
+                "name": "simpsons-recomp-v0.2-windows-x64-tools.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2/simpsons-recomp-v0.2-windows-x64-tools.zip",
+                "size": 2140853
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "simpsons-recomp v0.1",
+            "url": "https://github.com/Jous99/simpsons-recomp/releases/tag/v0.1",
+            "published_at": "2026-12-07T20:28:18Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.1/SHA256SUMS.txt",
+                "size": 207
+              },
+              {
+                "name": "simpsons-recomp-v0.1-source.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.1/simpsons-recomp-v0.1-source.zip",
+                "size": 221526
+              },
+              {
+                "name": "simpsons-recomp-v0.1-windows-x64-tools.zip",
+                "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.1/simpsons-recomp-v0.1-windows-x64-tools.zip",
+                "size": 2140291
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -27,10 +684,117 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "simpsons-recomp-v0.4-source.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.4-windows-x64-tools.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-windows-x64-tools.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.4-windows-x64.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.4/simpsons-recomp-v0.4-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "simpsons-recomp-v0.3.1-source.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/simpsons-recomp-v0.3.1-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.3.1-windows-x64-tools.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/simpsons-recomp-v0.3.1-windows-x64-tools.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.3.1-windows-x64.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3.1/simpsons-recomp-v0.3.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "simpsons-recomp-v0.3-source.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/simpsons-recomp-v0.3-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.3-windows-x64-tools.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/simpsons-recomp-v0.3-windows-x64-tools.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.3-windows-x64.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.3/simpsons-recomp-v0.3-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "simpsons-recomp-v0.2.1-source.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2.1/simpsons-recomp-v0.2.1-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.2.1-windows-x64-tools.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2.1/simpsons-recomp-v0.2.1-windows-x64-tools.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "simpsons-recomp-v0.2-source.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2/simpsons-recomp-v0.2-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.2-windows-x64-tools.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.2/simpsons-recomp-v0.2-windows-x64-tools.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "simpsons-recomp-v0.1-source.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.1/simpsons-recomp-v0.1-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "simpsons-recomp-v0.1-windows-x64-tools.zip",
+          "url": "https://github.com/Jous99/simpsons-recomp/releases/download/v0.1/simpsons-recomp-v0.1-windows-x64-tools.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -48,7 +812,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:20.410349+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:11.033219+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A from-scratch PC port of Adventures of Mana, reimplemented in C++ from the shipping Android engine. No emulation, no ARM execution. Game assets not included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -85,7 +866,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:20.409593+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:12.374343+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android port of S.T.A.L.K.E.R. Dead Air, targeting ARM64 devices with Vulkan rendering, touchscreen controls and original game asset compatibility.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -119,7 +917,89 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:20.408234+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:13.675836+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android ARM64 port of Batman: Arkham Origins (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+        "latest_release_url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/tag/v0.1.1",
+        "latest_release_name": "v0.1.1",
+        "release_assets": [
+          {
+            "name": "batman-arkham-origins-0.1.1.apk",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/batman-arkham-origins-0.1.1.apk",
+            "size": 70274788
+          },
+          {
+            "name": "update.json",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/update.json",
+            "size": 3186
+          },
+          {
+            "name": "versions.json",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/versions.json",
+            "size": 819
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.1",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-16T17:19:13Z",
+            "assets": [
+              {
+                "name": "batman-arkham-origins-0.1.1.apk",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/batman-arkham-origins-0.1.1.apk",
+                "size": 70274788
+              },
+              {
+                "name": "update.json",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/update.json",
+                "size": 3186
+              },
+              {
+                "name": "versions.json",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/versions.json",
+                "size": 819
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-16T01:10:21Z",
+            "assets": [
+              {
+                "name": "batman-arkham-origins-0.1.0.apk",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.0/batman-arkham-origins-0.1.0.apk",
+                "size": 70270692
+              },
+              {
+                "name": "update.json",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.0/update.json",
+                "size": 3065
+              },
+              {
+                "name": "versions.json",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.0/versions.json",
+                "size": 411
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -132,9 +1012,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "batman-arkham-origins-0.1.1.apk",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/batman-arkham-origins-0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "update.json",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/update.json",
+          "type": "other_file"
+        },
+        {
+          "name": "versions.json",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/versions.json",
+          "type": "other_file"
+        },
+        {
+          "name": "batman-arkham-origins-0.1.0.apk",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.0/batman-arkham-origins-0.1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "update.json",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.0/update.json",
+          "type": "other_file"
+        },
+        {
+          "name": "versions.json",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.0/versions.json",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -152,7 +1064,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:20.406710+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:15.086594+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "TAWOG:Battle Bowlers Android is an Android port of the game created by AI assistance",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -186,7 +1115,93 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:13.548641+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:16.441203+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A static recompilation of the game DMC : Devil May Cry from PC, Android builds, Native controls, And vulkan Support",
+        "latest_release_url": "https://github.com/sindufha/DMC-Android/releases/tag/v0.7.11",
+        "latest_release_name": "DmC Recomp v0.7.11",
+        "release_assets": [
+          {
+            "name": "DmC-Recomp-v0.7.11-arm64-v8a.apk",
+            "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.11/DmC-Recomp-v0.7.11-arm64-v8a.apk",
+            "size": 104794280
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.11/SHA256SUMS.txt",
+            "size": 99
+          }
+        ],
+        "releases": [
+          {
+            "name": "DmC Recomp v0.7.11",
+            "url": "https://github.com/sindufha/DMC-Android/releases/tag/v0.7.11",
+            "published_at": "2026-12-16T03:59:58Z",
+            "assets": [
+              {
+                "name": "DmC-Recomp-v0.7.11-arm64-v8a.apk",
+                "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.11/DmC-Recomp-v0.7.11-arm64-v8a.apk",
+                "size": 104794280
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.11/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DmC Recomp v0.7.10",
+            "url": "https://github.com/sindufha/DMC-Android/releases/tag/v0.7.10",
+            "published_at": "2026-12-15T13:22:19Z",
+            "assets": [
+              {
+                "name": "DmC-Recomp-v0.7.10-arm64-v8a.apk",
+                "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.10/DmC-Recomp-v0.7.10-arm64-v8a.apk",
+                "size": 102025288
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.10/SHA256SUMS.txt",
+                "size": 99
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "DmC Recomp v0.7.3",
+            "url": "https://github.com/sindufha/DMC-Android/releases/tag/v0.7.3",
+            "published_at": "2026-12-14T14:05:38Z",
+            "assets": [
+              {
+                "name": "DmC-Recomp-v0.7.3-arm64-v8a.apk",
+                "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.3/DmC-Recomp-v0.7.3-arm64-v8a.apk",
+                "size": 104584506
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.3/SHA256SUMS.txt",
+                "size": 98
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -195,14 +1210,47 @@
         "browser_terms": [],
         "android_terms": [
           "android",
+          "arm64-v8a",
           "android build"
         ],
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "DmC-Recomp-v0.7.11-arm64-v8a.apk",
+          "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.11/DmC-Recomp-v0.7.11-arm64-v8a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.11/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DmC-Recomp-v0.7.10-arm64-v8a.apk",
+          "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.10/DmC-Recomp-v0.7.10-arm64-v8a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.10/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "DmC-Recomp-v0.7.3-arm64-v8a.apk",
+          "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.3/DmC-Recomp-v0.7.3-arm64-v8a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/sindufha/DMC-Android/releases/download/v0.7.3/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -220,7 +1268,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:13.548036+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:17.807520+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native PC port of The Bouncer (PS2, USA SLUS-20069) by static recompilation with ps2-native-recomp. No game data included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -254,7 +1319,95 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-16T05:49:13.547162+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-16T20:57:19.102828+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "galaxy",
+        "description": "Static recompilation of Super Mario Galaxy 2 (Switch) to a native PC exe; the game's own Vulkan runs on your driver. Boots to the title screen, not playable yet. Roadmap: docs/galaxy-plan.md. No game files included.",
+        "latest_release_url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/tag/v0.1.0-rc1",
+        "latest_release_name": "Galaxy Recomp v0.1.0-rc1",
+        "release_assets": [
+          {
+            "name": "Galaxy-Launcher.exe",
+            "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Launcher.exe",
+            "size": 88576
+          },
+          {
+            "name": "galaxy-release.txt",
+            "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/galaxy-release.txt",
+            "size": 285
+          },
+          {
+            "name": "Galaxy-Setup-0.1.0+9794e94f-linux-x86_64.tar.gz",
+            "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-linux-x86_64.tar.gz",
+            "size": 1873697
+          },
+          {
+            "name": "Galaxy-Setup-0.1.0+9794e94f-macos-arm64.zip",
+            "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-macos-arm64.zip",
+            "size": 2114882
+          },
+          {
+            "name": "Galaxy-Setup-0.1.0+9794e94f-windows.zip",
+            "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-windows.zip",
+            "size": 121871296
+          },
+          {
+            "name": "Galaxy-Setup-0.1.0+9794e94f-x86_64.AppImage",
+            "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-x86_64.AppImage",
+            "size": 209910264
+          }
+        ],
+        "releases": [
+          {
+            "name": "Galaxy Recomp v0.1.0-rc1",
+            "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/tag/v0.1.0-rc1",
+            "published_at": "2026-12-16T02:43:25Z",
+            "assets": [
+              {
+                "name": "Galaxy-Launcher.exe",
+                "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Launcher.exe",
+                "size": 88576
+              },
+              {
+                "name": "galaxy-release.txt",
+                "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/galaxy-release.txt",
+                "size": 285
+              },
+              {
+                "name": "Galaxy-Setup-0.1.0+9794e94f-linux-x86_64.tar.gz",
+                "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-linux-x86_64.tar.gz",
+                "size": 1873697
+              },
+              {
+                "name": "Galaxy-Setup-0.1.0+9794e94f-macos-arm64.zip",
+                "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-macos-arm64.zip",
+                "size": 2114882
+              },
+              {
+                "name": "Galaxy-Setup-0.1.0+9794e94f-windows.zip",
+                "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-windows.zip",
+                "size": 121871296
+              },
+              {
+                "name": "Galaxy-Setup-0.1.0+9794e94f-x86_64.AppImage",
+                "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-x86_64.AppImage",
+                "size": 209910264
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -263,13 +1416,47 @@
         "browser_terms": [],
         "android_terms": [],
         "pc_terms": [
+          "windows",
+          "linux",
           "native pc"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Galaxy-Launcher.exe",
+          "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Launcher.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "galaxy-release.txt",
+          "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/galaxy-release.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Galaxy-Setup-0.1.0+9794e94f-linux-x86_64.tar.gz",
+          "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Galaxy-Setup-0.1.0+9794e94f-macos-arm64.zip",
+          "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Galaxy-Setup-0.1.0+9794e94f-windows.zip",
+          "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Galaxy-Setup-0.1.0+9794e94f-x86_64.AppImage",
+          "url": "https://github.com/Lucas-blip-png/smg2-pc-recomp/releases/download/v0.1.0-rc1/Galaxy-Setup-0.1.0%2B9794e94f-x86_64.AppImage",
+          "type": "desktop_package"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
