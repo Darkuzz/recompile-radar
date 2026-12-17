@@ -1,7 +1,176 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17T17:51:27.607343+00:00",
+  "last_updated": "2026-12-17T23:29:13.982907+00:00",
   "candidates": [
+    {
+      "title": "PolygonBearRuminate/quake-4-enhanced-engine",
+      "url": "https://github.com/PolygonBearRuminate/quake-4-enhanced-engine",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-17T22:25:13Z",
+      "summary": "Quake 4 Enhanced Engine is an open-source source port built on a modernized id Tech 4 codebase that adds Vulkan and OpenGL renderers, widescreen support, and high-refresh compatibility for Quake 4. Retro gamers and modders use it to run the shooter natively on modern operating systems and handhelds with upgraded visuals. Topics: doom3, first-person-shooter, game-engine, idtech, idtech4, linux-gaming, macos-gaming, opengl, quake, quake-engine, quake-game, quake4, retro-gaming, sdl3, source-port, steam-deck, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-17T23:28:59.263393+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port, source-port",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "OldManGame/dwmg",
+      "url": "https://github.com/OldManGame/dwmg",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-17T22:29:05Z",
+      "summary": "Android-focused index of recomp, decomp and source-port repos, grouped by game, with link-outs",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-17T23:28:59.262360+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source-port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "mkalkhoven-po/New-Legends-Recomp",
+      "url": "https://github.com/mkalkhoven-po/New-Legends-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-17T23:01:34Z",
+      "summary": "Static recompilation of New Legends (original Xbox) into a native Windows program. You need your own copy of the game. Topics: game-port, original-xbox, recompilation, static-recompilation, vulkan, windows, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-17T23:28:57.497013+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "ShishirN21/hopmon-web",
+      "url": "https://github.com/ShishirN21/hopmon-web",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-17T22:01:47Z",
+      "summary": "Hopmon (Ver 2.0) browser edition — 3D arcade action game by Saito Games (James Saito) & T. Kinoshita. Unofficial freeware WebGL/WASM port.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-17T23:28:55.866410+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, wasm, webgl"
+      ]
+    },
+    {
+      "title": "Ellweb3/symbiocracy",
+      "url": "https://github.com/Ellweb3/symbiocracy",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-17T21:41:12Z",
+      "summary": "An open, testable design for a society of humans and AI after the singularity: the Charter, Lean 4 proofs, a Rust simulator and a browser game. The human is the driver, the AI is the navigator. Topics: agent-based-model, ai-governance, ai-rights, ai-safety, constitution, explorable-explanation, formal-verification, lean4, mechanism-design, political-economy, post-scarcity, rust, serious-games, sortition, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-17T23:28:53.768418+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "solvaris-studio/PortHub",
       "url": "https://github.com/solvaris-studio/PortHub",
@@ -11,7 +180,134 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:12.044755+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-17T23:29:03.042323+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Install, update and launch native PC ports of classic console games, safely. Bring your own ROM; no game files hosted.",
+        "latest_release_url": "https://github.com/solvaris-studio/PortHub/releases/tag/v0.0.2",
+        "latest_release_name": "PortHub v0.0.2",
+        "release_assets": [
+          {
+            "name": "PortHub-linux-amd64.deb",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-linux-amd64.deb",
+            "size": 3423842
+          },
+          {
+            "name": "PortHub-linux-x86_64.AppImage",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-linux-x86_64.AppImage",
+            "size": 81881592
+          },
+          {
+            "name": "PortHub-windows-x64-setup.exe",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-windows-x64-setup.exe",
+            "size": 2515795
+          },
+          {
+            "name": "PortHub_0.0.2_amd64.AppImage",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_amd64.AppImage",
+            "size": 81881592
+          },
+          {
+            "name": "PortHub_0.0.2_amd64.deb",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_amd64.deb",
+            "size": 3423842
+          },
+          {
+            "name": "PortHub_0.0.2_x64-setup.exe",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_x64-setup.exe",
+            "size": 2515795
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/SHA256SUMS",
+            "size": 561
+          }
+        ],
+        "releases": [
+          {
+            "name": "PortHub v0.0.2",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/tag/v0.0.2",
+            "published_at": "2026-10-18T14:40:10Z",
+            "assets": [
+              {
+                "name": "PortHub-linux-amd64.deb",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-linux-amd64.deb",
+                "size": 3423842
+              },
+              {
+                "name": "PortHub-linux-x86_64.AppImage",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-linux-x86_64.AppImage",
+                "size": 81881592
+              },
+              {
+                "name": "PortHub-windows-x64-setup.exe",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-windows-x64-setup.exe",
+                "size": 2515795
+              },
+              {
+                "name": "PortHub_0.0.2_amd64.AppImage",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_amd64.AppImage",
+                "size": 81881592
+              },
+              {
+                "name": "PortHub_0.0.2_amd64.deb",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_amd64.deb",
+                "size": 3423842
+              },
+              {
+                "name": "PortHub_0.0.2_x64-setup.exe",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_x64-setup.exe",
+                "size": 2515795
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/SHA256SUMS",
+                "size": 561
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "PortHub v0.0.1",
+            "url": "https://github.com/solvaris-studio/PortHub/releases/tag/v0.0.1",
+            "published_at": "2026-10-17T19:14:13Z",
+            "assets": [
+              {
+                "name": "PortHub_0.0.1_amd64.AppImage",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/PortHub_0.0.1_amd64.AppImage",
+                "size": 81844728
+              },
+              {
+                "name": "PortHub_0.0.1_amd64.deb",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/PortHub_0.0.1_amd64.deb",
+                "size": 3388152
+              },
+              {
+                "name": "PortHub_0.0.1_x64-setup.exe",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/PortHub_0.0.1_x64-setup.exe",
+                "size": 2484457
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/SHA256SUMS",
+                "size": 279
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -27,9 +323,66 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "PortHub-linux-amd64.deb",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-linux-amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PortHub-linux-x86_64.AppImage",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PortHub-windows-x64-setup.exe",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub-windows-x64-setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "PortHub_0.0.2_amd64.AppImage",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_amd64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PortHub_0.0.2_amd64.deb",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PortHub_0.0.2_x64-setup.exe",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/PortHub_0.0.2_x64-setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.2/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "PortHub_0.0.1_amd64.AppImage",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/PortHub_0.0.1_amd64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PortHub_0.0.1_amd64.deb",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/PortHub_0.0.1_amd64.deb",
+          "type": "desktop_package"
+        },
+        {
+          "name": "PortHub_0.0.1_x64-setup.exe",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/PortHub_0.0.1_x64-setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/solvaris-studio/PortHub/releases/download/v0.0.1/SHA256SUMS",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -47,7 +400,49 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:12.043417+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-17T23:29:04.451190+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Disassembly and a cross-platform port of Lands of Lore: The Throne of Chaos (Westwood Studios, 1994): an independent C++ engine for Linux and Windows, the pipeline that makes the assets of the game out of your own copy of the CD, and the gates of the work.",
+        "latest_release_url": "https://github.com/vaskes/LOL/releases/tag/v0.1.2",
+        "latest_release_name": "0.1.2 - tested",
+        "release_assets": [],
+        "releases": [
+          {
+            "name": "0.1.2 - tested",
+            "url": "https://github.com/vaskes/LOL/releases/tag/v0.1.2",
+            "published_at": "2026-12-13T21:50:00Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "0.1.1 - regenerated",
+            "url": "https://github.com/vaskes/LOL/releases/tag/v0.1.1",
+            "published_at": "2026-12-13T12:43:08Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "0.1.0 - pure",
+            "url": "https://github.com/vaskes/LOL/releases/tag/v0.1.0",
+            "published_at": "2026-12-10T00:15:40Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найден релиз без прикреплённых файлов.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -81,17 +476,314 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:09.776510+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-17T23:29:05.787948+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Data-driven, moddable native 64-bit (x64) C++ source port of Phantom Crash (Europe, Original Xbox) on SDL3 and Direct3D 11 — a behavior-focused rewrite, not a byte-matching decomp. Game data not included.",
+        "latest_release_url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/tag/v0.5.25-preview",
+        "latest_release_name": "Phantom Crash v0.5.25-preview",
+        "release_assets": [
+          {
+            "name": "phangrade-release.sig",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/phangrade-release.sig",
+            "size": 539
+          },
+          {
+            "name": "PhantomCrash-0.5.25-preview-third-party-sources.zip",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/PhantomCrash-0.5.25-preview-third-party-sources.zip",
+            "size": 48542214
+          },
+          {
+            "name": "PhantomCrash-0.5.25-preview-windows-x64.zip",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/PhantomCrash-0.5.25-preview-windows-x64.zip",
+            "size": 52323725
+          },
+          {
+            "name": "preview-4p-own-screen.png",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/preview-4p-own-screen.png",
+            "size": 1925072
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/SHA256SUMS.txt",
+            "size": 228
+          }
+        ],
+        "releases": [
+          {
+            "name": "Phantom Crash v0.5.25-preview",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/tag/v0.5.25-preview",
+            "published_at": "2026-12-17T02:09:29Z",
+            "assets": [
+              {
+                "name": "phangrade-release.sig",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/phangrade-release.sig",
+                "size": 539
+              },
+              {
+                "name": "PhantomCrash-0.5.25-preview-third-party-sources.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/PhantomCrash-0.5.25-preview-third-party-sources.zip",
+                "size": 48542214
+              },
+              {
+                "name": "PhantomCrash-0.5.25-preview-windows-x64.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/PhantomCrash-0.5.25-preview-windows-x64.zip",
+                "size": 52323725
+              },
+              {
+                "name": "preview-4p-own-screen.png",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/preview-4p-own-screen.png",
+                "size": 1925072
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/SHA256SUMS.txt",
+                "size": 228
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Phantom Crash v0.5.24-preview",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/tag/v0.5.24-preview",
+            "published_at": "2026-12-16T17:43:04Z",
+            "assets": [
+              {
+                "name": "phangrade-release.sig",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/phangrade-release.sig",
+                "size": 539
+              },
+              {
+                "name": "PhantomCrash-0.5.24-preview-third-party-sources.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/PhantomCrash-0.5.24-preview-third-party-sources.zip",
+                "size": 48508068
+              },
+              {
+                "name": "PhantomCrash-0.5.24-preview-windows-x64.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/PhantomCrash-0.5.24-preview-windows-x64.zip",
+                "size": 51657979
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/SHA256SUMS.txt",
+                "size": 228
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Phantom Crash v0.5.23-preview",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/tag/v0.5.23-preview",
+            "published_at": "2026-12-16T13:17:01Z",
+            "assets": [
+              {
+                "name": "phangrade-release.sig",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/phangrade-release.sig",
+                "size": 539
+              },
+              {
+                "name": "PhantomCrash-0.5.23-preview-third-party-sources.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/PhantomCrash-0.5.23-preview-third-party-sources.zip",
+                "size": 48517086
+              },
+              {
+                "name": "PhantomCrash-0.5.23-preview-windows-x64.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/PhantomCrash-0.5.23-preview-windows-x64.zip",
+                "size": 51649600
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/SHA256SUMS.txt",
+                "size": 228
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Phantom Crash v0.5.22",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/tag/v0.5.22",
+            "published_at": "2026-10-20T11:51:01Z",
+            "assets": [
+              {
+                "name": "phangrade-release.sig",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/phangrade-release.sig",
+                "size": 512
+              },
+              {
+                "name": "PhantomCrash-0.5.22-third-party-sources.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/PhantomCrash-0.5.22-third-party-sources.zip",
+                "size": 47649480
+              },
+              {
+                "name": "PhantomCrash-0.5.22-windows-x64.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/PhantomCrash-0.5.22-windows-x64.zip",
+                "size": 40255073
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/SHA256SUMS.txt",
+                "size": 214
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Phantom Crash v0.5.21",
+            "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/tag/v0.5.21",
+            "published_at": "2026-10-19T13:10:12Z",
+            "assets": [
+              {
+                "name": "PhantomCrash-0.5.21-third-party-sources.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.21/PhantomCrash-0.5.21-third-party-sources.zip",
+                "size": 47649399
+              },
+              {
+                "name": "PhantomCrash-0.5.21-windows-x64.zip",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.21/PhantomCrash-0.5.21-windows-x64.zip",
+                "size": 40255477
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.21/SHA256SUMS.txt",
+                "size": 214
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "phangrade-release.sig",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/phangrade-release.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomCrash-0.5.25-preview-third-party-sources.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/PhantomCrash-0.5.25-preview-third-party-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PhantomCrash-0.5.25-preview-windows-x64.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/PhantomCrash-0.5.25-preview-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "preview-4p-own-screen.png",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/preview-4p-own-screen.png",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.25-preview/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "phangrade-release.sig",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/phangrade-release.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomCrash-0.5.24-preview-third-party-sources.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/PhantomCrash-0.5.24-preview-third-party-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PhantomCrash-0.5.24-preview-windows-x64.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/PhantomCrash-0.5.24-preview-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.24-preview/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "phangrade-release.sig",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/phangrade-release.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomCrash-0.5.23-preview-third-party-sources.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/PhantomCrash-0.5.23-preview-third-party-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PhantomCrash-0.5.23-preview-windows-x64.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/PhantomCrash-0.5.23-preview-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.23-preview/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "phangrade-release.sig",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/phangrade-release.sig",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomCrash-0.5.22-third-party-sources.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/PhantomCrash-0.5.22-third-party-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PhantomCrash-0.5.22-windows-x64.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/PhantomCrash-0.5.22-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.22/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PhantomCrash-0.5.21-third-party-sources.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.21/PhantomCrash-0.5.21-third-party-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PhantomCrash-0.5.21-windows-x64.zip",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.21/PhantomCrash-0.5.21-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/download/v0.5.21/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -108,7 +800,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:07.543817+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-17T23:29:07.237445+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Install Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
+        "latest_release_url": "https://github.com/ProjectReCity/ProjectReCity/releases/tag/ProjectReCity",
+        "latest_release_name": "Project ReCity",
+        "release_assets": [
+          {
+            "name": "ProjectReCity-x64.7z",
+            "url": "https://github.com/ProjectReCity/ProjectReCity/releases/download/ProjectReCity/ProjectReCity-x64.7z",
+            "size": 89463856
+          }
+        ],
+        "releases": [
+          {
+            "name": "Project ReCity",
+            "url": "https://github.com/ProjectReCity/ProjectReCity/releases/tag/ProjectReCity",
+            "published_at": "2026-12-17T15:20:02Z",
+            "assets": [
+              {
+                "name": "ProjectReCity-x64.7z",
+                "url": "https://github.com/ProjectReCity/ProjectReCity/releases/download/ProjectReCity/ProjectReCity-x64.7z",
+                "size": 89463856
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -121,9 +851,16 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ProjectReCity-x64.7z",
+          "url": "https://github.com/ProjectReCity/ProjectReCity/releases/download/ProjectReCity/ProjectReCity-x64.7z",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -141,7 +878,107 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:07.542671+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-17T23:29:08.554312+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Soleanna (sonic06-recomp): an unofficial PC port of Sonic the Hedgehog (2006), PS3 version, by static recompilation. No game files included: the launcher builds it from your own disc.",
+        "latest_release_url": "https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.4.0",
+        "latest_release_name": "Soleanna 0.4.0",
+        "release_assets": [
+          {
+            "name": "Soleanna-0.4.0.exe",
+            "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.4.0/Soleanna-0.4.0.exe",
+            "size": 632320
+          }
+        ],
+        "releases": [
+          {
+            "name": "Soleanna 0.4.0",
+            "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.4.0",
+            "published_at": "2026-11-27T20:33:45Z",
+            "assets": [
+              {
+                "name": "Soleanna-0.4.0.exe",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.4.0/Soleanna-0.4.0.exe",
+                "size": 632320
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Soleanna 0.3.0",
+            "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.3.0",
+            "published_at": "2026-11-22T11:06:10Z",
+            "assets": [
+              {
+                "name": "Soleanna-0.3.0.exe",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.3.0/Soleanna-0.3.0.exe",
+                "size": 607744
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Soleanna 0.2.0",
+            "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.2.0",
+            "published_at": "2026-11-13T18:23:28Z",
+            "assets": [
+              {
+                "name": "Soleanna-0.2.0.exe",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.2.0/Soleanna-0.2.0.exe",
+                "size": 577536
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Soleanna 0.1.0: first public version",
+            "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-11-04T06:49:38Z",
+            "assets": [
+              {
+                "name": "screenshot-crisis-city.jpg",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-crisis-city.jpg",
+                "size": 660778
+              },
+              {
+                "name": "screenshot-soleanna.jpg",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-soleanna.jpg",
+                "size": 535608
+              },
+              {
+                "name": "screenshot-wave-ocean-jump.jpg",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-wave-ocean-jump.jpg",
+                "size": 383735
+              },
+              {
+                "name": "screenshot-wave-ocean.jpg",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-wave-ocean.jpg",
+                "size": 418298
+              },
+              {
+                "name": "Soleanna-0.1.0.exe",
+                "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/Soleanna-0.1.0.exe",
+                "size": 573440
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -154,9 +991,51 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Soleanna-0.4.0.exe",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.4.0/Soleanna-0.4.0.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "Soleanna-0.3.0.exe",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.3.0/Soleanna-0.3.0.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "Soleanna-0.2.0.exe",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.2.0/Soleanna-0.2.0.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "screenshot-crisis-city.jpg",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-crisis-city.jpg",
+          "type": "other_file"
+        },
+        {
+          "name": "screenshot-soleanna.jpg",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-soleanna.jpg",
+          "type": "other_file"
+        },
+        {
+          "name": "screenshot-wave-ocean-jump.jpg",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-wave-ocean-jump.jpg",
+          "type": "other_file"
+        },
+        {
+          "name": "screenshot-wave-ocean.jpg",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/screenshot-wave-ocean.jpg",
+          "type": "other_file"
+        },
+        {
+          "name": "Soleanna-0.1.0.exe",
+          "url": "https://github.com/solvaris-studio/sonic06-recomp/releases/download/v0.1.0/Soleanna-0.1.0.exe",
+          "type": "windows_installer_or_executable"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -174,7 +1053,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:07.541543+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-17T23:29:09.931096+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation port of the original Xbox game Vexx to PC, built with XboxRecomp (no game assets included)",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -201,7 +1097,89 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:07.540598+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-17T23:29:11.263808+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Windows port of Star Wars: The Force Unleashed II (Wii), by static recompilation. No game files included - bring your own copy.",
+        "latest_release_url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/tag/v0.1.1",
+        "latest_release_name": "TFU2 Wii PC 0.1.1",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/SHA256SUMS.txt",
+            "size": 165
+          },
+          {
+            "name": "TFU2-Wii-PC-0.1.1.zip",
+            "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/TFU2-Wii-PC-0.1.1.zip",
+            "size": 8571961
+          },
+          {
+            "name": "TFU2PC.exe",
+            "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/TFU2PC.exe",
+            "size": 8897807
+          }
+        ],
+        "releases": [
+          {
+            "name": "TFU2 Wii PC 0.1.1",
+            "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/tag/v0.1.1",
+            "published_at": "2026-12-17T16:30:41Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/SHA256SUMS.txt",
+                "size": 165
+              },
+              {
+                "name": "TFU2-Wii-PC-0.1.1.zip",
+                "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/TFU2-Wii-PC-0.1.1.zip",
+                "size": 8571961
+              },
+              {
+                "name": "TFU2PC.exe",
+                "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/TFU2PC.exe",
+                "size": 8897807
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TFU2 Wii PC 0.1.0",
+            "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/tag/v0.1.0",
+            "published_at": "2026-12-15T15:21:44Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 165
+              },
+              {
+                "name": "TFU2-Wii-PC-0.1.0.zip",
+                "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.0/TFU2-Wii-PC-0.1.0.zip",
+                "size": 8439113
+              },
+              {
+                "name": "TFU2PC.exe",
+                "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.0/TFU2PC.exe",
+                "size": 8632875
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -214,9 +1192,41 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "TFU2-Wii-PC-0.1.1.zip",
+          "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/TFU2-Wii-PC-0.1.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TFU2PC.exe",
+          "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.1/TFU2PC.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "TFU2-Wii-PC-0.1.0.zip",
+          "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.0/TFU2-Wii-PC-0.1.0.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TFU2PC.exe",
+          "url": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port/releases/download/v0.1.0/TFU2PC.exe",
+          "type": "windows_installer_or_executable"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -234,7 +1244,94 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-17T17:51:07.539721+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-17T23:29:12.601104+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Windows port of Star Wars: The Clone Wars - Lightsaber Duels (Wii), by static recompilation. No game files included - bring your own copy.",
+        "latest_release_url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/tag/v0.1.1",
+        "latest_release_name": "Lightsaber Duels PC 0.1.1",
+        "release_assets": [
+          {
+            "name": "Lightsaber-Duels-PC-0.1.1.zip",
+            "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/Lightsaber-Duels-PC-0.1.1.zip",
+            "size": 8547618
+          },
+          {
+            "name": "LightsaberDuelsPC.exe",
+            "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/LightsaberDuelsPC.exe",
+            "size": 8883867
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/SHA256SUMS.txt",
+            "size": 184
+          }
+        ],
+        "releases": [
+          {
+            "name": "Lightsaber Duels PC 0.1.1",
+            "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/tag/v0.1.1",
+            "published_at": "2026-12-17T16:30:59Z",
+            "assets": [
+              {
+                "name": "Lightsaber-Duels-PC-0.1.1.zip",
+                "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/Lightsaber-Duels-PC-0.1.1.zip",
+                "size": 8547618
+              },
+              {
+                "name": "LightsaberDuelsPC.exe",
+                "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/LightsaberDuelsPC.exe",
+                "size": 8883867
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/SHA256SUMS.txt",
+                "size": 184
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Lightsaber Duels PC 0.1.0",
+            "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/tag/v0.1.0",
+            "published_at": "2026-12-15T11:23:31Z",
+            "assets": [
+              {
+                "name": "Lightsaber-Duels-PC-0.1.0.zip",
+                "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/Lightsaber-Duels-PC-0.1.0.zip",
+                "size": 8541320
+              },
+              {
+                "name": "LightsaberDuelsMenu.exe",
+                "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/LightsaberDuelsMenu.exe",
+                "size": 255488
+              },
+              {
+                "name": "LightsaberDuelsPC.exe",
+                "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/LightsaberDuelsPC.exe",
+                "size": 8616061
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 274
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -247,9 +1344,46 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Lightsaber-Duels-PC-0.1.1.zip",
+          "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/Lightsaber-Duels-PC-0.1.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LightsaberDuelsPC.exe",
+          "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/LightsaberDuelsPC.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Lightsaber-Duels-PC-0.1.0.zip",
+          "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/Lightsaber-Duels-PC-0.1.0.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LightsaberDuelsMenu.exe",
+          "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/LightsaberDuelsMenu.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "LightsaberDuelsPC.exe",
+          "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/LightsaberDuelsPC.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
