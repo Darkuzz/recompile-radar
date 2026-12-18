@@ -1,52 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T17:36:50.879478+00:00",
+  "last_updated": "2026-12-18T23:29:42.255210+00:00",
   "candidates": [
     {
-      "title": "MorpheusCode117/xc1de-ns2-recomp",
-      "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp",
-      "source_name": "GitHub: static recompilation",
-      "published": "2026-12-18T14:57:31Z",
-      "summary": "Static recompilation of Xenoblade Chronicles 1 DE (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+      "title": "Kaelosu/SalemPocket",
+      "url": "https://github.com/Kaelosu/SalemPocket",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-18T20:23:37Z",
+      "summary": "Port of Salem the Game for android.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-18T17:36:40.718720+00:00",
-      "check": null,
-      "category": "pc",
-      "platforms_guess": [
-        "PC"
-      ],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [],
-        "pc_terms": [
-          "windows"
-        ],
-        "other_platform_terms": [
-          "nintendo switch"
-        ]
-      },
-      "build_links": [],
-      "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
-      ],
-      "relevance_score": 11,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, windows"
-      ]
-    },
-    {
-      "title": "Plastiquewind/BatmanArkhamAsylumRecomp",
-      "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp",
-      "source_name": "GitHub: static recompilation",
-      "published": "2026-12-18T15:59:16Z",
-      "summary": "Native Android ARM64 port of Batman: Arkham Asylum (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-18T17:36:40.718144+00:00",
+      "found_at": "2026-12-18T23:29:27.717683+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -64,6 +28,482 @@
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
       ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "BootHollyUp/HHPort-RNGD",
+      "url": "https://github.com/BootHollyUp/HHPort-RNGD",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-18T21:40:40Z",
+      "summary": "Unofficial native Android engine port for Command & Conquer: Renegade. Public beta. Requires your own PC game files. Tested on Galaxy S26. Gamepad recommended (GXTrust tested). Topics: android, arm64, community-project, game-engine, native-android, source-port",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:27.716441+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source-port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "pakompom/SpaceRangersHD_FPC",
+      "url": "https://github.com/pakompom/SpaceRangersHD_FPC",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-18T23:25:46Z",
+      "summary": "A modern cross-platform port of Space Rangers HD: A War Apart for Windows, macOS, Linux, Android, iOS, and more. Topics: android, fpc, game, space-rangers, space-rangers-2, space-rangers-hd",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:26.019293+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "power-pudu/playcard-cosmic-port",
+      "url": "https://github.com/power-pudu/playcard-cosmic-port",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-18T21:31:26Z",
+      "summary": "Native cross-platform (Windows/Linux/macOS) C++20/SDL3 port of Playcard's Cosmic (2000). Requires the original game files; none included. Made with AI tools. Topics: cpp20, cross-platform, game-port, retro-gaming, reverse-engineering, sdl3",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:26.018357+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, windows, linux"
+      ]
+    },
+    {
+      "title": "Uplinkpro/fable2-pub-games-recomp",
+      "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-18T21:55:41Z",
+      "summary": "Static recompilation of Fable II Pub Games (XBLA) to PC with ReXGlue. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:22.342581+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "bar-shemtov/PersonaDancingRecomp",
+      "url": "https://github.com/bar-shemtov/PersonaDancingRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-18T22:50:31Z",
+      "summary": "Native Apple Silicon static recompilation tools for Persona 3: Dancing in Moonlight. Requires your own decrypted PS4 game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:22.341840+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "olivergrosche/simearth-port",
+      "url": "https://github.com/olivergrosche/simearth-port",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-18T21:34:06Z",
+      "summary": "Unofficial reimplementation of SimEarth (Maxis 1990) for Windows and Android tablets, made for touch. Needs your own copy of the game. Topics: android, decompilation, game-port, maxis, reverse-engineering, simearth, touch, webassembly, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:18.538562+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly"
+        ],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, reimplementation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, windows, android"
+      ]
+    },
+    {
+      "title": "osmvision/CORNER-TO-COAST",
+      "url": "https://github.com/osmvision/CORNER-TO-COAST",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-18T22:02:47Z",
+      "summary": "One corner, one crew, the whole map. A bilingual browser strategy game in a fictional 1980s American underworld. Rust, Leptos, Axum. Topics: axum, browser-game, game, leptos, multiplayer, rust, strategy-game, supabase, threejs, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:18.534686+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "ShorrohS/Tango.Play.in.Browser",
+      "url": "https://github.com/ShorrohS/Tango.Play.in.Browser",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-18T18:52:03Z",
+      "summary": "Replica of Linkedin Game Tango - built in html.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:16.588009+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 3,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "MorpheusCode117/xc1de-ns2-recomp",
+      "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-18T14:57:31Z",
+      "summary": "Static recompilation of Xenoblade Chronicles 1 DE (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T17:36:40.718720+00:00",
+      "check": {
+        "checked_at": "2026-12-18T23:29:31.497432+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Xenoblade Chronicles 1 DE (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+        "latest_release_url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/tag/0.0.3",
+        "latest_release_name": "v0.0.3",
+        "release_assets": [
+          {
+            "name": "XC1DE-package-dist-0.0.3.zip",
+            "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/download/0.0.3/XC1DE-package-dist-0.0.3.zip",
+            "size": 240401012
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.0.3",
+            "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/tag/0.0.3",
+            "published_at": "2026-12-12T12:31:35Z",
+            "assets": [
+              {
+                "name": "XC1DE-package-dist-0.0.3.zip",
+                "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/download/0.0.3/XC1DE-package-dist-0.0.3.zip",
+                "size": 240401012
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.0.2 - Minor changes and align with XC2 project's v0.3.6",
+            "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/tag/0.0.2",
+            "published_at": "2026-12-08T14:02:22Z",
+            "assets": [
+              {
+                "name": "XC1DE-package-dist-0.0.2.zip",
+                "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/download/0.0.2/XC1DE-package-dist-0.0.2.zip",
+                "size": 240386221
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [
+        {
+          "name": "XC1DE-package-dist-0.0.3.zip",
+          "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/download/0.0.3/XC1DE-package-dist-0.0.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "XC1DE-package-dist-0.0.2.zip",
+          "url": "https://github.com/MorpheusCode117/xc1de-ns2-recomp/releases/download/0.0.2/XC1DE-package-dist-0.0.2.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Plastiquewind/BatmanArkhamAsylumRecomp",
+      "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-18T15:59:16Z",
+      "summary": "Native Android ARM64 port of Batman: Arkham Asylum (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T17:36:40.718144+00:00",
+      "check": {
+        "checked_at": "2026-12-18T23:29:32.865365+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android ARM64 port of Batman: Arkham Asylum (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+        "latest_release_url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/tag/v0.1.0",
+        "latest_release_name": "v0.1.0",
+        "release_assets": [
+          {
+            "name": "batman-arkham-asylum-0.1.0.apk",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/batman-arkham-asylum-0.1.0.apk",
+            "size": 83598907
+          },
+          {
+            "name": "update.json",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/update.json",
+            "size": 2868
+          },
+          {
+            "name": "versions.json",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/versions.json",
+            "size": 410
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-18T15:59:57Z",
+            "assets": [
+              {
+                "name": "batman-arkham-asylum-0.1.0.apk",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/batman-arkham-asylum-0.1.0.apk",
+                "size": 83598907
+              },
+              {
+                "name": "update.json",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/update.json",
+                "size": 2868
+              },
+              {
+                "name": "versions.json",
+                "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/versions.json",
+                "size": 410
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "batman-arkham-asylum-0.1.0.apk",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/batman-arkham-asylum-0.1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "update.json",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/update.json",
+          "type": "other_file"
+        },
+        {
+          "name": "versions.json",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.1.0/versions.json",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -80,7 +520,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T17:36:40.717538+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-18T23:29:34.269917+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Linux and Steam Deck build of Tokyo Jungle (PS3) via static recompilation. Bring your own game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -113,7 +570,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T17:36:36.305590+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-18T23:29:35.594957+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "HoMM3 in the browser (VCMI 1.6.8 WebAssembly) from alter-space.biz.ua, for local debugging. Bring your own game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -148,7 +622,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T17:36:36.304279+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-18T23:29:36.934403+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Play classic Game Maker games from the YoYo Games Archive in your browser with Rust, WebAssembly and WebGPU.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -182,7 +673,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T17:36:34.235755+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-18T23:29:38.241106+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Changsha Life — a 1:1 3D city life game of Wuyi Square, Changsha. Deliver food, run shops, buy a home, become the richest in Changsha. Free to play in browser.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -216,7 +724,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T17:36:31.560334+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-18T23:29:39.579599+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Web version of Flappy Bird, made with HTML, CSS and JavaScript. Browser port of the Python + Pygame game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -673,7 +1198,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T11:04:42.147647+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-18T23:29:40.941607+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Top Spin 3 (Xbox 360) PC port by static recompilation (ReXGlue). Work in progress. Bring your own copy of the game: no game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
