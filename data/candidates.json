@@ -1,16 +1,50 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18T23:29:42.255210+00:00",
+  "last_updated": "2026-12-19T10:35:29.648569+00:00",
   "candidates": [
     {
-      "title": "Kaelosu/SalemPocket",
-      "url": "https://github.com/Kaelosu/SalemPocket",
+      "title": "PrdnID/NSV3-Android",
+      "url": "https://github.com/PrdnID/NSV3-Android",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-18T20:23:37Z",
-      "summary": "Port of Salem the Game for android.",
+      "published": "2026-12-19T06:54:48Z",
+      "summary": "Unofficial Android port of NBA Street V3 (Xbox) using static recompilation (XboxXBE-Recomp), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate disc of the supported region. Topics: android, game-port, nba-street-v3, sdl3, static-recompilation, vulkan, xbox",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-18T23:29:27.717683+00:00",
+      "found_at": "2026-12-19T10:35:13.560086+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable, android"
+      ]
+    },
+    {
+      "title": "4lwayzz/TNAG-port-APK",
+      "url": "https://github.com/4lwayzz/TNAG-port-APK",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-19T09:14:45Z",
+      "summary": "FNAFGDBP is a port of a pc exe of a game of my friend, luiz. im the official port to android. Topics: game, port",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:35:13.558795+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -27,6 +61,470 @@
       "build_links": [],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "ZenKhalil/orb-ps5-recomp",
+      "url": "https://github.com/ZenKhalil/orb-ps5-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-19T06:15:16Z",
+      "summary": "PS5 static recompilation port (no game files, keys, or firmware included)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:35:07.821704+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "sanyokkua/flatout-xbox-port",
+      "url": "https://github.com/sanyokkua/flatout-xbox-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-19T09:11:27Z",
+      "summary": "FlatOut and FlatOut 2 (Xbox) on Apple Silicon Macs: a static recompilation built on your Mac from your own disc image. No game code or data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:35:07.821245+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "sanyokkua/nfsu-xbox-port",
+      "url": "https://github.com/sanyokkua/nfsu-xbox-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-19T09:13:49Z",
+      "summary": "Need for Speed: Underground (Xbox) on Apple Silicon Macs: a static recompilation built on your Mac from your own disc image. No game code or data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:35:07.820740+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Trancesmaster/sly-collection-ps5",
+      "url": "https://github.com/Trancesmaster/sly-collection-ps5",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-19T10:17:03Z",
+      "summary": "Sly Collection (Sly 1, 2, 3) static recompilation for jailbroken PS5 - scripts and notes only, no game files",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:35:07.820219+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Swapnil-Ghosh06/ARCIIMAGE",
+      "url": "https://github.com/Swapnil-Ghosh06/ARCIIMAGE",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-19T07:07:59Z",
+      "summary": "Cinis Discens — a dark-fantasy squad adventure vs a dragon that learns how you fight. Rust ML in WebAssembly + Three.js. Play: https://swapnil-ghosh06.github.io/ARCIIMAGE/ Topics: adaptive-ai, boss-fight, browser-game, dark-fantasy, game, game-ai, javascript, machine-learning, multi-armed-bandit, reinforcement-learning, rust, threejs, vite, wasm, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:35:03.722804+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "KaneNguyen03/retro-wasm-arcade",
+      "url": "https://github.com/KaneNguyen03/retro-wasm-arcade",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-19T10:24:09Z",
+      "summary": "Free browser game hub in Rust + WebAssembly (macroquad) with online card tables, on Cloudflare Pages with a Workers API Topics: cloudflare-pages, cloudflare-workers, gamedev, macroquad, rust, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:35:03.721235+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "LGBTlaogiabacti/web-happy-bird-game",
+      "url": "https://github.com/LGBTlaogiabacti/web-happy-bird-game",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-19T02:27:52Z",
+      "summary": "Happy Bird v2.4.1 — static browser port (Pygbag 0.9.3 / WebAssembly)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T10:34:59.380396+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
+    {
+      "title": "Kaelosu/SalemPocket",
+      "url": "https://github.com/Kaelosu/SalemPocket",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-18T20:23:37Z",
+      "summary": "Port of Salem the Game for android.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-18T23:29:27.717683+00:00",
+      "check": {
+        "checked_at": "2026-12-19T10:35:17.282333+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Port of Salem the Game for android.",
+        "latest_release_url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-22",
+        "latest_release_name": "Salem Pocket build 22",
+        "release_assets": [
+          {
+            "name": "SalemPocket-build-22.apk",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-22/SalemPocket-build-22.apk",
+            "size": 233768
+          }
+        ],
+        "releases": [
+          {
+            "name": "Salem Pocket build 22",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-22",
+            "published_at": "2026-12-19T10:33:26Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-22.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-22/SalemPocket-build-22.apk",
+                "size": 233768
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 9",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-9",
+            "published_at": "2026-12-18T17:39:13Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-9.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-9/SalemPocket-build-9.apk",
+                "size": 179308
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 8",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-8",
+            "published_at": "2026-12-18T17:27:07Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-8.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-8/SalemPocket-build-8.apk",
+                "size": 178804
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 7",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-7",
+            "published_at": "2026-12-18T15:54:03Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-7.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-7/SalemPocket-build-7.apk",
+                "size": 169600
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 6",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-6",
+            "published_at": "2026-12-18T15:34:14Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-6.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-6/SalemPocket-build-6.apk",
+                "size": 167516
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 5",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-5",
+            "published_at": "2026-12-18T15:29:16Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-5.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-5/SalemPocket-build-5.apk",
+                "size": 161644
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 4",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-4",
+            "published_at": "2026-12-18T15:08:10Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-4.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-4/SalemPocket-build-4.apk",
+                "size": 145052
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 3",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-3",
+            "published_at": "2026-12-18T14:50:39Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-3.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-3/SalemPocket-build-3.apk",
+                "size": 135200
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 21",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-21",
+            "published_at": "2026-12-18T20:23:37Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-21.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-21/SalemPocket-build-21.apk",
+                "size": 231996
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Salem Pocket build 20",
+            "url": "https://github.com/Kaelosu/SalemPocket/releases/tag/build-20",
+            "published_at": "2026-12-18T20:22:20Z",
+            "assets": [
+              {
+                "name": "SalemPocket-build-20.apk",
+                "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-20/SalemPocket-build-20.apk",
+                "size": 231716
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "SalemPocket-build-22.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-22/SalemPocket-build-22.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-9.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-9/SalemPocket-build-9.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-8.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-8/SalemPocket-build-8.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-7.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-7/SalemPocket-build-7.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-6.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-6/SalemPocket-build-6.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-5.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-5/SalemPocket-build-5.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-4.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-4/SalemPocket-build-4.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-3.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-3/SalemPocket-build-3.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-21.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-21/SalemPocket-build-21.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SalemPocket-build-20.apk",
+          "url": "https://github.com/Kaelosu/SalemPocket/releases/download/build-20/SalemPocket-build-20.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -44,7 +542,65 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T23:29:27.716441+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-19T10:35:18.870980+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Android engine port for Command & Conquer: Renegade. Public beta. Requires your own PC game files. Tested on Galaxy S26. Gamepad recommended (GXTrust tested).",
+        "latest_release_url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/tag/v0.1.0-beta.1",
+        "latest_release_name": "HHPort RNGD — Public Beta",
+        "release_assets": [
+          {
+            "name": "HHPort-RNGD-0.1.0-beta.1-source.zip",
+            "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1-source.zip",
+            "size": 7913536
+          },
+          {
+            "name": "HHPort-RNGD-0.1.0-beta.1.apk",
+            "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1.apk",
+            "size": 13492844
+          },
+          {
+            "name": "HHPort-RNGD-0.1.0-beta.1.apk.sha256",
+            "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1.apk.sha256",
+            "size": 95
+          }
+        ],
+        "releases": [
+          {
+            "name": "HHPort RNGD — Public Beta",
+            "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/tag/v0.1.0-beta.1",
+            "published_at": "2026-12-18T21:36:18Z",
+            "assets": [
+              {
+                "name": "HHPort-RNGD-0.1.0-beta.1-source.zip",
+                "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1-source.zip",
+                "size": 7913536
+              },
+              {
+                "name": "HHPort-RNGD-0.1.0-beta.1.apk",
+                "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1.apk",
+                "size": 13492844
+              },
+              {
+                "name": "HHPort-RNGD-0.1.0-beta.1.apk.sha256",
+                "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1.apk.sha256",
+                "size": 95
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -57,9 +613,26 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "HHPort-RNGD-0.1.0-beta.1-source.zip",
+          "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "HHPort-RNGD-0.1.0-beta.1.apk",
+          "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "HHPort-RNGD-0.1.0-beta.1.apk.sha256",
+          "url": "https://github.com/BootHollyUp/HHPort-RNGD/releases/download/v0.1.0-beta.1/HHPort-RNGD-0.1.0-beta.1.apk.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -77,7 +650,281 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T23:29:26.019293+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-19T10:35:20.385514+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A modern cross-platform port of Space Rangers HD: A War Apart for Windows, macOS, Linux, Android, iOS, and more.",
+        "latest_release_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261219-002454-63c41056f1fd",
+        "latest_release_name": "Build 2026-12-19 00:24:54 UTC · 63c41056f1fd",
+        "release_assets": [
+          {
+            "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Linux-x86_64.tar.gz",
+            "size": 10776828
+          },
+          {
+            "name": "SpaceRangersHD-Windows-x86_64.zip",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Windows-x86_64.zip",
+            "size": 13072861
+          },
+          {
+            "name": "SpaceRangersHD.apk",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD.apk",
+            "size": 15108854
+          }
+        ],
+        "releases": [
+          {
+            "name": "Build 2026-12-19 00:24:54 UTC · 63c41056f1fd",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261219-002454-63c41056f1fd",
+            "published_at": "2026-12-19T00:31:20Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10776828
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13072861
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD.apk",
+                "size": 15108854
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-18 23:22:03 UTC · 67a1571feea6",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261218-232203-67a1571feea6",
+            "published_at": "2026-12-18T23:34:18Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-232203-67a1571feea6/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10837275
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-232203-67a1571feea6/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13125383
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-232203-67a1571feea6/SpaceRangersHD.apk",
+                "size": 15158006
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-18 18:23:34 UTC · 50e687f66959",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261218-182334-50e687f66959",
+            "published_at": "2026-12-18T18:29:31Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-182334-50e687f66959/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10750669
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-182334-50e687f66959/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13262226
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-182334-50e687f66959/SpaceRangersHD.apk",
+                "size": 14977712
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-18 18:03:13 UTC · f4c53533c1a7",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261218-180313-f4c53533c1a7",
+            "published_at": "2026-12-18T18:09:14Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-180313-f4c53533c1a7/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10750635
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-180313-f4c53533c1a7/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13262226
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-180313-f4c53533c1a7/SpaceRangersHD.apk",
+                "size": 14977712
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-18 16:20:02 UTC · 85b9b37b1d51",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261218-162002-85b9b37b1d51",
+            "published_at": "2026-12-18T16:29:19Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-162002-85b9b37b1d51/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10759097
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-162002-85b9b37b1d51/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13093050
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-162002-85b9b37b1d51/SpaceRangersHD.apk",
+                "size": 14825706
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-18 05:10:19 UTC · 5365253f3c8c",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261218-051019-5365253f3c8c",
+            "published_at": "2026-12-18T05:21:11Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10913766
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13613363
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD.apk",
+                "size": 15530435
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-18 02:50:00 UTC · 323c35096bcc",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261218-025000-323c35096bcc",
+            "published_at": "2026-12-18T02:56:48Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-025000-323c35096bcc/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10880959
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-025000-323c35096bcc/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13579840
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-025000-323c35096bcc/SpaceRangersHD.apk",
+                "size": 15460803
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-17 12:00:23 UTC · cb5f1b90eac1",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261217-120023-cb5f1b90eac1",
+            "published_at": "2026-12-17T12:10:00Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-120023-cb5f1b90eac1/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10880968
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-120023-cb5f1b90eac1/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13579833
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-120023-cb5f1b90eac1/SpaceRangersHD.apk",
+                "size": 15460803
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-17 08:21:38 UTC · ae159a63b24b",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261217-082138-ae159a63b24b",
+            "published_at": "2026-12-17T08:30:13Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-082138-ae159a63b24b/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10880929
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-082138-ae159a63b24b/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13578834
+              },
+              {
+                "name": "SpaceRangersHD.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-082138-ae159a63b24b/SpaceRangersHD.apk",
+                "size": 15460803
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Build 2026-12-17 06:35:24 UTC · 9f251947a52c",
+            "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261217-063524-9f251947a52c",
+            "published_at": "2026-12-17T07:50:28Z",
+            "assets": [
+              {
+                "name": "SpaceRangersHD-Android-arm64.apk",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-063524-9f251947a52c/SpaceRangersHD-Android-arm64.apk",
+                "size": 6752342
+              },
+              {
+                "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-063524-9f251947a52c/SpaceRangersHD-Linux-x86_64.tar.gz",
+                "size": 10880951
+              },
+              {
+                "name": "SpaceRangersHD-Windows-x86_64.zip",
+                "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-063524-9f251947a52c/SpaceRangersHD-Windows-x86_64.zip",
+                "size": 13578826
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -94,10 +941,162 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261219-002454-63c41056f1fd/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-232203-67a1571feea6/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-232203-67a1571feea6/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-232203-67a1571feea6/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-182334-50e687f66959/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-182334-50e687f66959/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-182334-50e687f66959/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-180313-f4c53533c1a7/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-180313-f4c53533c1a7/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-180313-f4c53533c1a7/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-162002-85b9b37b1d51/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-162002-85b9b37b1d51/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-162002-85b9b37b1d51/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-051019-5365253f3c8c/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-025000-323c35096bcc/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-025000-323c35096bcc/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261218-025000-323c35096bcc/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-120023-cb5f1b90eac1/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-120023-cb5f1b90eac1/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-120023-cb5f1b90eac1/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-082138-ae159a63b24b/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-082138-ae159a63b24b/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-082138-ae159a63b24b/SpaceRangersHD.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Android-arm64.apk",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-063524-9f251947a52c/SpaceRangersHD-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SpaceRangersHD-Linux-x86_64.tar.gz",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-063524-9f251947a52c/SpaceRangersHD-Linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceRangersHD-Windows-x86_64.zip",
+          "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261217-063524-9f251947a52c/SpaceRangersHD-Windows-x86_64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -115,7 +1114,89 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T23:29:26.018357+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-19T10:35:22.036363+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native cross-platform (Windows/Linux/macOS) C++20/SDL3 port of Playcard's Cosmic (2000). Requires the original game files; none included. Made with AI tools.",
+        "latest_release_url": "https://github.com/power-pudu/playcard-cosmic-port/releases/tag/v1.0.1",
+        "latest_release_name": "Cosmic 1.0.1",
+        "release_assets": [
+          {
+            "name": "cosmic-1.0.1-linux-x64.tar.gz",
+            "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-linux-x64.tar.gz",
+            "size": 2132145
+          },
+          {
+            "name": "cosmic-1.0.1-macos-universal.zip",
+            "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-macos-universal.zip",
+            "size": 2731076
+          },
+          {
+            "name": "cosmic-1.0.1-windows-x64.zip",
+            "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-windows-x64.zip",
+            "size": 1236342
+          }
+        ],
+        "releases": [
+          {
+            "name": "Cosmic 1.0.1",
+            "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/tag/v1.0.1",
+            "published_at": "2026-12-18T17:33:39Z",
+            "assets": [
+              {
+                "name": "cosmic-1.0.1-linux-x64.tar.gz",
+                "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-linux-x64.tar.gz",
+                "size": 2132145
+              },
+              {
+                "name": "cosmic-1.0.1-macos-universal.zip",
+                "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-macos-universal.zip",
+                "size": 2731076
+              },
+              {
+                "name": "cosmic-1.0.1-windows-x64.zip",
+                "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-windows-x64.zip",
+                "size": 1236342
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Cosmic 1.0.0",
+            "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/tag/v1.0.0",
+            "published_at": "2026-12-18T16:17:09Z",
+            "assets": [
+              {
+                "name": "cosmic-1.0.0-linux-x64.tar.gz",
+                "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.0/cosmic-1.0.0-linux-x64.tar.gz",
+                "size": 2120137
+              },
+              {
+                "name": "cosmic-1.0.0-macos-universal.zip",
+                "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.0/cosmic-1.0.0-macos-universal.zip",
+                "size": 2720649
+              },
+              {
+                "name": "cosmic-1.0.0-windows-x64.zip",
+                "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.0/cosmic-1.0.0-windows-x64.zip",
+                "size": 1226784
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -129,9 +1210,41 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "cosmic-1.0.1-linux-x64.tar.gz",
+          "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "cosmic-1.0.1-macos-universal.zip",
+          "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-macos-universal.zip",
+          "type": "archive"
+        },
+        {
+          "name": "cosmic-1.0.1-windows-x64.zip",
+          "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.1/cosmic-1.0.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "cosmic-1.0.0-linux-x64.tar.gz",
+          "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.0/cosmic-1.0.0-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "cosmic-1.0.0-macos-universal.zip",
+          "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.0/cosmic-1.0.0-macos-universal.zip",
+          "type": "archive"
+        },
+        {
+          "name": "cosmic-1.0.0-windows-x64.zip",
+          "url": "https://github.com/power-pudu/playcard-cosmic-port/releases/download/v1.0.0/cosmic-1.0.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -149,17 +1262,83 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T23:29:22.342581+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-19T10:35:23.615934+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Fable II Pub Games (XBLA) to PC with ReXGlue. No game files included.",
+        "latest_release_url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "Fable II Pub Games Recompiled 0.1.0",
+        "release_assets": [
+          {
+            "name": "FablePubRecomp-v0.1.0-Windows-x64.zip",
+            "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/download/v0.1.0/FablePubRecomp-v0.1.0-Windows-x64.zip",
+            "size": 14046335
+          },
+          {
+            "name": "FablePubRecomp-v0.1.0-Windows-x64.zip.sha256",
+            "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/download/v0.1.0/FablePubRecomp-v0.1.0-Windows-x64.zip.sha256",
+            "size": 103
+          }
+        ],
+        "releases": [
+          {
+            "name": "Fable II Pub Games Recompiled 0.1.0",
+            "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-18T19:03:50Z",
+            "assets": [
+              {
+                "name": "FablePubRecomp-v0.1.0-Windows-x64.zip",
+                "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/download/v0.1.0/FablePubRecomp-v0.1.0-Windows-x64.zip",
+                "size": 14046335
+              },
+              {
+                "name": "FablePubRecomp-v0.1.0-Windows-x64.zip.sha256",
+                "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/download/v0.1.0/FablePubRecomp-v0.1.0-Windows-x64.zip.sha256",
+                "size": 103
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "FablePubRecomp-v0.1.0-Windows-x64.zip",
+          "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/download/v0.1.0/FablePubRecomp-v0.1.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "FablePubRecomp-v0.1.0-Windows-x64.zip.sha256",
+          "url": "https://github.com/Uplinkpro/fable2-pub-games-recomp/releases/download/v0.1.0/FablePubRecomp-v0.1.0-Windows-x64.zip.sha256",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -176,7 +1355,95 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T23:29:22.341840+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-19T10:35:25.098318+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Apple Silicon static recompilation tools for Persona 3: Dancing in Moonlight. Requires your own decrypted PS4 game files.",
+        "latest_release_url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/tag/nightly",
+        "latest_release_name": "Nightly 2026-12-19 90bbf65",
+        "release_assets": [
+          {
+            "name": "bundle-scan.json",
+            "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/bundle-scan.json",
+            "size": 770
+          },
+          {
+            "name": "LICENSE",
+            "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/LICENSE",
+            "size": 18092
+          },
+          {
+            "name": "package.json",
+            "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/package.json",
+            "size": 2556
+          },
+          {
+            "name": "PersonaDancingRecomp-0.1.0-nightly-20261219-90bbf65.zip",
+            "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/PersonaDancingRecomp-0.1.0-nightly-20261219-90bbf65.zip",
+            "size": 23179920
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/SHA256SUMS.txt",
+            "size": 447
+          },
+          {
+            "name": "THIRD_PARTY_NOTICES.md",
+            "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/THIRD_PARTY_NOTICES.md",
+            "size": 21006
+          }
+        ],
+        "releases": [
+          {
+            "name": "Nightly 2026-12-19 90bbf65",
+            "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/tag/nightly",
+            "published_at": "2026-12-19T08:55:41Z",
+            "assets": [
+              {
+                "name": "bundle-scan.json",
+                "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/bundle-scan.json",
+                "size": 770
+              },
+              {
+                "name": "LICENSE",
+                "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/LICENSE",
+                "size": 18092
+              },
+              {
+                "name": "package.json",
+                "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/package.json",
+                "size": 2556
+              },
+              {
+                "name": "PersonaDancingRecomp-0.1.0-nightly-20261219-90bbf65.zip",
+                "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/PersonaDancingRecomp-0.1.0-nightly-20261219-90bbf65.zip",
+                "size": 23179920
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/SHA256SUMS.txt",
+                "size": 447
+              },
+              {
+                "name": "THIRD_PARTY_NOTICES.md",
+                "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/THIRD_PARTY_NOTICES.md",
+                "size": 21006
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -185,8 +1452,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "bundle-scan.json",
+          "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/bundle-scan.json",
+          "type": "other_file"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/LICENSE",
+          "type": "other_file"
+        },
+        {
+          "name": "package.json",
+          "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/package.json",
+          "type": "other_file"
+        },
+        {
+          "name": "PersonaDancingRecomp-0.1.0-nightly-20261219-90bbf65.zip",
+          "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/PersonaDancingRecomp-0.1.0-nightly-20261219-90bbf65.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/download/nightly/THIRD_PARTY_NOTICES.md",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -203,7 +1503,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T23:29:18.538562+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-19T10:35:26.597677+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial reimplementation of SimEarth (Maxis 1990) for Windows and Android tablets, made for touch. Needs your own copy of the game.",
+        "latest_release_url": "https://github.com/olivergrosche/simearth-port/releases/tag/v0.3.0",
+        "latest_release_name": "SimEarth Touch 0.3.0",
+        "release_assets": [
+          {
+            "name": "SimEarthTouch-0.3.0-android.apk",
+            "url": "https://github.com/olivergrosche/simearth-port/releases/download/v0.3.0/SimEarthTouch-0.3.0-android.apk",
+            "size": 172747
+          },
+          {
+            "name": "SimEarthTouch-0.3.0-windows-x64.zip",
+            "url": "https://github.com/olivergrosche/simearth-port/releases/download/v0.3.0/SimEarthTouch-0.3.0-windows-x64.zip",
+            "size": 272884
+          }
+        ],
+        "releases": [
+          {
+            "name": "SimEarth Touch 0.3.0",
+            "url": "https://github.com/olivergrosche/simearth-port/releases/tag/v0.3.0",
+            "published_at": "2026-12-18T21:32:04Z",
+            "assets": [
+              {
+                "name": "SimEarthTouch-0.3.0-android.apk",
+                "url": "https://github.com/olivergrosche/simearth-port/releases/download/v0.3.0/SimEarthTouch-0.3.0-android.apk",
+                "size": 172747
+              },
+              {
+                "name": "SimEarthTouch-0.3.0-windows-x64.zip",
+                "url": "https://github.com/olivergrosche/simearth-port/releases/download/v0.3.0/SimEarthTouch-0.3.0-windows-x64.zip",
+                "size": 272884
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
@@ -222,11 +1570,23 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SimEarthTouch-0.3.0-android.apk",
+          "url": "https://github.com/olivergrosche/simearth-port/releases/download/v0.3.0/SimEarthTouch-0.3.0-android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SimEarthTouch-0.3.0-windows-x64.zip",
+          "url": "https://github.com/olivergrosche/simearth-port/releases/download/v0.3.0/SimEarthTouch-0.3.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -244,7 +1604,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-18T23:29:18.534686+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-19T10:35:28.124905+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "One corner, one crew, the whole map. A bilingual browser strategy game in a fictional 1980s American underworld. Rust, Leptos, Axum.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
