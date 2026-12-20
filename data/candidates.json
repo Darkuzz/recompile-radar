@@ -1,7 +1,315 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T10:41:35.454350+00:00",
+  "last_updated": "2026-12-20T17:06:55.514519+00:00",
   "candidates": [
+    {
+      "title": "VoidTarnished/Ladx.pc-",
+      "url": "https://github.com/VoidTarnished/Ladx.pc-",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-20T12:05:44Z",
+      "summary": "unoffical PC port of links awakening (Gameboy) Note this is a work in progress the game works but im not provinding any game files and im currently porting it to android and maybe steam os.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:42.926621+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "iCleyvin/port-web",
+      "url": "https://github.com/iCleyvin/port-web",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-20T16:22:27Z",
+      "summary": "Get your own copy of a game ready for its Android port, in the browser. Nothing is uploaded.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:42.922513+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser"
+        ],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "LetramChi/kofxi-port",
+      "url": "https://github.com/LetramChi/kofxi-port",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-20T13:36:18Z",
+      "summary": "Native PC port of The King of Fighters XI (Atomiswave) for Windows, Mac and Steam Deck/Linux: rollback netplay with match codes, FT sets and spectators, training tools, replays, low latency and in-game updates. Topics: arcade-port, atomiswave, fighting-game, king-of-fighters, kofxi, recompilation, rollback-netcode",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:41.171984+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "STS78721/SUNHOUND",
+      "url": "https://github.com/STS78721/SUNHOUND",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T14:36:41Z",
+      "summary": "Star Fox running natively on Windows PC — 100% Pure-Rust static recompilation, SM86 Vulkan 1.3 shader compiler, native 4K & SMAA 1x. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:37.742649+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "fredwurd/NightmareOnElmStreetRecomp",
+      "url": "https://github.com/fredwurd/NightmareOnElmStreetRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T15:23:15Z",
+      "summary": "A native Windows port of A Nightmare on Elm Street (USA) for the NES, made by static recompilation with NESRecomp. No game ROM is included. Topics: nes, nesrecomp, nightmare-on-elm-street, recompilation, recomplauncher, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:37.741717+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, windows"
+      ]
+    },
+    {
+      "title": "okokupo/recompilex-gear",
+      "url": "https://github.com/okokupo/recompilex-gear",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T16:19:44Z",
+      "summary": "RecompileX (PS5-to-iOS static recompilation of games you own) plus an in-game gear menu (controller button remap, stick deadzone, chord hotkeys) and Nintendo Switch 2 Pro Controller direct Bluetooth input. Derived from icbto09/RecompileX, licensed GPL-2.0-only.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:37.740753+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "scaryghost666/kr2-recomp",
+      "url": "https://github.com/scaryghost666/kr2-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T16:41:52Z",
+      "summary": "Unofficial native PC port of Fist of the North Star: Ken's Rage 2 (Xbox 360) via ReXGlue static recompilation. Bring your own disc, no game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:37.739842+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "creeperhat4-del/bejeweled3-xbox360ver-vita-port",
+      "url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T16:41:48Z",
+      "summary": "Unofficial PS Vita port of Bejeweled 3 (Xbox 360 version) by static recompilation. Vibecoded. No game files included. Based on bejeweled3-nx and reNut.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:37.738986+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "ZoliQua/Prehistorik-2-Reboot",
+      "url": "https://github.com/ZoliQua/Prehistorik-2-Reboot",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-20T17:04:13Z",
+      "summary": "🦴 Prehistorik 2 (Titus, 1993) reborn — a faithful, reverse-engineered port for macOS and the browser (WebAssembly) with an HD xBR renderer, level select and settings. Bring your own game data. Topics: browser-game, c, dos-game, emscripten, game, game-engine, macos, pixel-art, platformer, prehistorik, prehistorik-2, retro, reverse-engineering, sdl2, titus, webassembly, xbr",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T17:06:33.895745+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "MeWhenINameMyself/SilentHill3-Quest-VR",
       "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR",
@@ -11,7 +319,181 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:26.344493+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T17:06:45.043651+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial VR port of Silent Hill 3 (PC), standalone on Meta Quest, on cutarev's sh3-nx static recompilation with NotGodlikeUwU's PC VR mod findings. Releases on the Releases page, testers wanted. Bring your own copy of the PC game (any 2003 edition).",
+        "latest_release_url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.18",
+        "latest_release_name": "Silent Hill 3 Quest VR 0.1.18",
+        "release_assets": [
+          {
+            "name": "SH3QuestVR-0.1.18-PC.zip",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.18/SH3QuestVR-0.1.18-PC.zip",
+            "size": 46274347
+          },
+          {
+            "name": "SH3QuestVR-0.1.18.apk",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.18/SH3QuestVR-0.1.18.apk",
+            "size": 9858390
+          }
+        ],
+        "releases": [
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.18",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.18",
+            "published_at": "2026-12-06T22:14:09Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.18-PC.zip",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.18/SH3QuestVR-0.1.18-PC.zip",
+                "size": 46274347
+              },
+              {
+                "name": "SH3QuestVR-0.1.18.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.18/SH3QuestVR-0.1.18.apk",
+                "size": 9858390
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.17",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.17",
+            "published_at": "2026-12-06T18:56:07Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.17.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.17/SH3QuestVR-0.1.17.apk",
+                "size": 9856106
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.16",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.16",
+            "published_at": "2026-12-06T18:28:15Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.16.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.16/SH3QuestVR-0.1.16.apk",
+                "size": 9854334
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.15",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.15",
+            "published_at": "2026-12-05T20:50:56Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.15.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.15/SH3QuestVR-0.1.15.apk",
+                "size": 9847062
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.14",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.14",
+            "published_at": "2026-12-05T19:59:19Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.14.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.14/SH3QuestVR-0.1.14.apk",
+                "size": 9843630
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.13",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.13",
+            "published_at": "2026-12-05T19:19:02Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.13.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.13/SH3QuestVR-0.1.13.apk",
+                "size": 9842830
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.12",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.12",
+            "published_at": "2026-12-05T17:58:17Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.12.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.12/SH3QuestVR-0.1.12.apk",
+                "size": 9842102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.11",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.11",
+            "published_at": "2026-11-28T23:36:15Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.11.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.11/SH3QuestVR-0.1.11.apk",
+                "size": 9700062
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.10",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.10",
+            "published_at": "2026-11-28T16:28:46Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.10.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.10/SH3QuestVR-0.1.10.apk",
+                "size": 9680214
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Silent Hill 3 Quest VR 0.1.9",
+            "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/tag/v0.1.9",
+            "published_at": "2026-11-27T19:45:25Z",
+            "assets": [
+              {
+                "name": "SH3QuestVR-0.1.9.apk",
+                "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.9/SH3QuestVR-0.1.9.apk",
+                "size": 9630950
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -24,9 +506,66 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SH3QuestVR-0.1.18-PC.zip",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.18/SH3QuestVR-0.1.18-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SH3QuestVR-0.1.18.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.18/SH3QuestVR-0.1.18.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.17.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.17/SH3QuestVR-0.1.17.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.16.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.16/SH3QuestVR-0.1.16.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.15.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.15/SH3QuestVR-0.1.15.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.14.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.14/SH3QuestVR-0.1.14.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.13.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.13/SH3QuestVR-0.1.13.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.12.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.12/SH3QuestVR-0.1.12.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.11.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.11/SH3QuestVR-0.1.11.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.10.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.10/SH3QuestVR-0.1.10.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SH3QuestVR-0.1.9.apk",
+          "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR/releases/download/v0.1.9/SH3QuestVR-0.1.9.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -44,7 +583,75 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:24.633238+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T17:06:46.710193+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Loader port of Vector (Android, 1.2.0) to the PS Vita. Contains no game code or data; you supply your own APK.",
+        "latest_release_url": "https://github.com/franciscoclou/vector-vita/releases/tag/v1.0",
+        "latest_release_name": "Vector for PS Vita v1.0",
+        "release_assets": [
+          {
+            "name": "make_game_data.py",
+            "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/make_game_data.py",
+            "size": 7304
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/SHA256SUMS.txt",
+            "size": 248
+          },
+          {
+            "name": "Vector-Vita-v1.0.zip",
+            "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector-Vita-v1.0.zip",
+            "size": 1142293
+          },
+          {
+            "name": "Vector.vpk",
+            "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk",
+            "size": 1138641
+          }
+        ],
+        "releases": [
+          {
+            "name": "Vector for PS Vita v1.0",
+            "url": "https://github.com/franciscoclou/vector-vita/releases/tag/v1.0",
+            "published_at": "2026-12-20T13:26:10Z",
+            "assets": [
+              {
+                "name": "make_game_data.py",
+                "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/make_game_data.py",
+                "size": 7304
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/SHA256SUMS.txt",
+                "size": 248
+              },
+              {
+                "name": "Vector-Vita-v1.0.zip",
+                "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector-Vita-v1.0.zip",
+                "size": 1142293
+              },
+              {
+                "name": "Vector.vpk",
+                "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk",
+                "size": 1138641
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -59,10 +666,32 @@
           "ps vita"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "make_game_data.py",
+          "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/make_game_data.py",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Vector-Vita-v1.0.zip",
+          "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector-Vita-v1.0.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Vector.vpk",
+          "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -80,7 +709,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:24.630055+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T17:06:48.063724+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": false,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub вернул 404. Проект не удаляем; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -118,7 +763,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:24.627591+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T17:06:48.664008+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial PS Vita wrapper/port of Swamp Attack (Only v3.0.1!, Android) with touchscreen controls and OpenAL audio. Based on shadowfight2-vita / Supercow Vita port. Requires your own game files.",
+        "latest_release_url": "https://github.com/Lukemcpe/Swamp_Attack2Vita/releases/tag/Beta_0.1",
+        "latest_release_name": "Swamp Attack2Vita  Beta 0.1",
+        "release_assets": [
+          {
+            "name": "SwampAttack.vpk",
+            "url": "https://github.com/Lukemcpe/Swamp_Attack2Vita/releases/download/Beta_0.1/SwampAttack.vpk",
+            "size": 1196664
+          }
+        ],
+        "releases": [
+          {
+            "name": "Swamp Attack2Vita  Beta 0.1",
+            "url": "https://github.com/Lukemcpe/Swamp_Attack2Vita/releases/tag/Beta_0.1",
+            "published_at": "2026-12-20T09:15:44Z",
+            "assets": [
+              {
+                "name": "SwampAttack.vpk",
+                "url": "https://github.com/Lukemcpe/Swamp_Attack2Vita/releases/download/Beta_0.1/SwampAttack.vpk",
+                "size": 1196664
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -133,10 +816,17 @@
           "ps vita"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SwampAttack.vpk",
+          "url": "https://github.com/Lukemcpe/Swamp_Attack2Vita/releases/download/Beta_0.1/SwampAttack.vpk",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -154,7 +844,481 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:22.964958+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T17:06:50.121051+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
+        "latest_release_url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.81",
+        "latest_release_name": "v0.2.81 — Native Mouse Compatibility Hotfix",
+        "release_assets": [
+          {
+            "name": "order1886-go-windows.zip",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-go-windows.zip",
+            "size": 189315155
+          },
+          {
+            "name": "order1886-go-windows.zip.sha256",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-go-windows.zip.sha256",
+            "size": 91
+          },
+          {
+            "name": "order1886-linux-x86_64-v0.2.81.tar.gz",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-linux-x86_64-v0.2.81.tar.gz",
+            "size": 202657693
+          },
+          {
+            "name": "order1886-linux-x86_64-v0.2.81.tar.gz.sha256",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-linux-x86_64-v0.2.81.tar.gz.sha256",
+            "size": 104
+          },
+          {
+            "name": "order1886-win-x86_64-v0.2.81.zip",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-win-x86_64-v0.2.81.zip",
+            "size": 189317969
+          },
+          {
+            "name": "order1886-win-x86_64-v0.2.81.zip.sha256",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-win-x86_64-v0.2.81.zip.sha256",
+            "size": 99
+          },
+          {
+            "name": "release-verification.json",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/release-verification.json",
+            "size": 2833
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.2.81 — Native Mouse Compatibility Hotfix",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.81",
+            "published_at": "2026-12-20T05:01:19Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-go-windows.zip",
+                "size": 189315155
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.81.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-linux-x86_64-v0.2.81.tar.gz",
+                "size": 202657693
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.81.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-linux-x86_64-v0.2.81.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.81.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-win-x86_64-v0.2.81.zip",
+                "size": 189317969
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.81.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-win-x86_64-v0.2.81.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/release-verification.json",
+                "size": 2833
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.80 — Adaptive Memory & Smoothness Update",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.80",
+            "published_at": "2026-12-20T03:36:19Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-go-windows.zip",
+                "size": 189314180
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.80.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-linux-x86_64-v0.2.80.tar.gz",
+                "size": 202665204
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.80.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-linux-x86_64-v0.2.80.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.80.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-win-x86_64-v0.2.80.zip",
+                "size": 189316994
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.80.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-win-x86_64-v0.2.80.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/release-verification.json",
+                "size": 2833
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.80-go-preview.1 — Adaptive Memory Management (Windows experimental preview)",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.80-go-preview.1",
+            "published_at": "2026-12-19T12:11:55Z",
+            "assets": [
+              {
+                "name": "order1886-win-x86_64-v0.2.80-go-preview.1.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80-go-preview.1/order1886-win-x86_64-v0.2.80-go-preview.1.zip",
+                "size": 189304586
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.80-go-preview.1.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80-go-preview.1/order1886-win-x86_64-v0.2.80-go-preview.1.zip.sha256",
+                "size": 112
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80-go-preview.1/release-verification.json",
+                "size": 2801
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "v0.2.79 — Audio & Interface Update",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.79",
+            "published_at": "2026-12-17T14:15:04Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-go-windows.zip",
+                "size": 189050904
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.79.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-linux-x86_64-v0.2.79.tar.gz",
+                "size": 202475897
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.79.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-linux-x86_64-v0.2.79.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.79.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-win-x86_64-v0.2.79.zip",
+                "size": 189053718
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.79.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-win-x86_64-v0.2.79.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/release-verification.json",
+                "size": 2833
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.78 — Campaign Progression & Widescreen Update",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.78",
+            "published_at": "2026-12-17T02:12:24Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-go-windows.zip",
+                "size": 188966604
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.78.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-linux-x86_64-v0.2.78.tar.gz",
+                "size": 202398779
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.78.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-linux-x86_64-v0.2.78.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.78.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-win-x86_64-v0.2.78.zip",
+                "size": 188969418
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.78.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-win-x86_64-v0.2.78.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/release-verification.json",
+                "size": 2833
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.77 — Native PC Mouse Input Update",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.77",
+            "published_at": "2026-12-16T02:53:26Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-go-windows.zip",
+                "size": 188489033
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.77.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-linux-x86_64-v0.2.77.tar.gz",
+                "size": 202014669
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.77.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-linux-x86_64-v0.2.77.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.77.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-win-x86_64-v0.2.77.zip",
+                "size": 188491847
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.77.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-win-x86_64-v0.2.77.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/release-verification.json",
+                "size": 2833
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.76 — Vulkan Stability Update",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.76",
+            "published_at": "2026-12-12T01:51:39Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-go-windows.zip",
+                "size": 189974724
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.76.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-linux-x86_64-v0.2.76.tar.gz",
+                "size": 201792893
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.76.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-linux-x86_64-v0.2.76.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.76.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-win-x86_64-v0.2.76.zip",
+                "size": 189977538
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.76.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-win-x86_64-v0.2.76.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/release-verification.json",
+                "size": 2833
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.75 — Vulkan Stability, Shader Correctness & Settings Persistence Update",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.75",
+            "published_at": "2026-12-09T21:43:40Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-go-windows.zip",
+                "size": 194916818
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.75.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-linux-x86_64-v0.2.75.tar.gz",
+                "size": 201757849
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.75.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-linux-x86_64-v0.2.75.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.75.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-win-x86_64-v0.2.75.zip",
+                "size": 194919632
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.75.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-win-x86_64-v0.2.75.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/release-verification.json",
+                "size": 2833
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.74 — Cheat Stability Hotfix",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.74",
+            "published_at": "2026-12-08T20:24:35Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-go-windows.zip",
+                "size": 200124982
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.74.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-linux-x86_64-v0.2.74.tar.gz",
+                "size": 201769439
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.74.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-linux-x86_64-v0.2.74.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.74.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-win-x86_64-v0.2.74.zip",
+                "size": 200127796
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.74.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-win-x86_64-v0.2.74.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/release-verification.json",
+                "size": 2784
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.73 — Windows Facial Rendering & Visual Stability Update",
+            "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/tag/v0.2.73",
+            "published_at": "2026-12-07T12:31:12Z",
+            "assets": [
+              {
+                "name": "order1886-go-windows.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-go-windows.zip",
+                "size": 200115096
+              },
+              {
+                "name": "order1886-go-windows.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-go-windows.zip.sha256",
+                "size": 91
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.73.tar.gz",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-linux-x86_64-v0.2.73.tar.gz",
+                "size": 201768185
+              },
+              {
+                "name": "order1886-linux-x86_64-v0.2.73.tar.gz.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-linux-x86_64-v0.2.73.tar.gz.sha256",
+                "size": 104
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.73.zip",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-win-x86_64-v0.2.73.zip",
+                "size": 200117910
+              },
+              {
+                "name": "order1886-win-x86_64-v0.2.73.zip.sha256",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-win-x86_64-v0.2.73.zip.sha256",
+                "size": 99
+              },
+              {
+                "name": "release-verification.json",
+                "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/release-verification.json",
+                "size": 2784
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -170,9 +1334,341 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.81.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-linux-x86_64-v0.2.81.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.81.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-linux-x86_64-v0.2.81.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.81.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-win-x86_64-v0.2.81.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.81.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/order1886-win-x86_64-v0.2.81.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.81/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.80.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-linux-x86_64-v0.2.80.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.80.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-linux-x86_64-v0.2.80.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.80.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-win-x86_64-v0.2.80.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.80.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/order1886-win-x86_64-v0.2.80.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.80-go-preview.1.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80-go-preview.1/order1886-win-x86_64-v0.2.80-go-preview.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.80-go-preview.1.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80-go-preview.1/order1886-win-x86_64-v0.2.80-go-preview.1.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.80-go-preview.1/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.79.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-linux-x86_64-v0.2.79.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.79.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-linux-x86_64-v0.2.79.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.79.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-win-x86_64-v0.2.79.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.79.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/order1886-win-x86_64-v0.2.79.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.79/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.78.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-linux-x86_64-v0.2.78.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.78.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-linux-x86_64-v0.2.78.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.78.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-win-x86_64-v0.2.78.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.78.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/order1886-win-x86_64-v0.2.78.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.78/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.77.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-linux-x86_64-v0.2.77.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.77.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-linux-x86_64-v0.2.77.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.77.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-win-x86_64-v0.2.77.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.77.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/order1886-win-x86_64-v0.2.77.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.77/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.76.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-linux-x86_64-v0.2.76.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.76.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-linux-x86_64-v0.2.76.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.76.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-win-x86_64-v0.2.76.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.76.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/order1886-win-x86_64-v0.2.76.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.76/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.75.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-linux-x86_64-v0.2.75.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.75.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-linux-x86_64-v0.2.75.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.75.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-win-x86_64-v0.2.75.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.75.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/order1886-win-x86_64-v0.2.75.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.75/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.74.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-linux-x86_64-v0.2.74.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.74.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-linux-x86_64-v0.2.74.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.74.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-win-x86_64-v0.2.74.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.74.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/order1886-win-x86_64-v0.2.74.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.74/release-verification.json",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-go-windows.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-go-windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-go-windows.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-go-windows.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.73.tar.gz",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-linux-x86_64-v0.2.73.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-linux-x86_64-v0.2.73.tar.gz.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-linux-x86_64-v0.2.73.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.73.zip",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-win-x86_64-v0.2.73.zip",
+          "type": "archive"
+        },
+        {
+          "name": "order1886-win-x86_64-v0.2.73.zip.sha256",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/order1886-win-x86_64-v0.2.73.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "release-verification.json",
+          "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/releases/download/v0.2.73/release-verification.json",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 6,
       "relevance_status": "promising",
@@ -190,17 +1686,258 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:19.405063+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-20T17:06:51.520449+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Breath of Fire (SNES) recompiled to native PC: widescreen up to 32:9, smooth motion, shaders, randomizer, Archipelago, Field Guide automap, jukebox, music packs, translations, RetroAchievements, Definitive Edition names and more. Bring your own ROM.",
+        "latest_release_url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.2.3",
+        "latest_release_name": "v0.2.3",
+        "release_assets": [
+          {
+            "name": "breathoffire-0.2.3-windows-x64.zip",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.3/breathoffire-0.2.3-windows-x64.zip",
+            "size": 30941640
+          },
+          {
+            "name": "breathoffire-0.2.3-windows-x64.zip.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.3/breathoffire-0.2.3-windows-x64.zip.sha256",
+            "size": 101
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.2.3",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.2.3",
+            "published_at": "2026-12-20T14:32:45Z",
+            "assets": [
+              {
+                "name": "breathoffire-0.2.3-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.3/breathoffire-0.2.3-windows-x64.zip",
+                "size": 30941640
+              },
+              {
+                "name": "breathoffire-0.2.3-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.3/breathoffire-0.2.3-windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.2",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.2.2",
+            "published_at": "2026-12-20T04:47:37Z",
+            "assets": [
+              {
+                "name": "breathoffire-0.2.2-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.2/breathoffire-0.2.2-windows-x64.zip",
+                "size": 30914029
+              },
+              {
+                "name": "breathoffire-0.2.2-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.2/breathoffire-0.2.2-windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.1",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.2.1",
+            "published_at": "2026-12-20T04:08:46Z",
+            "assets": [
+              {
+                "name": "breathoffire-0.2.1-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.1/breathoffire-0.2.1-windows-x64.zip",
+                "size": 30913676
+              },
+              {
+                "name": "breathoffire-0.2.1-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.1/breathoffire-0.2.1-windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.0",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.2.0",
+            "published_at": "2026-12-20T02:39:32Z",
+            "assets": [
+              {
+                "name": "breathoffire-0.2.0-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.0/breathoffire-0.2.0-windows-x64.zip",
+                "size": 30913897
+              },
+              {
+                "name": "breathoffire-0.2.0-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.0/breathoffire-0.2.0-windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire Recompiled 0.1.2",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.1.2",
+            "published_at": "2026-12-19T17:33:31Z",
+            "assets": [
+              {
+                "name": "breathoffire-0.1.2-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.2/breathoffire-0.1.2-windows-x64.zip",
+                "size": 30131919
+              },
+              {
+                "name": "breathoffire-0.1.2-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.2/breathoffire-0.1.2-windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire Recompiled 0.1.1",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-19T17:17:52Z",
+            "assets": [
+              {
+                "name": "breathoffire-0.1.1-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.1/breathoffire-0.1.1-windows-x64.zip",
+                "size": 30130400
+              },
+              {
+                "name": "breathoffire-0.1.1-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.1/breathoffire-0.1.1-windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire Recompiled 0.1.0",
+            "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-19T16:58:40Z",
+            "assets": [
+              {
+                "name": "breathoffire-0.1.0-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.0/breathoffire-0.1.0-windows-x64.zip",
+                "size": 30115953
+              },
+              {
+                "name": "breathoffire-0.1.0-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.0/breathoffire-0.1.0-windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "native pc"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "breathoffire-0.2.3-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.3/breathoffire-0.2.3-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire-0.2.3-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.3/breathoffire-0.2.3-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire-0.2.2-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.2/breathoffire-0.2.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire-0.2.2-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.2/breathoffire-0.2.2-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire-0.2.1-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.1/breathoffire-0.2.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire-0.2.1-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.1/breathoffire-0.2.1-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire-0.2.0-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.0/breathoffire-0.2.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire-0.2.0-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.2.0/breathoffire-0.2.0-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire-0.1.2-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.2/breathoffire-0.1.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire-0.1.2-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.2/breathoffire-0.1.2-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire-0.1.1-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.1/breathoffire-0.1.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire-0.1.1-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.1/breathoffire-0.1.1-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire-0.1.0-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.0/breathoffire-0.1.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire-0.1.0-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.1.0/breathoffire-0.1.0-windows-x64.zip.sha256",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -217,7 +1954,131 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:19.404348+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T17:06:52.855589+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Ghost Squad (Sega Chihiro arcade) to native Windows and Linux. Features: widescreen · up to 8x resolution · Vulkan / OpenGL · IC cards · lightguns, Wiimotes and gamepads · DualSense adaptive triggers · recoil outputs · cheats. No game data included.",
+        "latest_release_url": "https://github.com/KG2G/ghostsquad-recomp/releases/tag/v0.1.4",
+        "latest_release_name": "v0.1.4",
+        "release_assets": [
+          {
+            "name": "GhostSquad-recomp-windows-x64.exe",
+            "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.4/GhostSquad-recomp-windows-x64.exe",
+            "size": 41271296
+          },
+          {
+            "name": "GhostSquad-recomp-x86_64.AppImage",
+            "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.4/GhostSquad-recomp-x86_64.AppImage",
+            "size": 12700152
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.4",
+            "url": "https://github.com/KG2G/ghostsquad-recomp/releases/tag/v0.1.4",
+            "published_at": "2026-12-20T07:31:46Z",
+            "assets": [
+              {
+                "name": "GhostSquad-recomp-windows-x64.exe",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.4/GhostSquad-recomp-windows-x64.exe",
+                "size": 41271296
+              },
+              {
+                "name": "GhostSquad-recomp-x86_64.AppImage",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.4/GhostSquad-recomp-x86_64.AppImage",
+                "size": 12700152
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.3",
+            "url": "https://github.com/KG2G/ghostsquad-recomp/releases/tag/v0.1.3",
+            "published_at": "2026-12-20T03:27:47Z",
+            "assets": [
+              {
+                "name": "GhostSquad-recomp-windows-x64.exe",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.3/GhostSquad-recomp-windows-x64.exe",
+                "size": 39367680
+              },
+              {
+                "name": "GhostSquad-recomp-x86_64.AppImage",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.3/GhostSquad-recomp-x86_64.AppImage",
+                "size": 12605944
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.2",
+            "url": "https://github.com/KG2G/ghostsquad-recomp/releases/tag/v0.1.2",
+            "published_at": "2026-12-19T03:17:25Z",
+            "assets": [
+              {
+                "name": "GhostSquad-recomp-windows-x64.exe",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.2/GhostSquad-recomp-windows-x64.exe",
+                "size": 39258112
+              },
+              {
+                "name": "GhostSquad-recomp-x86_64.AppImage",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.2/GhostSquad-recomp-x86_64.AppImage",
+                "size": 12540408
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.1",
+            "url": "https://github.com/KG2G/ghostsquad-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-19T00:09:21Z",
+            "assets": [
+              {
+                "name": "GhostSquad-recomp-windows-x64.exe",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.1/GhostSquad-recomp-windows-x64.exe",
+                "size": 39257088
+              },
+              {
+                "name": "GhostSquad-recomp-x86_64.AppImage",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.1/GhostSquad-recomp-x86_64.AppImage",
+                "size": 12544504
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/KG2G/ghostsquad-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-18T22:13:40Z",
+            "assets": [
+              {
+                "name": "GhostSquad-recomp-windows-x64.exe",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.0/GhostSquad-recomp-windows-x64.exe",
+                "size": 36717056
+              },
+              {
+                "name": "GhostSquad-recomp-x86_64.AppImage",
+                "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.0/GhostSquad-recomp-x86_64.AppImage",
+                "size": 12438008
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -231,9 +2092,61 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "GhostSquad-recomp-windows-x64.exe",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.4/GhostSquad-recomp-windows-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "GhostSquad-recomp-x86_64.AppImage",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.4/GhostSquad-recomp-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "GhostSquad-recomp-windows-x64.exe",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.3/GhostSquad-recomp-windows-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "GhostSquad-recomp-x86_64.AppImage",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.3/GhostSquad-recomp-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "GhostSquad-recomp-windows-x64.exe",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.2/GhostSquad-recomp-windows-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "GhostSquad-recomp-x86_64.AppImage",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.2/GhostSquad-recomp-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "GhostSquad-recomp-windows-x64.exe",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.1/GhostSquad-recomp-windows-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "GhostSquad-recomp-x86_64.AppImage",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.1/GhostSquad-recomp-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "GhostSquad-recomp-windows-x64.exe",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.0/GhostSquad-recomp-windows-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "GhostSquad-recomp-x86_64.AppImage",
+          "url": "https://github.com/KG2G/ghostsquad-recomp/releases/download/v0.1.0/GhostSquad-recomp-x86_64.AppImage",
+          "type": "desktop_package"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -251,7 +2164,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T10:41:19.403551+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T17:06:54.226083+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Armored Core: For Answer native PC static recompilation port (ReXGlue v0.15.0) with D3D12 enhancements and Windows launcher - no game files included.",
+        "latest_release_url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/tag/v0.1.1",
+        "latest_release_name": "AC:FA Recomp v0.1.1",
+        "release_assets": [
+          {
+            "name": "ACFA-Recomp-v0.1.1-win-x64.zip",
+            "url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/download/v0.1.1/ACFA-Recomp-v0.1.1-win-x64.zip",
+            "size": 23860992
+          }
+        ],
+        "releases": [
+          {
+            "name": "AC:FA Recomp v0.1.1",
+            "url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-20T08:53:34Z",
+            "assets": [
+              {
+                "name": "ACFA-Recomp-v0.1.1-win-x64.zip",
+                "url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/download/v0.1.1/ACFA-Recomp-v0.1.1-win-x64.zip",
+                "size": 23860992
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "AC:FA Recomp v0.1.0",
+            "url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-20T08:08:01Z",
+            "assets": [
+              {
+                "name": "ACFA-Recomp-v0.1.0-win-x64.zip",
+                "url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/download/v0.1.0/ACFA-Recomp-v0.1.0-win-x64.zip",
+                "size": 23860772
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -265,9 +2230,21 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ACFA-Recomp-v0.1.1-win-x64.zip",
+          "url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/download/v0.1.1/ACFA-Recomp-v0.1.1-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ACFA-Recomp-v0.1.0-win-x64.zip",
+          "url": "https://github.com/fromsoftserve/ACFA-Recomp/releases/download/v0.1.0/ACFA-Recomp-v0.1.0-win-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
