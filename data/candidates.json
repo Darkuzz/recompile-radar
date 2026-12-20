@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T22:54:21.811005+00:00",
+  "last_updated": "2026-12-20T10:41:35.454350+00:00",
   "candidates": [
     {
-      "title": "VictorGNW/MoonfallCurse-Android",
-      "url": "https://github.com/VictorGNW/MoonfallCurse-Android",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-19T17:06:49Z",
-      "summary": "Experimental port of Majora’s Mask 3D for Android ARM64, featuring TriAevum, Vulkan, and touch controls. Requires your own copy of the game. Topics: android, arm64, majoras-mask, panvk, triaevum, turnip, vulkan",
+      "title": "MeWhenINameMyself/SilentHill3-Quest-VR",
+      "url": "https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-18T20:36:03Z",
+      "summary": "Unofficial VR port of Silent Hill 3 (PC), standalone on Meta Quest, on cutarev's sh3-nx static recompilation with NotGodlikeUwU's PC VR mod findings. Releases on the Releases page, testers wanted. Bring your own copy of the PC game (any 2003 edition). Topics: android, meta-quest, openxr, quest, quest-3, recompilation, sidequest, silent-hill, silent-hill-3, virtual-reality, vr-mod",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-19T22:54:06.182793+00:00",
+      "found_at": "2026-12-20T10:41:26.344493+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -28,22 +28,58 @@
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
       ],
-      "relevance_score": 5,
+      "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "guillaumemonet/agony-java",
-      "url": "https://github.com/guillaumemonet/agony-java",
+      "title": "franciscoclou/vector-vita",
+      "url": "https://github.com/franciscoclou/vector-vita",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-19T20:26:12Z",
-      "summary": "Java port of Agony (Psygnosis/Art & Magic, 1992) for Windows and Android, reading the original Amiga disks — downloaded and checked by amiga-port-kit Topics: adf, amiga, amiga-port-kit, android, eloane-studio, game, game-preservation, java, jpackage, lwjgl, port, psygnosis, retro-gaming, reverse-engineering, shmup",
+      "published": "2026-12-20T03:30:21Z",
+      "summary": "Loader port of Vector (Android, 1.2.0) to the PS Vita. Contains no game code or data; you supply your own APK.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-19T22:54:06.181507+00:00",
+      "found_at": "2026-12-20T10:41:24.633238+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "zwaetschge/rollercoaster-tycoon-android",
+      "url": "https://github.com/zwaetschge/rollercoaster-tycoon-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-20T08:46:22Z",
+      "summary": "Clean-room Android (arm64-v8a) port of RollerCoaster Tycoon Deluxe (GOG Windows) — Cranelift Lazy JIT + self-built AOT, OpenGL ES 3, SDL3 — Bring Your Own Game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:24.630055+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -53,7 +89,8 @@
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
-          "android"
+          "android",
+          "arm64-v8a"
         ],
         "pc_terms": [
           "windows"
@@ -73,6 +110,524 @@
       ]
     },
     {
+      "title": "Lukemcpe/Swamp_Attack2Vita",
+      "url": "https://github.com/Lukemcpe/Swamp_Attack2Vita",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-20T09:35:34Z",
+      "summary": "Unofficial PS Vita wrapper/port of Swamp Attack (Only v3.0.1!, Android) with touchscreen controls and OpenAL audio. Based on shadowfight2-vita / Supercow Vita port. Requires your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:24.627591+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
+      "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-20T05:03:29Z",
+      "summary": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required. Topics: game-preservation, linux, native-mouse, native-port, pc-port, shadps4, the-order-1886, the-order-1886-pc, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:22.964958+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, gameplay, windows, linux"
+      ]
+    },
+    {
+      "title": "rages4calm/BreathOfFireSNESRecomp",
+      "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T07:15:53Z",
+      "summary": "Static recompilation of Breath of Fire (SNES) with snesrecomp. No ROM or game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:19.405063+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom"
+      ]
+    },
+    {
+      "title": "KG2G/ghostsquad-recomp",
+      "url": "https://github.com/KG2G/ghostsquad-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T07:31:46Z",
+      "summary": "Static recompilation of Ghost Squad (Sega Chihiro arcade) to native Windows and Linux. Features: widescreen · up to 8x resolution · Vulkan / OpenGL · IC cards · lightguns, Wiimotes and gamepads · DualSense adaptive triggers · recoil outputs · cheats. No game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:19.404348+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "fromsoftserve/ACFA-Recomp",
+      "url": "https://github.com/fromsoftserve/ACFA-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T08:46:51Z",
+      "summary": "Armored Core: For Answer native PC static recompilation port (ReXGlue v0.15.0) with D3D12 enhancements and Windows launcher - no game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:19.403551+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "idlebg/StarfighterWebGL",
+      "url": "https://github.com/idlebg/StarfighterWebGL",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-20T10:32:09Z",
+      "summary": "Browser remake study of Star Fighter (3DO, 1995): carve mountains with your laser, flatten bases, collect crystals. Game rules ported from the released original source; all visuals and sound generated in the browser. three.js / WebGL2, no build step. Topics: 3do, browser-game, flight-game, game, game-preservation, javascript, procedural-generation, remake, retro-gaming, star-fighter, threejs, webgl, webgl2",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:17.749363+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webgl",
+        "Источник специализируется на портах; требуется проверить сам проект",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "dasarivamsikrishna07/Block-Puzzle-Game",
+      "url": "https://github.com/dasarivamsikrishna07/Block-Puzzle-Game",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-20T09:23:48Z",
+      "summary": "Neon Blocks: a falling-block puzzle in Pygame with particles, power-ups and mobile controls. Plays in the browser via WebAssembly. Topics: game, github-pages, pygame, pygbag, python, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:15.460794+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Liux1663/3am-security-booth",
+      "url": "https://github.com/Liux1663/3am-security-booth",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-20T06:16:07Z",
+      "summary": "3:00 AM Security Booth — Live-action Chinese psychological horror HTML5 game (Play in browser)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T10:41:13.784388+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "html5",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser, html5",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "VictorGNW/MoonfallCurse-Android",
+      "url": "https://github.com/VictorGNW/MoonfallCurse-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-19T17:06:49Z",
+      "summary": "Experimental port of Majora’s Mask 3D for Android ARM64, featuring TriAevum, Vulkan, and touch controls. Requires your own copy of the game. Topics: android, arm64, majoras-mask, panvk, triaevum, turnip, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T22:54:06.182793+00:00",
+      "check": {
+        "checked_at": "2026-12-20T10:41:28.178213+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "MM3D-Android",
+        "description": "Experimental port of Majora’s Mask 3D for Android ARM64, featuring TriAevum, Vulkan, and touch controls. Requires your own copy of the game.",
+        "latest_release_url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/tag/v0.5.2",
+        "latest_release_name": "Moonfall Curse Android 0.5.2",
+        "release_assets": [
+          {
+            "name": "CHANGELOG.md",
+            "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/CHANGELOG.md",
+            "size": 2063
+          },
+          {
+            "name": "Moonfall-Curse-0.5.2-arm64.apk",
+            "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/Moonfall-Curse-0.5.2-arm64.apk",
+            "size": 335393075
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/SHA256SUMS.txt",
+            "size": 176
+          }
+        ],
+        "releases": [
+          {
+            "name": "Moonfall Curse Android 0.5.2",
+            "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/tag/v0.5.2",
+            "published_at": "2026-12-19T16:40:50Z",
+            "assets": [
+              {
+                "name": "CHANGELOG.md",
+                "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/CHANGELOG.md",
+                "size": 2063
+              },
+              {
+                "name": "Moonfall-Curse-0.5.2-arm64.apk",
+                "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/Moonfall-Curse-0.5.2-arm64.apk",
+                "size": 335393075
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/SHA256SUMS.txt",
+                "size": 176
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Moonfall Curse Android 0.5.1",
+            "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/tag/v0.5.1",
+            "published_at": "2026-12-13T16:04:10Z",
+            "assets": [
+              {
+                "name": "CHANGELOG.md",
+                "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/CHANGELOG.md",
+                "size": 3263
+              },
+              {
+                "name": "Moonfall-Curse-0.5.1-arm64.apk",
+                "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/Moonfall-Curse-0.5.1-arm64.apk",
+                "size": 331167995
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/SHA256SUMS.txt",
+                "size": 176
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "CHANGELOG.md",
+          "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/CHANGELOG.md",
+          "type": "other_file"
+        },
+        {
+          "name": "Moonfall-Curse-0.5.2-arm64.apk",
+          "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/Moonfall-Curse-0.5.2-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "CHANGELOG.md",
+          "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/CHANGELOG.md",
+          "type": "other_file"
+        },
+        {
+          "name": "Moonfall-Curse-0.5.1-arm64.apk",
+          "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/Moonfall-Curse-0.5.1-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "guillaumemonet/agony-java",
+      "url": "https://github.com/guillaumemonet/agony-java",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-19T20:26:12Z",
+      "summary": "Java port of Agony (Psygnosis/Art & Magic, 1992) for Windows and Android, reading the original Amiga disks — downloaded and checked by amiga-port-kit Topics: adf, amiga, amiga-port-kit, android, eloane-studio, game, game-preservation, java, jpackage, lwjgl, port, psygnosis, retro-gaming, reverse-engineering, shmup",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-19T22:54:06.181507+00:00",
+      "check": {
+        "checked_at": "2026-12-20T10:41:29.501834+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Java port of Agony (Psygnosis/Art & Magic, 1992) for Windows and Android, reading the original Amiga disks — downloaded and checked by amiga-port-kit",
+        "latest_release_url": "https://github.com/guillaumemonet/agony-java/releases/tag/v1.2.0",
+        "latest_release_name": "Agony 1.2.0 — Renderings, gamepads, new touch pad",
+        "release_assets": [
+          {
+            "name": "Agony-1.2.0-android.apk",
+            "url": "https://github.com/guillaumemonet/agony-java/releases/download/v1.2.0/Agony-1.2.0-android.apk",
+            "size": 874579
+          },
+          {
+            "name": "Agony-1.2.0-windows-x64.zip",
+            "url": "https://github.com/guillaumemonet/agony-java/releases/download/v1.2.0/Agony-1.2.0-windows-x64.zip",
+            "size": 29257858
+          }
+        ],
+        "releases": [
+          {
+            "name": "Agony 1.2.0 — Renderings, gamepads, new touch pad",
+            "url": "https://github.com/guillaumemonet/agony-java/releases/tag/v1.2.0",
+            "published_at": "2026-12-19T18:36:29Z",
+            "assets": [
+              {
+                "name": "Agony-1.2.0-android.apk",
+                "url": "https://github.com/guillaumemonet/agony-java/releases/download/v1.2.0/Agony-1.2.0-android.apk",
+                "size": 874579
+              },
+              {
+                "name": "Agony-1.2.0-windows-x64.zip",
+                "url": "https://github.com/guillaumemonet/agony-java/releases/download/v1.2.0/Agony-1.2.0-windows-x64.zip",
+                "size": 29257858
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Agony-1.2.0-android.apk",
+          "url": "https://github.com/guillaumemonet/agony-java/releases/download/v1.2.0/Agony-1.2.0-android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Agony-1.2.0-windows-x64.zip",
+          "url": "https://github.com/guillaumemonet/agony-java/releases/download/v1.2.0/Agony-1.2.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
       "title": "lorenzomp7/DatBoiDatGame",
       "url": "https://github.com/lorenzomp7/DatBoiDatGame",
       "source_name": "GitHub: Android ports",
@@ -81,7 +636,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-19T22:54:06.178717+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T10:41:30.917981+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native 64-bit Android port of Dat Boi - Dat Game, in Java and OpenGL ES 2.0 with no native libraries: the original game's graphics, physics and audio, plus extra MLG and Backflip modes and progress export/import.",
+        "latest_release_url": "https://github.com/lorenzomp7/DatBoiDatGame/releases/tag/latest-build",
+        "latest_release_name": "Latest build",
+        "release_assets": [
+          {
+            "name": "DatBoi.apk",
+            "url": "https://github.com/lorenzomp7/DatBoiDatGame/releases/download/latest-build/DatBoi.apk",
+            "size": 26532088
+          }
+        ],
+        "releases": [
+          {
+            "name": "Latest build",
+            "url": "https://github.com/lorenzomp7/DatBoiDatGame/releases/tag/latest-build",
+            "published_at": "2026-12-19T22:08:07Z",
+            "assets": [
+              {
+                "name": "DatBoi.apk",
+                "url": "https://github.com/lorenzomp7/DatBoiDatGame/releases/download/latest-build/DatBoi.apk",
+                "size": 26532088
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -95,9 +688,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "DatBoi.apk",
+          "url": "https://github.com/lorenzomp7/DatBoiDatGame/releases/download/latest-build/DatBoi.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -115,7 +715,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-19T22:54:00.900290+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T10:41:32.247521+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Sega Bass Fishing (Dreamcast) as a native Windows game: static recompilation, bring your own disc. Unofficial fan project.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Не удалось проверить релизы (HTTP 403).",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -148,7 +765,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-19T22:54:00.899824+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T10:41:33.412207+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -175,7 +808,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-19T22:54:00.899257+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T10:41:33.921575+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -208,7 +857,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-19T22:54:00.898569+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T10:41:34.433499+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -241,7 +906,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-19T22:53:57.125336+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T10:41:34.944342+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
