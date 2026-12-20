@@ -1,7 +1,283 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T17:06:55.514519+00:00",
+  "last_updated": "2026-12-20T23:17:48.686197+00:00",
   "candidates": [
+    {
+      "title": "DevBummer/DeadBlockRecomp",
+      "url": "https://github.com/DevBummer/DeadBlockRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T20:01:17Z",
+      "summary": "Native Windows x64 static recompilation of Dead Block (Xbox 360 / XBLA, Title ID 58410B48) built with ReXGlue SDK. No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:42.276129+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Endprodukt/thrill-drive-3-recomp",
+      "url": "https://github.com/Endprodukt/thrill-drive-3-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T20:15:12Z",
+      "summary": "Static recompilation of Konami's Thrill Drive 3 (Python 2 arcade, PS2-based) to native Windows code - no game data included",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:42.275584+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Buyukcaglar/nfspu",
+      "url": "https://github.com/Buyukcaglar/nfspu",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T20:34:33Z",
+      "summary": "Need for Speed: Porsche Unleashed (with Verok's patch v1.0.6) native port for Windows, PS3 and PS Vita (static recompilation; bring your own game)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:42.275013+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "digitalpigskin/college-football-2004",
+      "url": "https://github.com/digitalpigskin/college-football-2004",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T22:57:53Z",
+      "summary": "Native PC static recompilation of NCAA Football 2004 (original Xbox). No game code or assets included; bring your own disc. Topics: college-football, linux, recompilation, reverse-engineering, static-recompilation, vulkan, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:42.274362+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "digitalpigskin/punch-evening-part-3",
+      "url": "https://github.com/digitalpigskin/punch-evening-part-3",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T22:45:10Z",
+      "summary": "Native PC static recompilation of Fight Night Round 3 (original Xbox) for Linux and Windows. No game code or assets included; bring your own disc. Topics: direct3d12, linux, original-xbox, static-recompilation, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:42.273652+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "Buyukcaglar/nfs4",
+      "url": "https://github.com/Buyukcaglar/nfs4",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T22:11:31Z",
+      "summary": "Need for Speed: High Stakes native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:42.273018+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "LUCKYnWILD/Lucky-and-Wild-Reloaded-HD",
+      "url": "https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-20T22:57:31Z",
+      "summary": "A static recompilation of Namco's 1993 arcade game **Lucky & Wild** (Namco System 2) for Windows PC. The game's 68000 program is translated from your own ROM into C and compiled into a native Windows program, with resolution scaling up to 4K, a GPU or CPU renderer, keyboard, mouse, Sinden lightgun, controller and racing wheel support.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:42.272255+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, windows"
+      ]
+    },
+    {
+      "title": "sootboot12-hub/bibo.js",
+      "url": "https://github.com/sootboot12-hub/bibo.js",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-20T21:55:52Z",
+      "summary": "Zero-install 6DoF WebAR game & SDK powered by a 17 KB no_std Rust/Wasm VIO engine, in-browser YOLOv10n, and an MCP server for QR-shareable trails. Topics: ar, browser-game, indie-game, mcp, no-std, open-source-game, rust, threejs, vio, wasm, webar, webassembly, webxr, yolo",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-20T23:17:38.346528+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "VoidTarnished/Ladx.pc-",
       "url": "https://github.com/VoidTarnished/Ladx.pc-",
@@ -11,7 +287,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:42.926621+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:44.301556+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -48,7 +340,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:42.922513+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:44.852674+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
@@ -86,7 +394,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:41.171984+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:45.398861+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -122,7 +446,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:37.742649+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:45.948998+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -155,7 +495,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:37.741717+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:46.499652+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -188,7 +544,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:37.740753+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:47.045594+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
@@ -219,7 +591,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:37.739842+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:47.592792+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -253,7 +641,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-20T17:06:37.738986+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-20T23:17:48.139814+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
