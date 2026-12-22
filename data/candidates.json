@@ -1,7 +1,232 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21T12:49:40.039042+00:00",
+  "last_updated": "2026-12-22T02:02:08.128108+00:00",
   "candidates": [
+    {
+      "title": "rudiakito-tech/Stronghold-new-porting",
+      "url": "https://github.com/rudiakito-tech/Stronghold-new-porting",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-21T15:51:12Z",
+      "summary": "Native Android ARM64 ports of Stronghold HD, Crusader and Crusader Extreme via static PC recompilation. Original game files required.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-22T02:01:54.558169+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, android"
+      ]
+    },
+    {
+      "title": "gizlet/installer-port",
+      "url": "https://github.com/gizlet/installer-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-22T00:32:10Z",
+      "summary": "Gizlet OS Store installer for PC / Android port game launchers",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-22T02:01:52.731597+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "jhoward-embedded/battle-realms-android-public",
+      "url": "https://github.com/jhoward-embedded/battle-realms-android-public",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-22T00:36:54Z",
+      "summary": "Battle Realms Android port - public APK downloads, game mechanics and controls",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-22T02:01:52.730751+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "lbk2907/FrequencyMissing",
+      "url": "https://github.com/lbk2907/FrequencyMissing",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-22T01:53:03Z",
+      "summary": "An unofficial, faithful Windows port of Frequency Missing, the audio adventure game for Android by the University of Skövde, with mouse and keyboard controls added, made so that the game can still be played and remembered.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-22T02:01:52.729142+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "flamacore/redalert2-recomp-hd",
+      "url": "https://github.com/flamacore/redalert2-recomp-hd",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-21T23:54:05Z",
+      "summary": "HD-2D lighting and ray tracing for Red Alert 2 and Yuri's Revenge: sun and light shadows, ray-traced AO, bounced light and water reflections, built into sp00nznet's static recompilation. Bring your own game. Topics: command-and-conquer, directx12, hd-2d, ray-tracing, red-alert-2, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-22T02:01:47.098511+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Thumos96/ddr-ultramix2-recomp",
+      "url": "https://github.com/Thumos96/ddr-ultramix2-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-22T00:50:02Z",
+      "summary": "A static recompilation of the Xbox game Dance Dance Revolution Ultramix 2 to native code.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-22T02:01:47.097740+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed",
+      "url": "https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-22T01:59:56Z",
+      "summary": "A static recompilation of Sandlot's 2010 Wii game Zangeki no Reginleiv for Windows PC. The game's PowerPC program is translated from your own disc into C and compiled into a native Windows program, with 4K visuals, a steady 60 fps, gamepad and keyboard-and-mouse controls, and real Wii Remotes through a Mayflash DolphinBar.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-22T02:01:47.096935+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
     {
       "title": "zin914/hatintime-android",
       "url": "https://github.com/zin914/hatintime-android",
@@ -11,7 +236,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:26.459814+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:01:56.532009+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Build-it-yourself Android (arm64) port of the PC game A Hat in Time via static recompilation - bring your own copy, no game files included",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -45,7 +287,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:24.317768+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:01:57.955277+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Build your own hotline miami android port.(Or hand it to your favorite AI agent with the packed prompt ig) this does not include the game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -79,7 +338,112 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:24.316134+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:01:59.368950+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A native engine reimplementation port of the mobile game Prince of Persia: Time Run for PC and Android.",
+        "latest_release_url": "https://github.com/GMPranav/pop-time-run-relooped/releases/tag/v1.3",
+        "latest_release_name": "v1.3",
+        "release_assets": [
+          {
+            "name": "TimeRun-Relooped-v1.3-android-arm64.apk",
+            "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.3/TimeRun-Relooped-v1.3-android-arm64.apk",
+            "size": 4670207
+          },
+          {
+            "name": "TimeRun-Relooped-v1.3-windows-x64.zip",
+            "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.3/TimeRun-Relooped-v1.3-windows-x64.zip",
+            "size": 6054234
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.3",
+            "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/tag/v1.3",
+            "published_at": "2026-12-21T09:54:15Z",
+            "assets": [
+              {
+                "name": "TimeRun-Relooped-v1.3-android-arm64.apk",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.3/TimeRun-Relooped-v1.3-android-arm64.apk",
+                "size": 4670207
+              },
+              {
+                "name": "TimeRun-Relooped-v1.3-windows-x64.zip",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.3/TimeRun-Relooped-v1.3-windows-x64.zip",
+                "size": 6054234
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.2",
+            "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/tag/v1.2",
+            "published_at": "2026-12-01T17:06:52Z",
+            "assets": [
+              {
+                "name": "TimeRun-Relooped-v1.2-android-arm64.apk",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.2/TimeRun-Relooped-v1.2-android-arm64.apk",
+                "size": 4666111
+              },
+              {
+                "name": "TimeRun-Relooped-v1.2-windows-x64.zip",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.2/TimeRun-Relooped-v1.2-windows-x64.zip",
+                "size": 6051300
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.1",
+            "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/tag/v1.1",
+            "published_at": "2026-12-01T11:39:13Z",
+            "assets": [
+              {
+                "name": "TimeRun-Relooped-v1.1-android-arm64.apk",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.1/TimeRun-Relooped-v1.1-android-arm64.apk",
+                "size": 4666111
+              },
+              {
+                "name": "TimeRun-Relooped-v1.1-windows-x64.zip",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.1/TimeRun-Relooped-v1.1-windows-x64.zip",
+                "size": 6044296
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0",
+            "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/tag/1.0",
+            "published_at": "2026-11-27T18:06:01Z",
+            "assets": [
+              {
+                "name": "TimeRun-Relooped-v1.0-android-arm64.apk",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/1.0/TimeRun-Relooped-v1.0-android-arm64.apk",
+                "size": 4653823
+              },
+              {
+                "name": "TimeRun-Relooped-v1.0-windows-x64.zip",
+                "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/1.0/TimeRun-Relooped-v1.0-windows-x64.zip",
+                "size": 5920975
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -95,10 +459,52 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "TimeRun-Relooped-v1.3-android-arm64.apk",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.3/TimeRun-Relooped-v1.3-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TimeRun-Relooped-v1.3-windows-x64.zip",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.3/TimeRun-Relooped-v1.3-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TimeRun-Relooped-v1.2-android-arm64.apk",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.2/TimeRun-Relooped-v1.2-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TimeRun-Relooped-v1.2-windows-x64.zip",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.2/TimeRun-Relooped-v1.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TimeRun-Relooped-v1.1-android-arm64.apk",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.1/TimeRun-Relooped-v1.1-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TimeRun-Relooped-v1.1-windows-x64.zip",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.1/TimeRun-Relooped-v1.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TimeRun-Relooped-v1.0-android-arm64.apk",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/1.0/TimeRun-Relooped-v1.0-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TimeRun-Relooped-v1.0-windows-x64.zip",
+          "url": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/1.0/TimeRun-Relooped-v1.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -116,7 +522,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:24.315337+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:02:00.842006+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Fan Android Port of EW BBS Game",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -150,7 +573,33 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:24.314671+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:02:02.247660+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Source-only snapshot of original FRU-Sim Android port contributions. No APK or game assets.",
+        "latest_release_url": "https://github.com/fjNight2002/frusim-android-public/releases/tag/v1.0.0-rc.4-source",
+        "latest_release_name": "FRU-Sim Android 1.0.0-rc.4 | 移植源码快照",
+        "release_assets": [],
+        "releases": [
+          {
+            "name": "FRU-Sim Android 1.0.0-rc.4 | 移植源码快照",
+            "url": "https://github.com/fjNight2002/frusim-android-public/releases/tag/v1.0.0-rc.4-source",
+            "published_at": "2026-12-21T10:35:35Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найден релиз без прикреплённых файлов.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -184,7 +633,113 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:22.305479+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:02:03.759341+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native PC port of Fire Emblem: Path of Radiance (macOS, Linux, Windows) built from the decompilation. Source only, no game data.",
+        "latest_release_url": "https://github.com/Cenzo239/fe9-port/releases/tag/v0.1.2",
+        "latest_release_name": "fepor 0.1.2",
+        "release_assets": [
+          {
+            "name": "fepor-linux-x86_64.AppImage",
+            "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-linux-x86_64.AppImage",
+            "size": 73857528
+          },
+          {
+            "name": "fepor-macOS-arm64.dmg",
+            "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-macOS-arm64.dmg",
+            "size": 43734265
+          },
+          {
+            "name": "fepor-windows-x64.zip",
+            "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-windows-x64.zip",
+            "size": 57477914
+          }
+        ],
+        "releases": [
+          {
+            "name": "fepor 0.1.2",
+            "url": "https://github.com/Cenzo239/fe9-port/releases/tag/v0.1.2",
+            "published_at": "2026-12-21T13:23:18Z",
+            "assets": [
+              {
+                "name": "fepor-linux-x86_64.AppImage",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-linux-x86_64.AppImage",
+                "size": 73857528
+              },
+              {
+                "name": "fepor-macOS-arm64.dmg",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-macOS-arm64.dmg",
+                "size": 43734265
+              },
+              {
+                "name": "fepor-windows-x64.zip",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-windows-x64.zip",
+                "size": 57477914
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "fepor 0.1.1",
+            "url": "https://github.com/Cenzo239/fe9-port/releases/tag/v0.1.1",
+            "published_at": "2026-12-21T10:24:30Z",
+            "assets": [
+              {
+                "name": "fepor-linux-x86_64.AppImage",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.1/fepor-linux-x86_64.AppImage",
+                "size": 73849336
+              },
+              {
+                "name": "fepor-macOS-arm64.dmg",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.1/fepor-macOS-arm64.dmg",
+                "size": 43726356
+              },
+              {
+                "name": "fepor-windows-x64.zip",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.1/fepor-windows-x64.zip",
+                "size": 57463570
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "fepor 0.1.0",
+            "url": "https://github.com/Cenzo239/fe9-port/releases/tag/v0.1.0",
+            "published_at": "2026-12-20T10:07:05Z",
+            "assets": [
+              {
+                "name": "fepor-linux-x86_64.AppImage",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.0/fepor-linux-x86_64.AppImage",
+                "size": 73849336
+              },
+              {
+                "name": "fepor-macOS-arm64.dmg",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.0/fepor-macOS-arm64.dmg",
+                "size": 43728988
+              },
+              {
+                "name": "fepor-windows-x64.zip",
+                "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.0/fepor-windows-x64.zip",
+                "size": 57461182
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -200,9 +755,56 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "fepor-linux-x86_64.AppImage",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "fepor-macOS-arm64.dmg",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-macOS-arm64.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "fepor-windows-x64.zip",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.2/fepor-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "fepor-linux-x86_64.AppImage",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.1/fepor-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "fepor-macOS-arm64.dmg",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.1/fepor-macOS-arm64.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "fepor-windows-x64.zip",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.1/fepor-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "fepor-linux-x86_64.AppImage",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.0/fepor-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "fepor-macOS-arm64.dmg",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.0/fepor-macOS-arm64.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "fepor-windows-x64.zip",
+          "url": "https://github.com/Cenzo239/fe9-port/releases/download/v0.1.0/fepor-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -220,7 +822,65 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:22.304626+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:02:05.253801+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native port of the 1995 visual novel True Love for Linux, Windows, PS3 and PS4. Bring your own legitimate game files.",
+        "latest_release_url": "https://github.com/sr00t3d/true-love-port/releases/tag/v0.1.37",
+        "latest_release_name": "True Love Port v0.1.37",
+        "release_assets": [
+          {
+            "name": "TrueLove-Atualizar-Engine-Windows.exe",
+            "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Atualizar-Engine-Windows.exe",
+            "size": 6813943
+          },
+          {
+            "name": "TrueLove-Converter-Pkg-PS3-PS4.exe",
+            "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Converter-Pkg-PS3-PS4.exe",
+            "size": 43529158
+          },
+          {
+            "name": "TrueLove-Linux-instalar.sh",
+            "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Linux-instalar.sh",
+            "size": 12472910
+          }
+        ],
+        "releases": [
+          {
+            "name": "True Love Port v0.1.37",
+            "url": "https://github.com/sr00t3d/true-love-port/releases/tag/v0.1.37",
+            "published_at": "2026-12-22T00:16:22Z",
+            "assets": [
+              {
+                "name": "TrueLove-Atualizar-Engine-Windows.exe",
+                "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Atualizar-Engine-Windows.exe",
+                "size": 6813943
+              },
+              {
+                "name": "TrueLove-Converter-Pkg-PS3-PS4.exe",
+                "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Converter-Pkg-PS3-PS4.exe",
+                "size": 43529158
+              },
+              {
+                "name": "TrueLove-Linux-instalar.sh",
+                "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Linux-instalar.sh",
+                "size": 12472910
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -234,9 +894,26 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "TrueLove-Atualizar-Engine-Windows.exe",
+          "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Atualizar-Engine-Windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "TrueLove-Converter-Pkg-PS3-PS4.exe",
+          "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Converter-Pkg-PS3-PS4.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "TrueLove-Linux-instalar.sh",
+          "url": "https://github.com/sr00t3d/true-love-port/releases/download/v0.1.37/TrueLove-Linux-instalar.sh",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -254,7 +931,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-21T12:49:20.302313+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-22T02:02:06.682389+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Source port of the game Quake developed in Delphi",
+        "latest_release_url": "https://github.com/jval1972/DelphiQuake/releases/tag/v.1.1.2.246",
+        "latest_release_name": "DelphiQuake v.1.1.2.246",
+        "release_assets": [
+          {
+            "name": "DelphiQuake_1.1.2.246_win32.zip",
+            "url": "https://github.com/jval1972/DelphiQuake/releases/download/v.1.1.2.246/DelphiQuake_1.1.2.246_win32.zip",
+            "size": 331562
+          }
+        ],
+        "releases": [
+          {
+            "name": "DelphiQuake v.1.1.2.246",
+            "url": "https://github.com/jval1972/DelphiQuake/releases/tag/v.1.1.2.246",
+            "published_at": "2026-12-13T07:07:12Z",
+            "assets": [
+              {
+                "name": "DelphiQuake_1.1.2.246_win32.zip",
+                "url": "https://github.com/jval1972/DelphiQuake/releases/download/v.1.1.2.246/DelphiQuake_1.1.2.246_win32.zip",
+                "size": 331562
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -263,8 +978,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "DelphiQuake_1.1.2.246_win32.zip",
+          "url": "https://github.com/jval1972/DelphiQuake/releases/download/v.1.1.2.246/DelphiQuake_1.1.2.246_win32.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
