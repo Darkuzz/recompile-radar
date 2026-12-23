@@ -1,7 +1,713 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22T12:31:14.278961+00:00",
+  "last_updated": "2026-12-23T00:17:37.404400+00:00",
   "candidates": [
+    {
+      "title": "Plastiquewind/XMenOriginsWolverineRecomp",
+      "url": "https://github.com/Plastiquewind/XMenOriginsWolverineRecomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-22T17:53:41Z",
+      "summary": "Native Android ARM64 port of X-Men Origins: Wolverine (PC, Uncaged Edition): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:30.780538+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "BossKnew/Gangstar-WCH-PC-Port",
+      "url": "https://github.com/BossKnew/Gangstar-WCH-PC-Port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-22T19:07:45Z",
+      "summary": "Unofficial PC port of Gangstar: West Coast Hustle HD, running natively on Windows x64 through static recompilation. Supports up to 4K at 60 FPS, Direct3D 12, DLSS, FSR 3, XeSS, and native mouse and keyboard controls. No Android emulator required. Original game files required.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:29.028043+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, windows, android"
+      ]
+    },
+    {
+      "title": "worstpossibleuserlol/PES2017-Recompiled",
+      "url": "https://github.com/worstpossibleuserlol/PES2017-Recompiled",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-22T20:05:17Z",
+      "summary": "Research and development of a native Android ARM64 recompilation/port of PES 2017, with verified technical feasibility and legally supplied game data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:29.027135+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Araregi/saya-no-uta-br",
+      "url": "https://github.com/Araregi/saya-no-uta-br",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-22T21:49:53Z",
+      "summary": "A web and Android port of Saya no Uta, featuring a custom JavaScript runtime, Brazilian Portuguese translation, and offline support. Original game assets required. Topics: android, capacitor, html5, javascript, nscripter, offline, ponscripter, portuguese-translation, pt-br, saya-no-uta, visual-novel, web",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:29.025927+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "html5"
+        ],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port",
+        "Есть игровые/платформенные признаки: game, original game, html5, android"
+      ]
+    },
+    {
+      "title": "espi0207/tboidroid-duo",
+      "url": "https://github.com/espi0207/tboidroid-duo",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-22T23:16:57Z",
+      "summary": "Play The Binding of Isaac: Repentance+ on Android, alone or in online co-op: up to 4 players, on the same wifi or far apart. Any phone, tablet or handheld, with touch or a controller. Dual-screen devices like the AYN Thor get an optional second screen. Unofficial port, built on tboi-recomp. Bring your own copy of the game. Topics: android, android-port, ayn-thor, binding-of-isaac, co-op, dual-screen, game-port, handheld, multiplayer, online-coop, recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:29.022645+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Zephelinn/BO3Native",
+      "url": "https://github.com/Zephelinn/BO3Native",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-22T14:49:08Z",
+      "summary": "Native Windows (Vulkan), Android ARM64 and Linux port of Black Ops III, built on your machine from your own Steam copy. No game code or assets.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:27.250053+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "BuiiBuii1/GettingUp-Recomp",
+      "url": "https://github.com/BuiiBuii1/GettingUp-Recomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-22T23:10:27Z",
+      "summary": "Unofficial PC port of Marc Ecko's Getting Up (original Xbox): true widescreen, high frame rates, modern controllers, your own iPod songs and Discord status. Bring your own copy of the game. Topics: game-preservation, getting-up, linux, marc-ecko, original-xbox, pc-port, recompilation, static-recompilation, steam-deck, widescreen, windows, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:27.246988+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "kolim4801/revenant-port",
+      "url": "https://github.com/kolim4801/revenant-port",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-22T19:11:43Z",
+      "summary": "Clean-room native 64-bit C11 & SDL2 source port of Revenant (1999) + map editor, 4-Hero Local Co-op & Endless Mode (GPL-3.0-or-later, zero game assets)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:25.342425+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "dirtyjobs/warhawk-1995-recomp",
+      "url": "https://github.com/dirtyjobs/warhawk-1995-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-22T23:06:00Z",
+      "summary": "Native Linux port of the 1995 PS1 game Warhawk: The Red Mercury Missions, by static recompilation (psxrecomp + OpenBIOS). Topics: ps1, recompilation, retro-gaming, static-recompilation, warhawk",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:23.234062+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "thesmokesession-bit/crimsonskies-ps5",
+      "url": "https://github.com/thesmokesession-bit/crimsonskies-ps5",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T00:08:43Z",
+      "summary": "Crimson Skies: High Road to Revenge for PS5: native 4K60 static recompilation port. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:23.233285+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Buyukcaglar/desert-strike",
+      "url": "https://github.com/Buyukcaglar/desert-strike",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T00:15:05Z",
+      "summary": "Desert Strike (DOS and Genesis) as a native 64-bit Windows program, by static recompilation. In development. Bring your own game file.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:23.232567+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Buyukcaglar/jungle-strike",
+      "url": "https://github.com/Buyukcaglar/jungle-strike",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T00:15:05Z",
+      "summary": "Jungle Strike (DOS and Genesis) as a native 64-bit Windows program, by static recompilation. In development. Bring your own game file.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:23.231673+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Buyukcaglar/urban-strike",
+      "url": "https://github.com/Buyukcaglar/urban-strike",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T00:15:05Z",
+      "summary": "Urban Strike (Genesis) as a native 64-bit Windows program, by static recompilation. In development. Bring your own game file.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:23.230758+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Buyukcaglar/battletech",
+      "url": "https://github.com/Buyukcaglar/battletech",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T00:15:05Z",
+      "summary": "BattleTech (Genesis) as a native 64-bit Windows program, by static recompilation. In development. Bring your own game file.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:23.229860+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Saamz09/PES5Vita",
+      "url": "https://github.com/Saamz09/PES5Vita",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T00:15:45Z",
+      "summary": "Native PS Vita port of Pro Evolution Soccer 5 (PC) by static recompilation. Bring your own copy of the game. Topics: pro-evolution-soccer, ps-vita, static-recompilation, vita-homebrew",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:23.228878+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "IordBeerus/casualties-unknown-webport",
+      "url": "https://github.com/IordBeerus/casualties-unknown-webport",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-22T23:58:02Z",
+      "summary": "Playable in the browser: unofficial WebGL port of Casualties: Unknown, a cave-exploration survival game by Orsoniks. Play: https://iordbeerus.github.io/casualties-unknown-webport/ Topics: browser-game, casualties-unknown, github-pages, survival-game, unity, web-port",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:21.358151+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, webgl port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable, webgl"
+      ]
+    },
+    {
+      "title": "jpeckenpaugh/aom",
+      "url": "https://github.com/jpeckenpaugh/aom",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-22T21:29:43Z",
+      "summary": "Browser-native base-building and cavern-exploration game in Python 3.14 + Pygame CE, compiled to WebAssembly with Pygbag. Guide a mushroom colony, harvest lumen, place structures, manage resources and inventory, unlock citizen classes, and level up. Ships via uv + pytest CI, lossless sprite atlases, and a headless-Chromium release gate. Topics: base-building, browser-game, exploration, game, github-pages, mycology, pygame, pygame-ce, pygbag, pytest, python, simulation, uv, wasm, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:19.365450+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "RaidenTechnology/StarBreaker",
+      "url": "https://github.com/RaidenTechnology/StarBreaker",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-22T21:37:05Z",
+      "summary": "StarBreaker, a space mining roguelite in Phaser 3. Zero asset files: every texture and sound is procedural. Play in browser on itch.io. Topics: browser-game, game, javascript, phaser, phaser3, procedural, roguelite",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:17.339768+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "pipi-radar-tw/neon-merge",
+      "url": "https://github.com/pipi-radar-tw/neon-merge",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-22T22:31:37Z",
+      "summary": "Neon Merge 霓虹合成 — free HTML5 2048 merge game. Play in browser, keyboard or swipe.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:17.338507+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "html5",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser, html5",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "KieranDevvs/MC3DE",
+      "url": "https://github.com/KieranDevvs/MC3DE",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-22T20:23:28Z",
+      "summary": "Unofficial PC and browser port of Midnight Club 3: DUB Edition Remix (PS2). No game data: bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:14.968829+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "BaesTheorem/sorcerers-stone",
+      "url": "https://github.com/BaesTheorem/sorcerers-stone",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-22T22:21:55Z",
+      "summary": "Unofficial browser port of the 2001 PC game Harry Potter and the Sorcerer's Stone. Bring the disc image of your own copy.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-23T00:17:14.967958+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
     {
       "title": "saardude/cairn-android",
       "url": "https://github.com/saardude/cairn-android",
@@ -11,7 +717,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:59.475168+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:32.918223+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -45,7 +767,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:59.474651+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:33.476533+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -79,7 +817,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:59.474076+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:34.031694+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -113,7 +867,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:59.473217+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:34.588394+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -146,7 +916,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:57.675866+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:35.146386+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -180,7 +966,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:53.684446+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:35.708094+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -207,7 +1009,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:53.683563+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:36.267713+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
@@ -239,7 +1057,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-22T12:30:53.682612+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-23T00:17:36.833433+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
