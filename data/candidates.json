@@ -1,7 +1,897 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23T12:06:52.970230+00:00",
+  "last_updated": "2026-12-24T00:07:32.157444+00:00",
   "candidates": [
+    {
+      "title": "pepoom123/TomodachiLife-recomp",
+      "url": "https://github.com/pepoom123/TomodachiLife-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-23T18:29:34Z",
+      "summary": "Play Tomodachi Life: Living the Dream natively on PC, Linux, Steam Deck, and Android with a C static recompilation—no emulator, built from your own game copy. Topics: active-inference, agi, ai-alignment, ai-safety, alignment-formula, artificial-super-intelligence, asi, free-energy-alignment, friendship-alignment-formula, intrinsic-alignment, ipuf-formula, proyecto-estrella, rafa-tretoef, relational-alignment, superintelligence",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:16.469995+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux, android"
+      ]
+    },
+    {
+      "title": "VFansss/v-recomp-skill",
+      "url": "https://github.com/VFansss/v-recomp-skill",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-23T23:58:41Z",
+      "summary": "Agent Skill for cross-platform game recompilations: repo layout, build.py, CI/CD, web, Android and zero game data in public Topics: agent-skills, claude-code, codex, cross-platform, preservation, recomp, recompilation, sdl3, wasm",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:16.468392+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "wasm"
+        ],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, wasm, android"
+      ]
+    },
+    {
+      "title": "yaqzans/apps",
+      "url": "https://github.com/yaqzans/apps",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-23T17:01:34Z",
+      "summary": "Yaq Shop: free apps for Android and Windows, a Claude Code plugin and a game port",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:14.400226+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: game port",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "franciscoclou/extremecardriving-vita",
+      "url": "https://github.com/franciscoclou/extremecardriving-vita",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-23T23:18:58Z",
+      "summary": "Loader port of Extreme Car Driving Simulator (Android, 4.17.6) to the PS Vita. Contains no game code or data; you supply your own APK. Topics: homebrew, ps-vita, vitasdk",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:14.395527+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android, apk"
+      ]
+    },
+    {
+      "title": "zettelmuseum/Robbo",
+      "url": "https://github.com/zettelmuseum/Robbo",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-23T23:50:16Z",
+      "summary": "GNU Robbo Android Port Topics: android, androidgame, game, gnurobbo, robbo",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:14.393683+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "cheviman/spa-gg",
+      "url": "https://github.com/cheviman/spa-gg",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-23T13:01:51Z",
+      "summary": "Sonic Pocket Adventure for the Sega Game Gear: a generator that makes the ROM out of your own dump (Windows, macOS, Linux). No game data included. Topics: decompilation, game-gear, homebrew, neo-geo-pocket-color, port, sdcc, sega, sonic, z80",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:12.229777+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, windows, linux"
+      ]
+    },
+    {
+      "title": "nativeretro-dev/crystalis-hd",
+      "url": "https://github.com/nativeretro-dev/crystalis-hd",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-23T20:42:38Z",
+      "summary": "Unofficial native HD port of the NES game Crystalis for Linux, Windows and macOS. Bring your own ROM.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:12.223457+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, windows, linux"
+      ]
+    },
+    {
+      "title": "robotdevl1/Siren603",
+      "url": "https://github.com/robotdevl1/Siren603",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-23T21:32:42Z",
+      "summary": "Native PC port of Sega's Emergency Call Ambulance (Model 3, 1999). The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen, live shadows. Clean-room, MIT, holds no part of the game. Linux, Windows, Android. Early release. Topics: android, arcade, cpp, emergency-call-ambulance, emulation, game-port, powerpc, recompiler, sdl3, sega-model3, vulkan, widescreen",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:12.221636+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "ai-recomps/ChampionsOfNorrath_Recomp",
+      "url": "https://github.com/ai-recomps/ChampionsOfNorrath_Recomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-23T23:51:48Z",
+      "summary": "Native Linux and Windows port of Champions of Norrath. No game files: bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:12.219308+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "sosso33/rayman3-source-port",
+      "url": "https://github.com/sosso33/rayman3-source-port",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-23T15:52:52Z",
+      "summary": "Source port of Rayman 3: Hoodlum Havoc, built on a functional decompilation in C. macOS, PS Vita; Windows experimental. No game data included. Topics: decompilation, game-engine, port, psvita, psvita-port, rayman, rayman-3, rayman-3-hd, source-port, ubisoft, ubisoft-game, ubisoft-games, vita",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:09.974455+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, source port, source-port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Higor046/project-vestroia",
+      "url": "https://github.com/Higor046/project-vestroia",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T22:30:38Z",
+      "summary": "Project Vestroia - static recompilation of Bakugan: Battle Brawlers (Xbox 360) for PC. Source only: no game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.687828+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "danmax007-max/magnacarta2-rexglue-method",
+      "url": "https://github.com/danmax007-max/magnacarta2-rexglue-method",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T22:47:09Z",
+      "summary": "Method-only reference for Magna Carta II (4E4D080B) on macOS Apple Silicon via ReXGlue SDK static recompilation — SDK patches, no game files",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.686924+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "jeremybris/MXvsATVUnleashed-Recompiled",
+      "url": "https://github.com/jeremybris/MXvsATVUnleashed-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T22:54:25Z",
+      "summary": "Unofficial native Windows port of MX vs. ATV Unleashed (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.685984+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/MXUnleashed-Recompiled",
+      "url": "https://github.com/jeremybris/MXUnleashed-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-24T00:06:39Z",
+      "summary": "Unofficial native Windows port of MX Unleashed (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.685168+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "nicogcf2007/thecrew-recomp",
+      "url": "https://github.com/nicogcf2007/thecrew-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T23:01:03Z",
+      "summary": "The Crew (2014, Xbox 360) as a native Windows program, by static recompilation with ReXGlue. No game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.684389+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "slurrps-mcgee/reo",
+      "url": "https://github.com/slurrps-mcgee/reo",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T23:26:00Z",
+      "summary": "Resident Evil Outbreak native PC port: static recompilation of the PS2 game with online co-op (openSNAP), randomizer, cheats, controller support and 4K video settings.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.683566+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "jeremybris/MXSuperfly-Recompiled",
+      "url": "https://github.com/jeremybris/MXSuperfly-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T23:27:26Z",
+      "summary": "Unofficial native Windows port of MX Superfly (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.682702+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "samuelMadureira23/lbp-karting-port",
+      "url": "https://github.com/samuelMadureira23/lbp-karting-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T23:51:39Z",
+      "summary": "Unofficial native Windows x64 port of LittleBigPlanet Karting (PS3, NPUA80848) via static recompilation and Direct3D 12. Experimental; builds from your own copy of the game. Topics: d3d12, littlebigplanet, littlebigplanet-karting, pc-port, ps3, ps3recomp, reverse-engineering, static-recompilation, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.681649+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/GoldenEye-RogueAgent-Recompiled",
+      "url": "https://github.com/jeremybris/GoldenEye-RogueAgent-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T23:53:21Z",
+      "summary": "Unofficial native Windows port of GoldenEye: Rogue Agent (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.680561+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/SpyHunterNTR-Recompiled",
+      "url": "https://github.com/jeremybris/SpyHunterNTR-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-23T23:54:14Z",
+      "summary": "Unofficial PC port of SpyHunter: Nowhere to Run (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:07.679669+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "AvazAsgarov/habitat-rebuilder-sim",
+      "url": "https://github.com/AvazAsgarov/habitat-rebuilder-sim",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-23T22:12:45Z",
+      "summary": "Unofficial 3D practice simulator for the GENIUS Olympiad 2027 robotics game, Habitat Rebuilder. Real field, real rules, real physics, in the browser. Topics: browser-game, education, genius-olympiad, jolt-physics, physics-simulation, rev-robotics, robotics, robotics-competition, simulator, stem, threejs, typescript, webassembly, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:03.282613+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, webgl",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "OneNoted/blood-cartograph",
+      "url": "https://github.com/OneNoted/blood-cartograph",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-23T23:16:46Z",
+      "summary": "Turn-based sailing and trading game for the browser and terminal, with pixel-art islands, tides and wind, in Blood Topics: blood, bloodlang, browser-game, offline-game, pathfinding, pixel-art, sailing, strategy-game, terminal-game, trading-game, turn-based, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:03.271895+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "luiscleto/bloodroyale",
+      "url": "https://github.com/luiscleto/bloodroyale",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-23T23:24:10Z",
+      "summary": "A battle royale in Hell for one player or hundreds, in the browser: drink the dead, climb their corpses, become a god. Written in Blood Topics: battle-royale, blood, blood-lang, browser-game, game, multiplayer, procedural-generation, voxel, wasm, webassembly, webgl2, websocket",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:03.270704+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Mach1212/stars-1996",
+      "url": "https://github.com/Mach1212/stars-1996",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-23T23:40:55Z",
+      "summary": "Stars! (1996), the space strategy game, rebuilt in Rust to run in the browser, with multiplayer you can host yourself Topics: 4x, game, retrogaming, rust, strategy-game, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:03.268381+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Ale7208/Geode-Webport",
+      "url": "https://github.com/Ale7208/Geode-Webport",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-23T23:55:17Z",
+      "summary": "Geode Webport. Run Geometry Dash with Geode directly in your browser without installing the original game. Includes support for Geode mods. Bug reports and feedback are welcome! Read README.md for more information. Topics: browser-game, geode, geode-sdk, geometry-dash, unblockedatschool, unblocker-for-school, web-port, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:07:03.267206+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, original game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "nylssoft/TsBombRunner",
+      "url": "https://github.com/nylssoft/TsBombRunner",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-23T18:34:12Z",
+      "summary": "A TypeScript browser port of the Commodore 64 game Bomb Runner, with 16 levels, recovered artwork, SID sound effects, and keyboard and touch controls.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-24T00:06:58.472414+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
     {
       "title": "Rinto02/devil-may-cry-5-android-recomp",
       "url": "https://github.com/Rinto02/devil-may-cry-5-android-recomp",
@@ -11,7 +901,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:46.745109+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:18.796441+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Devil May Cry 5 PC to Android static recompilation runtime (bring your own copy; no game files)",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +951,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:44.828727+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:20.452458+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android port of Redivivus (Diablo II 1.14d recovered as C++ source). Bring your own game data.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -78,7 +1002,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:39.040040+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:22.142219+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Play Rayman 3 HD natively on Windows and Linux via static recompilation, no emulator needed. Bring your own Xbox 360 game package.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -112,7 +1053,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:39.039340+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:23.802625+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Play Rayman 3 HD natively on Windows and Linux via static recompilation with no emulator and your own Xbox 360 game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -146,7 +1104,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:39.038590+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:25.433285+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Xbox 360 port of God of War: Chains of Olympus (PSP, UCUS98653) for RGH/JTAG consoles, made by static recompilation of the original game code with its own runtime. 1280x720, English and Brazilian Portuguese. Beta, still in testing. No game files included: you need your own legally obtained copy of the game.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -173,7 +1148,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:39.037749+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:27.071644+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An unofficial port of the Windows version of Pizza Frenzy (Sprout Games / PopCap Games, 2005) to the PlayStation Vita. It uses static recompilation. The game's x86 program is translated to C ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+        "latest_release_url": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/tag/v1.0.0",
+        "latest_release_name": "v1.0.0",
+        "release_assets": [
+          {
+            "name": "pizzafrenzy.vpk",
+            "url": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/download/v1.0.0/pizzafrenzy.vpk",
+            "size": 8680538
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.0.0",
+            "url": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/tag/v1.0.0",
+            "published_at": "2026-12-23T10:27:27Z",
+            "assets": [
+              {
+                "name": "pizzafrenzy.vpk",
+                "url": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/download/v1.0.0/pizzafrenzy.vpk",
+                "size": 8680538
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -188,10 +1201,17 @@
           "playstation vita"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "pizzafrenzy.vpk",
+          "url": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/download/v1.0.0/pizzafrenzy.vpk",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки PC-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -209,7 +1229,65 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:39.037013+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:28.743382+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Project Justice (Dreamcast) for Windows and Linux. Requires your own disc dump. Contains no game code or data.",
+        "latest_release_url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/tag/v1.0.0",
+        "latest_release_name": "Project Justice Recompiled 1.0.0",
+        "release_assets": [
+          {
+            "name": "ProjectJusticeRecomp-1.0.0-windows-x64.zip",
+            "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/ProjectJusticeRecomp-1.0.0-windows-x64.zip",
+            "size": 108505918
+          },
+          {
+            "name": "ProjectJusticeRecomp-1.0.0-x86_64.AppImage",
+            "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/ProjectJusticeRecomp-1.0.0-x86_64.AppImage",
+            "size": 85813752
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/SHA256SUMS.txt",
+            "size": 218
+          }
+        ],
+        "releases": [
+          {
+            "name": "Project Justice Recompiled 1.0.0",
+            "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/tag/v1.0.0",
+            "published_at": "2026-12-22T08:59:16Z",
+            "assets": [
+              {
+                "name": "ProjectJusticeRecomp-1.0.0-windows-x64.zip",
+                "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/ProjectJusticeRecomp-1.0.0-windows-x64.zip",
+                "size": 108505918
+              },
+              {
+                "name": "ProjectJusticeRecomp-1.0.0-x86_64.AppImage",
+                "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/ProjectJusticeRecomp-1.0.0-x86_64.AppImage",
+                "size": 85813752
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/SHA256SUMS.txt",
+                "size": 218
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -223,9 +1301,26 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ProjectJusticeRecomp-1.0.0-windows-x64.zip",
+          "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/ProjectJusticeRecomp-1.0.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "ProjectJusticeRecomp-1.0.0-x86_64.AppImage",
+          "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/ProjectJusticeRecomp-1.0.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Mcm190/ProjectJusticeRecomp/releases/download/v1.0.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -243,7 +1338,49 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-23T12:06:35.070432+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-24T00:07:30.475980+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An anime action RPG in your browser: reincarnated in another world, with Claude as your only cheat skill. Rust, WebAssembly and WebGPU, everything made by code.",
+        "latest_release_url": "https://github.com/SamG-Coder/otherwake/releases/tag/v1.2",
+        "latest_release_name": "Otherwake 1.2: a new opening, parcels, and company",
+        "release_assets": [],
+        "releases": [
+          {
+            "name": "Otherwake 1.2: a new opening, parcels, and company",
+            "url": "https://github.com/SamG-Coder/otherwake/releases/tag/v1.2",
+            "published_at": "2026-12-23T18:16:29Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Otherwake 1.1.1: touch fixes",
+            "url": "https://github.com/SamG-Coder/otherwake/releases/tag/v1.1.1",
+            "published_at": "2026-12-23T11:39:46Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Otherwake 1.1: phones and tablets",
+            "url": "https://github.com/SamG-Coder/otherwake/releases/tag/v1.1",
+            "published_at": "2026-12-23T10:57:33Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найден релиз без прикреплённых файлов.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
