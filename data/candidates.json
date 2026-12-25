@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25T00:00:42.436098+00:00",
+  "last_updated": "2026-12-25T12:00:21.010122+00:00",
   "candidates": [
     {
       "title": "Patrick-Working/pandoras-box-port",
@@ -11,7 +11,64 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:29.570605+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:09.025253+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial 64-bit port of the 1999 puzzle game Pandora's Box for Windows and Android. No game files included.",
+        "latest_release_url": "https://github.com/Patrick-Working/pandoras-box-port/releases/tag/v0.5.1",
+        "latest_release_name": "Pandora's Box Port 0.5.1",
+        "release_assets": [
+          {
+            "name": "PandorasBoxPort-0.5.1-win64.zip",
+            "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/download/v0.5.1/PandorasBoxPort-0.5.1-win64.zip",
+            "size": 8547264
+          }
+        ],
+        "releases": [
+          {
+            "name": "Pandora's Box Port 0.5.1",
+            "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/tag/v0.5.1",
+            "published_at": "2026-12-25T05:39:41Z",
+            "assets": [
+              {
+                "name": "PandorasBoxPort-0.5.1-win64.zip",
+                "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/download/v0.5.1/PandorasBoxPort-0.5.1-win64.zip",
+                "size": 8547264
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Pandora's Box Port 0.4.1 (test version)",
+            "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/tag/v0.4.1",
+            "published_at": "2026-12-24T18:41:28Z",
+            "assets": [
+              {
+                "name": "PandorasBoxPort-0.4.1-android.apk",
+                "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/download/v0.4.1/PandorasBoxPort-0.4.1-android.apk",
+                "size": 7685767
+              },
+              {
+                "name": "PandorasBoxPort-0.4.1-win64.zip",
+                "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/download/v0.4.1/PandorasBoxPort-0.4.1-win64.zip",
+                "size": 8104675
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -23,14 +80,32 @@
           "android"
         ],
         "pc_terms": [
-          "windows"
+          "windows",
+          "win64"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "PandorasBoxPort-0.5.1-win64.zip",
+          "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/download/v0.5.1/PandorasBoxPort-0.5.1-win64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PandorasBoxPort-0.4.1-android.apk",
+          "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/download/v0.4.1/PandorasBoxPort-0.4.1-android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PandorasBoxPort-0.4.1-win64.zip",
+          "url": "https://github.com/Patrick-Working/pandoras-box-port/releases/download/v0.4.1/PandorasBoxPort-0.4.1-win64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -48,7 +123,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:29.570156+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:10.545878+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android (arm64) Lazy JIT port of Devil May Cry 5(PC Steam DX11) — bring your own copy, zero game files included",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -81,7 +173,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:29.569287+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:12.179772+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android (arm64-v8a) port of Project Gotham Racing 4 via ReXGlue static recompilation - Vulkan renderer, SDL3 host. Bring your own disc. Based on PGR4-Recomp by beatrixzy. Contains no game data.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -115,7 +224,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:29.568458+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:13.586909+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "The Minicraft plus game ported to .apk format for playing on android phone",
+        "latest_release_url": "https://github.com/Hosameldin-1/Minicraft-Plus-Android-Port/releases/tag/build-8",
+        "latest_release_name": "Minicraft+ Android Port — Build 8",
+        "release_assets": [
+          {
+            "name": "Minicraft-Plus-Android.apk",
+            "url": "https://github.com/Hosameldin-1/Minicraft-Plus-Android-Port/releases/download/build-8/Minicraft-Plus-Android.apk",
+            "size": 1267303
+          }
+        ],
+        "releases": [
+          {
+            "name": "Minicraft+ Android Port — Build 8",
+            "url": "https://github.com/Hosameldin-1/Minicraft-Plus-Android-Port/releases/tag/build-8",
+            "published_at": "2026-12-24T21:22:14Z",
+            "assets": [
+              {
+                "name": "Minicraft-Plus-Android.apk",
+                "url": "https://github.com/Hosameldin-1/Minicraft-Plus-Android-Port/releases/download/build-8/Minicraft-Plus-Android.apk",
+                "size": 1267303
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -128,9 +275,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Minicraft-Plus-Android.apk",
+          "url": "https://github.com/Hosameldin-1/Minicraft-Plus-Android-Port/releases/download/build-8/Minicraft-Plus-Android.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 6,
       "relevance_status": "promising",
@@ -148,7 +302,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:29.567087+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:15.059311+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Open-source Android port of BlupiMania 2 (Epsitec SA / Daniel Roux) with full touchscreen support - original D3D7 game code running on SDL2 + OpenGL ES 2.0",
+        "latest_release_url": "https://github.com/vilmoscseke/blupimania2-android/releases/tag/v1.1",
+        "latest_release_name": "BlupiMania 2 for Android v1.1",
+        "release_assets": [
+          {
+            "name": "BlupiMania2-android.apk",
+            "url": "https://github.com/vilmoscseke/blupimania2-android/releases/download/v1.1/BlupiMania2-android.apk",
+            "size": 23995285
+          }
+        ],
+        "releases": [
+          {
+            "name": "BlupiMania 2 for Android v1.1",
+            "url": "https://github.com/vilmoscseke/blupimania2-android/releases/tag/v1.1",
+            "published_at": "2026-07-17T10:56:36Z",
+            "assets": [
+              {
+                "name": "BlupiMania2-android.apk",
+                "url": "https://github.com/vilmoscseke/blupimania2-android/releases/download/v1.1/BlupiMania2-android.apk",
+                "size": 23995285
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "BlupiMania 2 for Android v1.0",
+            "url": "https://github.com/vilmoscseke/blupimania2-android/releases/tag/v1.0",
+            "published_at": "2026-07-16T22:48:48Z",
+            "assets": [
+              {
+                "name": "BlupiMania2-android.apk",
+                "url": "https://github.com/vilmoscseke/blupimania2-android/releases/download/v1.0/BlupiMania2-android.apk",
+                "size": 23994442
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -162,9 +368,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "BlupiMania2-android.apk",
+          "url": "https://github.com/vilmoscseke/blupimania2-android/releases/download/v1.1/BlupiMania2-android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BlupiMania2-android.apk",
+          "url": "https://github.com/vilmoscseke/blupimania2-android/releases/download/v1.0/BlupiMania2-android.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -182,7 +400,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:23.834101+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:16.544639+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Twisted Metal (2012, PS3) native PC port by static recompilation. Work in progress. Bring your own copy of the game: no game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -216,7 +451,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:23.833648+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:17.982387+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Windows launcher that builds and runs a static recompilation of an Xbox 360 game from your own disc image. No game files included.",
+        "latest_release_url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/tag/v1.2.0",
+        "latest_release_name": "Liberty Rebuilt 1.2.0",
+        "release_assets": [
+          {
+            "name": "LibertyRebuilt-1.2.0.zip",
+            "url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/download/v1.2.0/LibertyRebuilt-1.2.0.zip",
+            "size": 191023
+          }
+        ],
+        "releases": [
+          {
+            "name": "Liberty Rebuilt 1.2.0",
+            "url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/tag/v1.2.0",
+            "published_at": "2026-12-24T22:54:03Z",
+            "assets": [
+              {
+                "name": "LibertyRebuilt-1.2.0.zip",
+                "url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/download/v1.2.0/LibertyRebuilt-1.2.0.zip",
+                "size": 191023
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Liberty Rebuilt 1.1.0",
+            "url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/tag/v1.1.0",
+            "published_at": "2026-12-24T22:41:14Z",
+            "assets": [
+              {
+                "name": "LibertyRebuilt-1.1.0.zip",
+                "url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/download/v1.1.0/LibertyRebuilt-1.1.0.zip",
+                "size": 184575
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -229,9 +516,21 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "LibertyRebuilt-1.2.0.zip",
+          "url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/download/v1.2.0/LibertyRebuilt-1.2.0.zip",
+          "type": "archive"
+        },
+        {
+          "name": "LibertyRebuilt-1.1.0.zip",
+          "url": "https://github.com/AnaBi0S/Liberty-Rebuilt/releases/download/v1.1.0/LibertyRebuilt-1.1.0.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -249,7 +548,226 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T00:00:23.833215+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T12:00:19.453861+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Prince of Persia: The Sands of Time (Xbox) for Windows. Source only; bring your own game disc image.",
+        "latest_release_url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.10.0",
+        "latest_release_name": "v0.10.0",
+        "release_assets": [
+          {
+            "name": "POPSoT-v0.10.0-Linux-x64.tar.gz",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.10.0/POPSoT-v0.10.0-Linux-x64.tar.gz",
+            "size": 12660843
+          },
+          {
+            "name": "POPSoT-v0.10.0-Windows-x64.zip",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.10.0/POPSoT-v0.10.0-Windows-x64.zip",
+            "size": 11972667
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.10.0",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.10.0",
+            "published_at": "2026-12-25T02:41:16Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.10.0-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.10.0/POPSoT-v0.10.0-Linux-x64.tar.gz",
+                "size": 12660843
+              },
+              {
+                "name": "POPSoT-v0.10.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.10.0/POPSoT-v0.10.0-Windows-x64.zip",
+                "size": 11972667
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.9.0",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.9.0",
+            "published_at": "2026-12-24T23:11:35Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.9.0-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.9.0/POPSoT-v0.9.0-Linux-x64.tar.gz",
+                "size": 12559132
+              },
+              {
+                "name": "POPSoT-v0.9.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.9.0/POPSoT-v0.9.0-Windows-x64.zip",
+                "size": 11867309
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.8.3",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.8.3",
+            "published_at": "2026-12-24T01:38:44Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.8.3-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.3/POPSoT-v0.8.3-Linux-x64.tar.gz",
+                "size": 12554130
+              },
+              {
+                "name": "POPSoT-v0.8.3-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.3/POPSoT-v0.8.3-Windows-x64.zip",
+                "size": 11862171
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.8.2",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.8.2",
+            "published_at": "2026-12-24T01:20:10Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.8.2-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.2/POPSoT-v0.8.2-Linux-x64.tar.gz",
+                "size": 12551993
+              },
+              {
+                "name": "POPSoT-v0.8.2-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.2/POPSoT-v0.8.2-Windows-x64.zip",
+                "size": 12161178
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.8.1",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.8.1",
+            "published_at": "2026-12-24T00:38:11Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.8.1-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.1/POPSoT-v0.8.1-Linux-x64.tar.gz",
+                "size": 12549923
+              },
+              {
+                "name": "POPSoT-v0.8.1-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.1/POPSoT-v0.8.1-Windows-x64.zip",
+                "size": 12159677
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.8.0",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.8.0",
+            "published_at": "2026-12-23T21:20:21Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.8.0-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.0/POPSoT-v0.8.0-Linux-x64.tar.gz",
+                "size": 12499817
+              },
+              {
+                "name": "POPSoT-v0.8.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.0/POPSoT-v0.8.0-Windows-x64.zip",
+                "size": 12108566
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.7.2",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.7.2",
+            "published_at": "2026-12-21T01:09:11Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.7.2-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.2/POPSoT-v0.7.2-Linux-x64.tar.gz",
+                "size": 12498862
+              },
+              {
+                "name": "POPSoT-v0.7.2-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.2/POPSoT-v0.7.2-Windows-x64.zip",
+                "size": 12108115
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.7.1",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.7.1",
+            "published_at": "2026-12-19T23:01:46Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.7.1-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.1/POPSoT-v0.7.1-Linux-x64.tar.gz",
+                "size": 12500098
+              },
+              {
+                "name": "POPSoT-v0.7.1-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.1/POPSoT-v0.7.1-Windows-x64.zip",
+                "size": 12108152
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.7.0",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.7.0",
+            "published_at": "2026-12-17T00:16:51Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.7.0-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.0/POPSoT-v0.7.0-Linux-x64.tar.gz",
+                "size": 12497969
+              },
+              {
+                "name": "POPSoT-v0.7.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.0/POPSoT-v0.7.0-Windows-x64.zip",
+                "size": 12106310
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.6.0",
+            "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.6.0",
+            "published_at": "2026-12-13T23:21:38Z",
+            "assets": [
+              {
+                "name": "POPSoT-v0.6.0-Linux-x64.tar.gz",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.6.0/POPSoT-v0.6.0-Linux-x64.tar.gz",
+                "size": 12494904
+              },
+              {
+                "name": "POPSoT-v0.6.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.6.0/POPSoT-v0.6.0-Windows-x64.zip",
+                "size": 12103164
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -258,13 +776,116 @@
         "browser_terms": [],
         "android_terms": [],
         "pc_terms": [
-          "windows"
+          "windows",
+          "linux"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "POPSoT-v0.10.0-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.10.0/POPSoT-v0.10.0-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.10.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.10.0/POPSoT-v0.10.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.9.0-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.9.0/POPSoT-v0.9.0-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.9.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.9.0/POPSoT-v0.9.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.3-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.3/POPSoT-v0.8.3-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.3-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.3/POPSoT-v0.8.3-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.2-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.2/POPSoT-v0.8.2-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.2-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.2/POPSoT-v0.8.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.1-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.1/POPSoT-v0.8.1-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.1-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.1/POPSoT-v0.8.1-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.0-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.0/POPSoT-v0.8.0-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.8.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.8.0/POPSoT-v0.8.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.7.2-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.2/POPSoT-v0.7.2-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.7.2-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.2/POPSoT-v0.7.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.7.1-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.1/POPSoT-v0.7.1-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.7.1-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.1/POPSoT-v0.7.1-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.7.0-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.0/POPSoT-v0.7.0-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.7.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.7.0/POPSoT-v0.7.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.6.0-Linux-x64.tar.gz",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.6.0/POPSoT-v0.6.0-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "POPSoT-v0.6.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/download/v0.6.0/POPSoT-v0.6.0-Windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
