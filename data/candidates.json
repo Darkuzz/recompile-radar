@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25T18:40:05.417903+00:00",
+  "last_updated": "2026-12-25T23:50:17.287277+00:00",
   "candidates": [
     {
-      "title": "fernanfez00/Oni3-Native",
-      "url": "https://github.com/fernanfez00/Oni3-Native",
+      "title": "aerozouw/KUON-PS2-NATIVE",
+      "url": "https://github.com/aerozouw/KUON-PS2-NATIVE",
       "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-25T02:32:48Z",
-      "summary": "Unofficial Android ARM64 port of Onimusha 3 (PC) via static recompilation, with OpenGL ES, Vulkan and touch controls. Game not included. Created by fernanfez00.",
+      "published": "2026-12-25T20:07:24Z",
+      "summary": "Experimental native Android ARM64 port of Kuon (PS2, 2004) by static recompilation, with a Vulkan renderer and touch controls. No emulator, no game data: bring your own disc. Topics: android, arm64, kuon, native-port, playstation2, ps2, reverse-engineering, static-recompilation, vulkan",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-25T18:39:52.851066+00:00",
+      "found_at": "2026-12-25T23:50:04.698068+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -27,6 +27,429 @@
       "build_links": [],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "edremix/Donkey-Kong-Arcade-PC-Port",
+      "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-25T22:17:24Z",
+      "summary": "Standalone Godot arcade reimplementation by edremix. ROM-free Windows x64 portable and Android releases; requires your own supported dkong.zip. No ROMs or extracted original game assets are distributed.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:50:03.101482+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: reimplementation",
+        "Есть игровые/платформенные признаки: game, rom, original game, windows, android"
+      ]
+    },
+    {
+      "title": "orkosoftware/heman-consolized",
+      "url": "https://github.com/orkosoftware/heman-consolized",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-25T22:52:22Z",
+      "summary": "Unofficial Windows and Android port of He-Man: The Most Powerful Game in the Universe, the delisted 2013 mobile game, reworked for controllers. Every move has its own remappable button, with Xbox, PlayStation and Switch prompts and no ads or in-app purchases. Needs your own copy of the Android game (v1.0.3 APK and OBB); no game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:50:03.099618+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android, apk"
+      ]
+    },
+    {
+      "title": "NeuroToxinCS/portal2-android",
+      "url": "https://github.com/NeuroToxinCS/portal2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-25T23:48:39Z",
+      "summary": "Portal 2 statically recompiled from its Linux x86 binaries to native ARM64: playable on Android. Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:50:03.098660+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable, linux, android"
+      ]
+    },
+    {
+      "title": "PantaRei1983/cobrasplendente",
+      "url": "https://github.com/PantaRei1983/cobrasplendente",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T22:57:51Z",
+      "summary": "Konami Cobra Arcade static recompilation (Racing Jam DX and Fighting Wu-Shu 2nd!) - no game code, data and ROMs included Topics: konami, konami-cobra, racing-jam, racing-jam-dx",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.347617+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "MPDERPER/lbp-recomp",
+      "url": "https://github.com/MPDERPER/lbp-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T23:01:59Z",
+      "summary": "Static recompilation of LittleBigPlanet GOTY (PS3, BCUS98208) to native Windows and Android (Vulkan), built on ps3recomp. No game files: bring your own dump.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.347106+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "VictorMarcinschi/ShatteredMemories",
+      "url": "https://github.com/VictorMarcinschi/ShatteredMemories",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T23:33:09Z",
+      "summary": "Play Silent Hill: Shattered Memories (Wii, PAL) as a native Windows game: a static recompilation with Vulkan, up to 4K at 60+ fps, keyboard, mouse and controller support. Bring your own disc. Topics: cpp, game-preservation, native-port, nintendo-wii, pc-port, powerpc, recomp, recompilation, recomplauncher, silent-hill, silent-hill-shattered-memories, static-recompilation, survival-horror, vulkan, wii, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.346439+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "VictorMarcinschi/Dead-Space-Extraction-Recomp",
+      "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T23:46:45Z",
+      "summary": "Native Windows build of Dead Space Extraction (PS3), made by static recompilation with a Direct3D 12 renderer. Built on your PC from your own copy; no game files included. Topics: cell-spu, cpp, dead-space, dead-space-extraction, direct3d12, game-preservation, playstation-3, powerpc, ps3, recomp, recompilation, recomplauncher, static-recompilation, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.345618+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "windows build"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "D4rkFl4sh/RBO-Rebuilt",
+      "url": "https://github.com/D4rkFl4sh/RBO-Rebuilt",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T23:45:11Z",
+      "summary": "Unofficial, non-commercial Ragnarok Battle Offline static recompilation for Windows x86-64 in Rust. Created and maintained by D4rkFl4sh with Codex assistance. Original game required. Topics: direct3d11, game-preservation, ragnarok-battle-offline, rust, static-recompilation, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.344857+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, windows"
+      ]
+    },
+    {
+      "title": "Mustafa-elsherif/siga-zero",
+      "url": "https://github.com/Mustafa-elsherif/siga-zero",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-25T21:02:49Z",
+      "summary": "The board game Egyptians play in the sand, and a player that learned it alone from 31,800 games against itself. AlphaZero-style search in C++ and WebAssembly, with endings solved exactly. Play it in the browser. Topics: alphazero, board-game, cpp, egypt, endgame-tablebase, mcts, pytorch, reinforcement-learning, seega, self-play, siga, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:53.362474+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "motherbyte/dreamports",
+      "url": "https://github.com/motherbyte/dreamports",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-25T22:08:46Z",
+      "summary": "Classic games rebuilt in modern code, all in one launcher. A fan project: bring your own copy, no ROMs or game assets included. Topics: c, decompilation, dreamports, fan-ports, game-ports, game-preservation, retro-gaming, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:53.359910+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
+    {
+      "title": "fernanfez00/Oni3-Native",
+      "url": "https://github.com/fernanfez00/Oni3-Native",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-25T02:32:48Z",
+      "summary": "Unofficial Android ARM64 port of Onimusha 3 (PC) via static recompilation, with OpenGL ES, Vulkan and touch controls. Game not included. Created by fernanfez00.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T18:39:52.851066+00:00",
+      "check": {
+        "checked_at": "2026-12-25T23:50:06.467403+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Android ARM64 port of Onimusha 3 (PC) via static recompilation, with OpenGL ES, Vulkan and touch controls. Game not included. Created by fernanfez00.",
+        "latest_release_url": "https://github.com/fernanfez00/Oni3-Native/releases/tag/1.0",
+        "latest_release_name": "New",
+        "release_assets": [
+          {
+            "name": "Oni3Native.apk",
+            "url": "https://github.com/fernanfez00/Oni3-Native/releases/download/1.0/Oni3Native.apk",
+            "size": 15410189
+          }
+        ],
+        "releases": [
+          {
+            "name": "New",
+            "url": "https://github.com/fernanfez00/Oni3-Native/releases/tag/1.0",
+            "published_at": "2026-12-25T02:32:48Z",
+            "assets": [
+              {
+                "name": "Oni3Native.apk",
+                "url": "https://github.com/fernanfez00/Oni3-Native/releases/download/1.0/Oni3Native.apk",
+                "size": 15410189
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Oni3Native.apk",
+          "url": "https://github.com/fernanfez00/Oni3-Native/releases/download/1.0/Oni3Native.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -44,7 +467,127 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T18:39:52.850295+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T23:50:07.805375+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial single-screen widescreen port of Sonic Rush for Windows, Android and Steam Deck, built with static recompilation of the Nintendo DS game.",
+        "latest_release_url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/tag/v0.9.3-beta",
+        "latest_release_name": "Sonic Rush Rescreened v0.9.3 Beta",
+        "release_assets": [
+          {
+            "name": "SonicRushRescreened-arm64-v8a.apk",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-arm64-v8a.apk",
+            "size": 44357901
+          },
+          {
+            "name": "SonicRushRescreened-armeabi-v7a.apk",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-armeabi-v7a.apk",
+            "size": 46946601
+          },
+          {
+            "name": "SonicRushRescreened-SteamDeck-x64.tar.gz",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-SteamDeck-x64.tar.gz",
+            "size": 75629383
+          },
+          {
+            "name": "SonicRushRescreened-Windows-x64.zip",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-Windows-x64.zip",
+            "size": 68644028
+          }
+        ],
+        "releases": [
+          {
+            "name": "Sonic Rush Rescreened v0.9.3 Beta",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/tag/v0.9.3-beta",
+            "published_at": "2026-12-25T04:52:40Z",
+            "assets": [
+              {
+                "name": "SonicRushRescreened-arm64-v8a.apk",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-arm64-v8a.apk",
+                "size": 44357901
+              },
+              {
+                "name": "SonicRushRescreened-armeabi-v7a.apk",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-armeabi-v7a.apk",
+                "size": 46946601
+              },
+              {
+                "name": "SonicRushRescreened-SteamDeck-x64.tar.gz",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-SteamDeck-x64.tar.gz",
+                "size": 75629383
+              },
+              {
+                "name": "SonicRushRescreened-Windows-x64.zip",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-Windows-x64.zip",
+                "size": 68644028
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Sonic Rush Rescreened v0.9.2 Beta",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/tag/v0.9.2-beta",
+            "published_at": "2026-12-23T08:08:21Z",
+            "assets": [
+              {
+                "name": "SonicRushRescreened-arm64-v8a.apk",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.2-beta/SonicRushRescreened-arm64-v8a.apk",
+                "size": 31774749
+              },
+              {
+                "name": "SonicRushRescreened-armeabi-v7a.apk",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.2-beta/SonicRushRescreened-armeabi-v7a.apk",
+                "size": 41711673
+              },
+              {
+                "name": "SonicRushRescreened-Windows-x64.zip",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.2-beta/SonicRushRescreened-Windows-x64.zip",
+                "size": 68466876
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Sonic Rush Rescreened v0.9.1 Beta",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/tag/v0.9.1-beta",
+            "published_at": "2026-12-23T03:25:05Z",
+            "assets": [
+              {
+                "name": "Sonic-Rush-Rescreened-Windows.zip",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.1-beta/Sonic-Rush-Rescreened-Windows.zip",
+                "size": 11506601
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Sonic Rush Rescreened v0.9.0",
+            "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/tag/v0.9.0",
+            "published_at": "2026-12-22T08:46:52Z",
+            "assets": [
+              {
+                "name": "Sonic-Rush-Rescreened-Windows.zip",
+                "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.0/Sonic-Rush-Rescreened-Windows.zip",
+                "size": 11500206
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -53,17 +596,65 @@
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
-          "android"
+          "android",
+          "arm64-v8a"
         ],
         "pc_terms": [
           "windows"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SonicRushRescreened-arm64-v8a.apk",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-arm64-v8a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SonicRushRescreened-armeabi-v7a.apk",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-armeabi-v7a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SonicRushRescreened-SteamDeck-x64.tar.gz",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-SteamDeck-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "SonicRushRescreened-Windows-x64.zip",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SonicRushRescreened-arm64-v8a.apk",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.2-beta/SonicRushRescreened-arm64-v8a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SonicRushRescreened-armeabi-v7a.apk",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.2-beta/SonicRushRescreened-armeabi-v7a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SonicRushRescreened-Windows-x64.zip",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.2-beta/SonicRushRescreened-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Sonic-Rush-Rescreened-Windows.zip",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.1-beta/Sonic-Rush-Rescreened-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Sonic-Rush-Rescreened-Windows.zip",
+          "url": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.0/Sonic-Rush-Rescreened-Windows.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -81,7 +672,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T18:39:52.849458+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T23:50:09.144258+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Android (ARM64) port of Bloody Roar 4 (PS2) via static recompilation. Bring your own game copy.",
+        "latest_release_url": "https://github.com/danandxxy-ship-it/BloodyRoar4-Android/releases/tag/v0.4",
+        "latest_release_name": "Bloody Roar 4 for Android v0.4",
+        "release_assets": [
+          {
+            "name": "BloodyRoar4-Android.apk",
+            "url": "https://github.com/danandxxy-ship-it/BloodyRoar4-Android/releases/download/v0.4/BloodyRoar4-Android.apk",
+            "size": 103017313
+          }
+        ],
+        "releases": [
+          {
+            "name": "Bloody Roar 4 for Android v0.4",
+            "url": "https://github.com/danandxxy-ship-it/BloodyRoar4-Android/releases/tag/v0.4",
+            "published_at": "2026-12-25T14:27:37Z",
+            "assets": [
+              {
+                "name": "BloodyRoar4-Android.apk",
+                "url": "https://github.com/danandxxy-ship-it/BloodyRoar4-Android/releases/download/v0.4/BloodyRoar4-Android.apk",
+                "size": 103017313
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -94,9 +723,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "BloodyRoar4-Android.apk",
+          "url": "https://github.com/danandxxy-ship-it/BloodyRoar4-Android/releases/download/v0.4/BloodyRoar4-Android.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -114,7 +750,350 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T18:39:52.848376+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T23:50:10.491737+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Breath of Fire III (PlayStation, USA) as a native game for Windows, Linux and Android: widescreen up to 32:9, sharp 3D, smooth motion, touch controls, save states, rewind, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
+        "latest_release_url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.2.0",
+        "latest_release_name": "Breath of Fire III Recomp 0.2.0",
+        "release_assets": [
+          {
+            "name": "breathoffire3-0.2.0-android-arm64.apk",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-android-arm64.apk",
+            "size": 63652413
+          },
+          {
+            "name": "breathoffire3-0.2.0-android-arm64.apk.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-android-arm64.apk.sha256",
+            "size": 104
+          },
+          {
+            "name": "BreathOfFire3-0.2.0-Linux-x64.AppImage",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/BreathOfFire3-0.2.0-Linux-x64.AppImage",
+            "size": 74709496
+          },
+          {
+            "name": "BreathOfFire3-0.2.0-Linux-x64.AppImage.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/BreathOfFire3-0.2.0-Linux-x64.AppImage.sha256",
+            "size": 105
+          },
+          {
+            "name": "breathoffire3-0.2.0-linux-x64.zip",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-linux-x64.zip",
+            "size": 83619441
+          },
+          {
+            "name": "breathoffire3-0.2.0-linux-x64.zip.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-linux-x64.zip.sha256",
+            "size": 100
+          },
+          {
+            "name": "breathoffire3-0.2.0-windows-x64.zip",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-windows-x64.zip",
+            "size": 43604419
+          },
+          {
+            "name": "breathoffire3-0.2.0-windows-x64.zip.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-windows-x64.zip.sha256",
+            "size": 102
+          }
+        ],
+        "releases": [
+          {
+            "name": "Breath of Fire III Recomp 0.2.0",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.2.0",
+            "published_at": "2026-12-25T23:16:21Z",
+            "assets": [
+              {
+                "name": "breathoffire3-0.2.0-android-arm64.apk",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-android-arm64.apk",
+                "size": 63652413
+              },
+              {
+                "name": "breathoffire3-0.2.0-android-arm64.apk.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-android-arm64.apk.sha256",
+                "size": 104
+              },
+              {
+                "name": "BreathOfFire3-0.2.0-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/BreathOfFire3-0.2.0-Linux-x64.AppImage",
+                "size": 74709496
+              },
+              {
+                "name": "BreathOfFire3-0.2.0-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/BreathOfFire3-0.2.0-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire3-0.2.0-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-linux-x64.zip",
+                "size": 83619441
+              },
+              {
+                "name": "breathoffire3-0.2.0-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire3-0.2.0-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-windows-x64.zip",
+                "size": 43604419
+              },
+              {
+                "name": "breathoffire3-0.2.0-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire III Recomp 0.1.4",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.1.4",
+            "published_at": "2026-12-25T17:51:33Z",
+            "assets": [
+              {
+                "name": "breathoffire3-0.1.4-android-arm64.apk",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-android-arm64.apk",
+                "size": 68963932
+              },
+              {
+                "name": "breathoffire3-0.1.4-android-arm64.apk.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-android-arm64.apk.sha256",
+                "size": 104
+              },
+              {
+                "name": "BreathOfFire3-0.1.4-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/BreathOfFire3-0.1.4-Linux-x64.AppImage",
+                "size": 73738744
+              },
+              {
+                "name": "BreathOfFire3-0.1.4-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/BreathOfFire3-0.1.4-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire3-0.1.4-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-linux-x64.zip",
+                "size": 82606057
+              },
+              {
+                "name": "breathoffire3-0.1.4-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire3-0.1.4-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-windows-x64.zip",
+                "size": 42359289
+              },
+              {
+                "name": "breathoffire3-0.1.4-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire III Recomp 0.1.3",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.1.3",
+            "published_at": "2026-12-25T14:35:48Z",
+            "assets": [
+              {
+                "name": "breathoffire3-0.1.3-android-arm64.apk",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-android-arm64.apk",
+                "size": 69337516
+              },
+              {
+                "name": "breathoffire3-0.1.3-android-arm64.apk.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-android-arm64.apk.sha256",
+                "size": 104
+              },
+              {
+                "name": "BreathOfFire3-0.1.3-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/BreathOfFire3-0.1.3-Linux-x64.AppImage",
+                "size": 73722360
+              },
+              {
+                "name": "BreathOfFire3-0.1.3-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/BreathOfFire3-0.1.3-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire3-0.1.3-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-linux-x64.zip",
+                "size": 82602379
+              },
+              {
+                "name": "breathoffire3-0.1.3-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire3-0.1.3-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-windows-x64.zip",
+                "size": 42358085
+              },
+              {
+                "name": "breathoffire3-0.1.3-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire III Recomp 0.1.2",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.1.2",
+            "published_at": "2026-12-25T08:25:04Z",
+            "assets": [
+              {
+                "name": "breathoffire3-0.1.2-android-arm64.apk",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-android-arm64.apk",
+                "size": 69263788
+              },
+              {
+                "name": "breathoffire3-0.1.2-android-arm64.apk.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-android-arm64.apk.sha256",
+                "size": 104
+              },
+              {
+                "name": "BreathOfFire3-0.1.2-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/BreathOfFire3-0.1.2-Linux-x64.AppImage",
+                "size": 73730552
+              },
+              {
+                "name": "BreathOfFire3-0.1.2-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/BreathOfFire3-0.1.2-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire3-0.1.2-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-linux-x64.zip",
+                "size": 82567318
+              },
+              {
+                "name": "breathoffire3-0.1.2-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire3-0.1.2-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-windows-x64.zip",
+                "size": 42323449
+              },
+              {
+                "name": "breathoffire3-0.1.2-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire III Recomp 0.1.1: Android",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-25T07:48:31Z",
+            "assets": [
+              {
+                "name": "breathoffire3-0.1.1-android-arm64.apk",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-android-arm64.apk",
+                "size": 69259692
+              },
+              {
+                "name": "breathoffire3-0.1.1-android-arm64.apk.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-android-arm64.apk.sha256",
+                "size": 104
+              },
+              {
+                "name": "BreathOfFire3-0.1.1-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/BreathOfFire3-0.1.1-Linux-x64.AppImage",
+                "size": 73726456
+              },
+              {
+                "name": "BreathOfFire3-0.1.1-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/BreathOfFire3-0.1.1-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire3-0.1.1-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-linux-x64.zip",
+                "size": 82567099
+              },
+              {
+                "name": "breathoffire3-0.1.1-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire3-0.1.1-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-windows-x64.zip",
+                "size": 42323712
+              },
+              {
+                "name": "breathoffire3-0.1.1-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire III Recomp 0.1.0",
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-25T05:31:31Z",
+            "assets": [
+              {
+                "name": "BreathOfFire3-0.1.0-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/BreathOfFire3-0.1.0-Linux-x64.AppImage",
+                "size": 73722360
+              },
+              {
+                "name": "BreathOfFire3-0.1.0-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/BreathOfFire3-0.1.0-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire3-0.1.0-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-linux-x64.zip",
+                "size": 82566824
+              },
+              {
+                "name": "breathoffire3-0.1.0-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire3-0.1.0-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-windows-x64.zip",
+                "size": 42323394
+              },
+              {
+                "name": "breathoffire3-0.1.0-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -131,10 +1110,242 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "breathoffire3-0.2.0-android-arm64.apk",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "breathoffire3-0.2.0-android-arm64.apk.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire3-0.2.0-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/BreathOfFire3-0.2.0-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire3-0.2.0-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/BreathOfFire3-0.2.0-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.2.0-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.2.0-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.2.0-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.2.0-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.2.0/breathoffire3-0.2.0-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.4-android-arm64.apk",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "breathoffire3-0.1.4-android-arm64.apk.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire3-0.1.4-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/BreathOfFire3-0.1.4-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire3-0.1.4-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/BreathOfFire3-0.1.4-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.4-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.4-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.4-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.4-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.4/breathoffire3-0.1.4-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.3-android-arm64.apk",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "breathoffire3-0.1.3-android-arm64.apk.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire3-0.1.3-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/BreathOfFire3-0.1.3-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire3-0.1.3-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/BreathOfFire3-0.1.3-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.3-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.3-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.3-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.3-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.3/breathoffire3-0.1.3-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.2-android-arm64.apk",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "breathoffire3-0.1.2-android-arm64.apk.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire3-0.1.2-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/BreathOfFire3-0.1.2-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire3-0.1.2-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/BreathOfFire3-0.1.2-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.2-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.2-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.2-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.2-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.2/breathoffire3-0.1.2-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.1-android-arm64.apk",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "breathoffire3-0.1.1-android-arm64.apk.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire3-0.1.1-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/BreathOfFire3-0.1.1-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire3-0.1.1-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/BreathOfFire3-0.1.1-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.1-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.1-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.1-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.1-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.1/breathoffire3-0.1.1-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire3-0.1.0-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/BreathOfFire3-0.1.0-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire3-0.1.0-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/BreathOfFire3-0.1.0-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.0-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.0-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire3-0.1.0-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire3-0.1.0-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v0.1.0/breathoffire3-0.1.0-windows-x64.zip.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -152,7 +1363,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T18:39:51.165219+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T23:50:11.920175+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android ARM64 port of Split/Second: Velocity (PC) via static x86 recompilation, with touch controls. Requires original game files.",
+        "latest_release_url": "https://github.com/phys-winner/pc_decomp_ssv/releases/tag/v0.1-dev",
+        "latest_release_name": "Split/Second: Velocity 0.1-dev",
+        "release_assets": [
+          {
+            "name": "split-second-0.1-dev-359c6d71.apk",
+            "url": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.1-dev/split-second-0.1-dev-359c6d71.apk",
+            "size": 62403702
+          },
+          {
+            "name": "split-second-0.1-dev-359c6d71.apk.sha256",
+            "url": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.1-dev/split-second-0.1-dev-359c6d71.apk.sha256",
+            "size": 100
+          }
+        ],
+        "releases": [
+          {
+            "name": "Split/Second: Velocity 0.1-dev",
+            "url": "https://github.com/phys-winner/pc_decomp_ssv/releases/tag/v0.1-dev",
+            "published_at": "2026-12-25T16:58:48Z",
+            "assets": [
+              {
+                "name": "split-second-0.1-dev-359c6d71.apk",
+                "url": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.1-dev/split-second-0.1-dev-359c6d71.apk",
+                "size": 62403702
+              },
+              {
+                "name": "split-second-0.1-dev-359c6d71.apk.sha256",
+                "url": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.1-dev/split-second-0.1-dev-359c6d71.apk.sha256",
+                "size": 100
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -165,9 +1424,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "split-second-0.1-dev-359c6d71.apk",
+          "url": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.1-dev/split-second-0.1-dev-359c6d71.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "split-second-0.1-dev-359c6d71.apk.sha256",
+          "url": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.1-dev/split-second-0.1-dev-359c6d71.apk.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -185,7 +1456,446 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T18:39:51.163957+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T23:50:13.254035+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A Unity 5.4.1f1 port of the original OpenRotMG Flash game for Windows, Android and Xbox 360. Play online or solo with optional enhanced graphics and legacy menus.",
+        "latest_release_url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.16",
+        "latest_release_name": "OpenRotMG-Unity 0.6.16",
+        "release_assets": [
+          {
+            "name": "OpenRotMG-Unity-Source.zip",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Source.zip",
+            "size": 56487405
+          },
+          {
+            "name": "OpenRotMG-Unity-Windows.zip",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Windows.zip",
+            "size": 81409992
+          },
+          {
+            "name": "OpenRotMG-Unity-Windows64.zip",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Windows64.zip",
+            "size": 83178806
+          },
+          {
+            "name": "OpenRotMG-Unity-Xbox360.zip",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Xbox360.zip",
+            "size": 54674953
+          },
+          {
+            "name": "OpenRotMG-Unity.apk",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity.apk",
+            "size": 17015789
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/SHA256SUMS.txt",
+            "size": 468
+          }
+        ],
+        "releases": [
+          {
+            "name": "OpenRotMG-Unity 0.6.16",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.16",
+            "published_at": "2026-12-25T23:31:23Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Source.zip",
+                "size": 56487405
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Windows.zip",
+                "size": 81409992
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Windows64.zip",
+                "size": 83178806
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54674953
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity.apk",
+                "size": 17015789
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.15",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.15",
+            "published_at": "2026-12-25T23:17:16Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Source.zip",
+                "size": 56486237
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Windows.zip",
+                "size": 81374696
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Windows64.zip",
+                "size": 83143511
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54682972
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity.apk",
+                "size": 17015789
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.14",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.14",
+            "published_at": "2026-12-25T22:59:53Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Source.zip",
+                "size": 56488235
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Windows.zip",
+                "size": 81375774
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Windows64.zip",
+                "size": 83144586
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54688403
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity.apk",
+                "size": 17019885
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.13",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.13",
+            "published_at": "2026-12-25T22:36:54Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Source.zip",
+                "size": 56485404
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Windows.zip",
+                "size": 81373766
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Windows64.zip",
+                "size": 83142581
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54670784
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity.apk",
+                "size": 17015789
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.12",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.12",
+            "published_at": "2026-12-25T22:01:49Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Source.zip",
+                "size": 56483637
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Windows.zip",
+                "size": 81371716
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Windows64.zip",
+                "size": 83140536
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54645463
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity.apk",
+                "size": 17015789
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.11",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.11",
+            "published_at": "2026-12-25T21:23:17Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Source.zip",
+                "size": 56481955
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Windows.zip",
+                "size": 81370732
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Windows64.zip",
+                "size": 83139544
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54649061
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity.apk",
+                "size": 17015789
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.10",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.10",
+            "published_at": "2026-12-25T21:03:30Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Source.zip",
+                "size": 56480086
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Windows.zip",
+                "size": 81368158
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Windows64.zip",
+                "size": 83136972
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54642295
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity.apk",
+                "size": 17011693
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.9",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.9",
+            "published_at": "2026-12-25T20:28:45Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Source.zip",
+                "size": 56476410
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Windows.zip",
+                "size": 81365503
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Windows64.zip",
+                "size": 83134321
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54635870
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity.apk",
+                "size": 17011693
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.8",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.8",
+            "published_at": "2026-12-25T19:07:01Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Source.zip",
+                "size": 56468565
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Windows.zip",
+                "size": 81359647
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Windows64.zip",
+                "size": 83128462
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54612875
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity.apk",
+                "size": 17007597
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenRotMG-Unity 0.6.7",
+            "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/tag/v0.6.7",
+            "published_at": "2026-12-25T17:56:13Z",
+            "assets": [
+              {
+                "name": "OpenRotMG-Unity-Source.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Source.zip",
+                "size": 56464766
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Windows.zip",
+                "size": 81357249
+              },
+              {
+                "name": "OpenRotMG-Unity-Windows64.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Windows64.zip",
+                "size": 83126077
+              },
+              {
+                "name": "OpenRotMG-Unity-Xbox360.zip",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Xbox360.zip",
+                "size": 54611281
+              },
+              {
+                "name": "OpenRotMG-Unity.apk",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity.apk",
+                "size": 17007597
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/SHA256SUMS.txt",
+                "size": 468
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -201,10 +1911,312 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.16/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.15/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.14/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.13/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.12/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.11/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.10/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.9/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.8/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenRotMG-Unity-Source.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Windows64.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Windows64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity-Xbox360.zip",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity-Xbox360.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenRotMG-Unity.apk",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/OpenRotMG-Unity.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/OlivrrM/OpenRotMG-Unity/releases/download/v0.6.7/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -222,7 +2234,246 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T18:39:49.538612+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T23:50:14.584443+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "PKPal: Pokopia natively on Windows, Linux, Steam Deck, Android and Mac. A free, open-source native port, not an emulator, with Link Play, Cloud Islands on your own server, save import and touch controls. Bring your own legally owned game dump; no game data included. Help: discord.pkp2nx.com",
+        "latest_release_url": "https://github.com/jerbanpls/pkpal/releases/tag/v1.0.0-pre5",
+        "latest_release_name": "PKPal 1.0.0-pre5",
+        "release_assets": [
+          {
+            "name": "libusb-1.0.30.tar.bz2",
+            "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/libusb-1.0.30.tar.bz2",
+            "size": 656112
+          },
+          {
+            "name": "PKPal-1.0.0-pre5-android-arm64.apk",
+            "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-android-arm64.apk",
+            "size": 77292669
+          },
+          {
+            "name": "PKPal-1.0.0-pre5-linux-x86_64.tar.gz",
+            "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-linux-x86_64.tar.gz",
+            "size": 174577871
+          },
+          {
+            "name": "PKPal-1.0.0-pre5-macos-aarch64.zip",
+            "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-macos-aarch64.zip",
+            "size": 64519544
+          },
+          {
+            "name": "PKPal-1.0.0-pre5-windows-x64.zip",
+            "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-windows-x64.zip",
+            "size": 207579594
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/SHA256SUMS.txt",
+            "size": 404
+          }
+        ],
+        "releases": [
+          {
+            "name": "PKPal 1.0.0-pre5",
+            "url": "https://github.com/jerbanpls/pkpal/releases/tag/v1.0.0-pre5",
+            "published_at": "2026-12-25T14:42:22Z",
+            "assets": [
+              {
+                "name": "libusb-1.0.30.tar.bz2",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/libusb-1.0.30.tar.bz2",
+                "size": 656112
+              },
+              {
+                "name": "PKPal-1.0.0-pre5-android-arm64.apk",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-android-arm64.apk",
+                "size": 77292669
+              },
+              {
+                "name": "PKPal-1.0.0-pre5-linux-x86_64.tar.gz",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-linux-x86_64.tar.gz",
+                "size": 174577871
+              },
+              {
+                "name": "PKPal-1.0.0-pre5-macos-aarch64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-macos-aarch64.zip",
+                "size": 64519544
+              },
+              {
+                "name": "PKPal-1.0.0-pre5-windows-x64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-windows-x64.zip",
+                "size": 207579594
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/SHA256SUMS.txt",
+                "size": 404
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "PKPal 1.0.0-pre4",
+            "url": "https://github.com/jerbanpls/pkpal/releases/tag/v1.0.0-pre4",
+            "published_at": "2026-12-25T08:50:34Z",
+            "assets": [
+              {
+                "name": "libusb-1.0.30.tar.bz2",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/libusb-1.0.30.tar.bz2",
+                "size": 656112
+              },
+              {
+                "name": "PKPal-1.0.0-pre4-android-arm64.apk",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-android-arm64.apk",
+                "size": 75320605
+              },
+              {
+                "name": "PKPal-1.0.0-pre4-linux-x86_64.tar.gz",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-linux-x86_64.tar.gz",
+                "size": 174429054
+              },
+              {
+                "name": "PKPal-1.0.0-pre4-macos-aarch64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-macos-aarch64.zip",
+                "size": 64365271
+              },
+              {
+                "name": "PKPal-1.0.0-pre4-windows-x64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-windows-x64.zip",
+                "size": 207560792
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/SHA256SUMS.txt",
+                "size": 404
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "PKPal 1.0.0-pre3",
+            "url": "https://github.com/jerbanpls/pkpal/releases/tag/v1.0.0-pre3",
+            "published_at": "2026-12-25T03:06:00Z",
+            "assets": [
+              {
+                "name": "libusb-1.0.30.tar.bz2",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/libusb-1.0.30.tar.bz2",
+                "size": 656112
+              },
+              {
+                "name": "PKPal-1.0.0-pre3-android-arm64.apk",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-android-arm64.apk",
+                "size": 74496870
+              },
+              {
+                "name": "PKPal-1.0.0-pre3-linux-x86_64.tar.gz",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-linux-x86_64.tar.gz",
+                "size": 173603372
+              },
+              {
+                "name": "PKPal-1.0.0-pre3-macos-aarch64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-macos-aarch64.zip",
+                "size": 64080661
+              },
+              {
+                "name": "PKPal-1.0.0-pre3-windows-x64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-windows-x64.zip",
+                "size": 207510103
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/SHA256SUMS.txt",
+                "size": 404
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "PKPal 1.0.0-pre2",
+            "url": "https://github.com/jerbanpls/pkpal/releases/tag/v1.0.0-pre2",
+            "published_at": "2026-12-24T13:00:45Z",
+            "assets": [
+              {
+                "name": "libusb-1.0.30.tar.bz2",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/libusb-1.0.30.tar.bz2",
+                "size": 656112
+              },
+              {
+                "name": "PKPal-1.0.0-pre2-android-arm64.apk",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-android-arm64.apk",
+                "size": 74477090
+              },
+              {
+                "name": "PKPal-1.0.0-pre2-linux-x86_64.tar.gz",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-linux-x86_64.tar.gz",
+                "size": 173682202
+              },
+              {
+                "name": "PKPal-1.0.0-pre2-macos-aarch64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-macos-aarch64.zip",
+                "size": 64120088
+              },
+              {
+                "name": "PKPal-1.0.0-pre2-windows-x64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-windows-x64.zip",
+                "size": 207600064
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/SHA256SUMS.txt",
+                "size": 404
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "PKPal 1.0.0-pre1",
+            "url": "https://github.com/jerbanpls/pkpal/releases/tag/v1.0.0-pre1",
+            "published_at": "2026-12-23T11:56:33Z",
+            "assets": [
+              {
+                "name": "PKPal-1.0.0-pre1-android-arm64.apk",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-android-arm64.apk",
+                "size": 74456103
+              },
+              {
+                "name": "PKPal-1.0.0-pre1-linux-x86_64.tar.gz",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-linux-x86_64.tar.gz",
+                "size": 173640397
+              },
+              {
+                "name": "PKPal-1.0.0-pre1-macos-aarch64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-macos-aarch64.zip",
+                "size": 64143152
+              },
+              {
+                "name": "PKPal-1.0.0-pre1-windows-x64.zip",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-windows-x64.zip",
+                "size": 207576872
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/SHA256SUMS.txt",
+                "size": 404
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -239,10 +2490,157 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "libusb-1.0.30.tar.bz2",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/libusb-1.0.30.tar.bz2",
+          "type": "other_file"
+        },
+        {
+          "name": "PKPal-1.0.0-pre5-android-arm64.apk",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PKPal-1.0.0-pre5-linux-x86_64.tar.gz",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre5-macos-aarch64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-macos-aarch64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre5-windows-x64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/PKPal-1.0.0-pre5-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre5/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "libusb-1.0.30.tar.bz2",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/libusb-1.0.30.tar.bz2",
+          "type": "other_file"
+        },
+        {
+          "name": "PKPal-1.0.0-pre4-android-arm64.apk",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PKPal-1.0.0-pre4-linux-x86_64.tar.gz",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre4-macos-aarch64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-macos-aarch64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre4-windows-x64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/PKPal-1.0.0-pre4-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre4/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "libusb-1.0.30.tar.bz2",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/libusb-1.0.30.tar.bz2",
+          "type": "other_file"
+        },
+        {
+          "name": "PKPal-1.0.0-pre3-android-arm64.apk",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PKPal-1.0.0-pre3-linux-x86_64.tar.gz",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre3-macos-aarch64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-macos-aarch64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre3-windows-x64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/PKPal-1.0.0-pre3-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre3/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "libusb-1.0.30.tar.bz2",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/libusb-1.0.30.tar.bz2",
+          "type": "other_file"
+        },
+        {
+          "name": "PKPal-1.0.0-pre2-android-arm64.apk",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PKPal-1.0.0-pre2-linux-x86_64.tar.gz",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre2-macos-aarch64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-macos-aarch64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre2-windows-x64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/PKPal-1.0.0-pre2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre2/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "PKPal-1.0.0-pre1-android-arm64.apk",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PKPal-1.0.0-pre1-linux-x86_64.tar.gz",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre1-macos-aarch64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-macos-aarch64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PKPal-1.0.0-pre1-windows-x64.zip",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/PKPal-1.0.0-pre1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre1/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -260,7 +2658,74 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T18:39:49.537254+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-25T23:50:15.958399+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Windows and Linux port of SWAT: Global Strike Team (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+        "latest_release_url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/tag/v0.1.1",
+        "latest_release_name": "v0.1.1",
+        "release_assets": [
+          {
+            "name": "SWATGST-v0.1.1-Linux-x64.tar.xz",
+            "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.1/SWATGST-v0.1.1-Linux-x64.tar.xz",
+            "size": 56672256
+          },
+          {
+            "name": "SWATGST-v0.1.1-Windows-x64.zip",
+            "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.1/SWATGST-v0.1.1-Windows-x64.zip",
+            "size": 85285231
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.1",
+            "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/tag/v0.1.1",
+            "published_at": "2026-12-25T15:37:20Z",
+            "assets": [
+              {
+                "name": "SWATGST-v0.1.1-Linux-x64.tar.xz",
+                "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.1/SWATGST-v0.1.1-Linux-x64.tar.xz",
+                "size": 56672256
+              },
+              {
+                "name": "SWATGST-v0.1.1-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.1/SWATGST-v0.1.1-Windows-x64.zip",
+                "size": 85285231
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/tag/v0.1.0",
+            "published_at": "2026-12-25T12:07:04Z",
+            "assets": [
+              {
+                "name": "SWATGST-v0.1.0-Linux-x64.tar.xz",
+                "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.0/SWATGST-v0.1.0-Linux-x64.tar.xz",
+                "size": 56648668
+              },
+              {
+                "name": "SWATGST-v0.1.0-Windows-x64.zip",
+                "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.0/SWATGST-v0.1.0-Windows-x64.zip",
+                "size": 85284081
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -274,9 +2739,31 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SWATGST-v0.1.1-Linux-x64.tar.xz",
+          "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.1/SWATGST-v0.1.1-Linux-x64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "SWATGST-v0.1.1-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.1/SWATGST-v0.1.1-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SWATGST-v0.1.0-Linux-x64.tar.xz",
+          "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.0/SWATGST-v0.1.0-Linux-x64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "SWATGST-v0.1.0-Windows-x64.zip",
+          "url": "https://github.com/jeremybris/SWATGST-Recompiled/releases/download/v0.1.0/SWATGST-v0.1.0-Windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
