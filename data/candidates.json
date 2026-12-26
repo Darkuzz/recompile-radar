@@ -1,7 +1,547 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T17:35:15.791464+00:00",
+  "last_updated": "2026-12-26T23:30:15.586277+00:00",
   "candidates": [
+    {
+      "title": "cbtakun11-sudo/ExyDeck",
+      "url": "https://github.com/cbtakun11-sudo/ExyDeck",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-26T17:52:19Z",
+      "summary": "ExyDeck is a minimalist Switch game launcher for Android engineered exclusively for Exynos chipsets. Utilizing static recompilation to translate game binaries ahead of time for Exynos architecture",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:30:01.171513+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "1500gb/m2gles-port",
+      "url": "https://github.com/1500gb/m2gles-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-26T21:12:17Z",
+      "summary": "Android / OpenGL ES port of our Metin2 client (source only, no game data)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:59.151471+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "phys-winner/pc_decomp_csor",
+      "url": "https://github.com/phys-winner/pc_decomp_csor",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-26T22:18:58Z",
+      "summary": "Experimental Android ARM64 port of Cryostasis: Sleep of Reason via static x86 recompilation, with touch controls. Requires original game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:59.148993+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, android"
+      ]
+    },
+    {
+      "title": "ValAysir/TheAdventuresofRobinHood",
+      "url": "https://github.com/ValAysir/TheAdventuresofRobinHood",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T17:40:54Z",
+      "summary": "A modern Windows, Linux and Steam Deck port of Millennium's The Adventures of Robin Hood (1991), with widescreen, controller support and HD art packs. Requires the original game files",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:57.387881+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, original game, windows, linux"
+      ]
+    },
+    {
+      "title": "MissingTheDao/reNowhere",
+      "url": "https://github.com/MissingTheDao/reNowhere",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T19:41:53Z",
+      "summary": "Native port of Bugs Bunny: Lost in Time (PC, 1999) for Linux and Windows. Widescreen, smooth frames, controllers, many fixes. Bring your own disc: it contains nothing of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:57.386915+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, native port",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "MissingTheDao/reGranwich",
+      "url": "https://github.com/MissingTheDao/reGranwich",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T19:44:22Z",
+      "summary": "Native port of Bugs Bunny & Taz: Time Busters (PC) for Linux and Windows. Widescreen up to 21:9, smooth motion, controllers, two players. Bring your own disc: it contains nothing of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:57.385944+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, native port",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "Torisutan/flatout-pc-sdl",
+      "url": "https://github.com/Torisutan/flatout-pc-sdl",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T23:01:51Z",
+      "summary": "SDL3 port of FlatOut (PC, 2004) with bit-identical physics, based on flatout-pc-decomp. Playable on 64-bit Linux (PC, ARM) and Windows. You need your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:57.383736+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, playable, windows, linux"
+      ]
+    },
+    {
+      "title": "BenGlut/GranTurismo2Recomp",
+      "url": "https://github.com/BenGlut/GranTurismo2Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T22:10:16Z",
+      "summary": "Gran Turismo 2 (PS1, PAL) native port by static recompilation with psxrecomp: Arcade Mode and Gran Turismo Mode. No game data: bring your own discs.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:53.456447+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "second-save/quarantine-recomp",
+      "url": "https://github.com/second-save/quarantine-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T22:10:31Z",
+      "summary": "Static recompilation of Quarantine (1994, DOS) to native C for macOS/Linux/Windows. Bring your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:53.455616+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "NeighborhoodFew6902/Call-of-Duty-Future-Warfare-NX1-Nintendo-Switch-Port",
+      "url": "https://github.com/NeighborhoodFew6902/Call-of-Duty-Future-Warfare-NX1-Nintendo-Switch-Port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T22:46:04Z",
+      "summary": "Unofficial Nintendo Switch static recompilation port of the cancelled Xbox 360 prototype Call of Duty: Future Warfare (NX1), powered by ReXGlue and Renut Deko3D. Features 6,461 precompiled shaders, built-in runtime patches, and an in-game debug menu for mission loading, FOV, and performance tuning. Bring your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:53.454483+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "claytomode/boomblox-recomp",
+      "url": "https://github.com/claytomode/boomblox-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T22:51:54Z",
+      "summary": "Static recompilation of Boom Blox (Wii) to a native PC program. Bring your own disc; no game code or assets included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:53.453343+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "ghastly-n/torchlight-recompiled",
+      "url": "https://github.com/ghastly-n/torchlight-recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T23:28:41Z",
+      "summary": "Play your own Steam copy of Torchlight (2009) natively on ARM Linux. Static recompilation tools and a compatibility layer. Unofficial; no game files included. Topics: apple-silicon, arm64, asahi-linux, game-preservation, ghidra, linux, opengl, sdl2, static-recompilation, torchlight",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:53.452310+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "gelogabz/asteroids-py",
+      "url": "https://github.com/gelogabz/asteroids-py",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T22:22:47Z",
+      "summary": "A vector Asteroids game — warm ivory line-art on graded deep space, with waves, lives, particle debris and a persistent best score. Runs on the desktop with pygame and in the browser with pygbag (WebAssembly), from the same code.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:49.303821+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "PatrikScully/OpenSpidey",
+      "url": "https://github.com/PatrikScully/OpenSpidey",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T22:44:10Z",
+      "summary": "Play Spider-Man (2000) and Spider-Man 2: Enter Electro on Linux, Windows and in the browser. A decompilation in C++ with SDL3 and OpenGL. Unofficial fan project, no game files included. Topics: cpp, decompilation, emscripten, enter-electro, game-port, linux, neversoft, opengl, playstation, retro-gaming, reverse-engineering, sdl3, spider-man, webassembly, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:49.299069+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, windows, linux"
+      ]
+    },
+    {
+      "title": "Memetrix/portablekart",
+      "url": "https://github.com/Memetrix/portablekart",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T23:09:38Z",
+      "summary": "A native PSP port you build in your browser from your own cartridge dump. No game data included. Topics: homebrew, psp, static-recompilation, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:49.294155+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
+    {
+      "title": "lazy-ants/apex-gp",
+      "url": "https://github.com/lazy-ants/apex-gp",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T23:24:24Z",
+      "summary": "A 3D track-day game in the browser: a sports coupe, four circuits, physics in Go compiled to WebAssembly, graphics in Three.js Topics: browser-game, game-physics, golang, racing-game, threejs, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T23:29:49.292820+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "punitr2007/ProjectShift",
       "url": "https://github.com/punitr2007/ProjectShift",
@@ -11,7 +551,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:35:02.844490+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:03.564561+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Need for Speed: SHIFT for the Xbox 360, recompiled into a native Android app and Windows program. Touch controls, graphics settings, about 50 fps on a phone. No game files: bring your own disc.",
+        "latest_release_url": "https://github.com/punitr2007/ProjectShift/releases/tag/v0.2.0",
+        "latest_release_name": "ProjectShift 0.2.0",
+        "release_assets": [
+          {
+            "name": "ProjectShift-v0.2.0-android-arm64.apk",
+            "url": "https://github.com/punitr2007/ProjectShift/releases/download/v0.2.0/ProjectShift-v0.2.0-android-arm64.apk",
+            "size": 33868978
+          }
+        ],
+        "releases": [
+          {
+            "name": "ProjectShift 0.2.0",
+            "url": "https://github.com/punitr2007/ProjectShift/releases/tag/v0.2.0",
+            "published_at": "2026-12-26T16:19:56Z",
+            "assets": [
+              {
+                "name": "ProjectShift-v0.2.0-android-arm64.apk",
+                "url": "https://github.com/punitr2007/ProjectShift/releases/download/v0.2.0/ProjectShift-v0.2.0-android-arm64.apk",
+                "size": 33868978
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -27,10 +605,17 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "ProjectShift-v0.2.0-android-arm64.apk",
+          "url": "https://github.com/punitr2007/ProjectShift/releases/download/v0.2.0/ProjectShift-v0.2.0-android-arm64.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -48,7 +633,73 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:35:01.155379+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:05.012353+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial PS Vita wrapper/port of Swamp Attack (Only v3.0.1!, Android) with touchscreen controls and OpenAL audio. Based on shadowfight2-vita / Supercow Vita port. Requires your own game files.",
+        "latest_release_url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/tag/1.1",
+        "latest_release_name": "SwampAttack Release 1.1",
+        "release_assets": [
+          {
+            "name": "SwampAttack.vpk",
+            "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+            "size": 1183674
+          }
+        ],
+        "releases": [
+          {
+            "name": "SwampAttack Release 1.1",
+            "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/tag/1.1",
+            "published_at": "2026-12-26T15:20:44Z",
+            "assets": [
+              {
+                "name": "SwampAttack.vpk",
+                "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+                "size": 1183674
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Swamp Attack For vita 1.0",
+            "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/tag/1.0",
+            "published_at": "2026-12-23T14:29:27Z",
+            "assets": [
+              {
+                "name": "SwampAttack.vpk",
+                "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.0/SwampAttack.vpk",
+                "size": 1184181
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Swamp Attack2Vita  Beta 0.1",
+            "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/tag/Beta_0.1",
+            "published_at": "2026-12-20T09:15:44Z",
+            "assets": [
+              {
+                "name": "SwampAttack.vpk",
+                "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/Beta_0.1/SwampAttack.vpk",
+                "size": 1196664
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -63,10 +714,27 @@
           "ps vita"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SwampAttack.vpk",
+          "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.1/SwampAttack.vpk",
+          "type": "other_file"
+        },
+        {
+          "name": "SwampAttack.vpk",
+          "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/1.0/SwampAttack.vpk",
+          "type": "other_file"
+        },
+        {
+          "name": "SwampAttack.vpk",
+          "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/download/Beta_0.1/SwampAttack.vpk",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -84,7 +752,167 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:34:59.366810+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:06.528461+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Play all four 3D Joe Waterballoon Drop games (1997–2000) offline on Android and desktop. Clean-room Kotlin ports for original Macromedia Director 5–7 .dcr files. Bring your own game files.",
+        "latest_release_url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/tag/v0.4.0",
+        "latest_release_name": "OpenWaterballoonDrop 0.4.0 — The Complete Collection",
+        "release_assets": [
+          {
+            "name": "OpenWaterballoonDrop-debug.apk",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-debug.apk",
+            "size": 957129
+          },
+          {
+            "name": "OpenWaterballoonDrop-desktop.zip",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-desktop.zip",
+            "size": 2234718
+          },
+          {
+            "name": "OpenWaterballoonDrop-preview.apk",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-preview.apk",
+            "size": 957153
+          },
+          {
+            "name": "OpenWaterballoonDrop-release-unsigned.apk",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-release-unsigned.apk",
+            "size": 726230
+          },
+          {
+            "name": "OpenWaterballoonDrop-Windows.zip",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-Windows.zip",
+            "size": 35881846
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/SHA256SUMS.txt",
+            "size": 502
+          }
+        ],
+        "releases": [
+          {
+            "name": "OpenWaterballoonDrop 0.4.0 — The Complete Collection",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/tag/v0.4.0",
+            "published_at": "2026-12-26T16:34:54Z",
+            "assets": [
+              {
+                "name": "OpenWaterballoonDrop-debug.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-debug.apk",
+                "size": 957129
+              },
+              {
+                "name": "OpenWaterballoonDrop-desktop.zip",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-desktop.zip",
+                "size": 2234718
+              },
+              {
+                "name": "OpenWaterballoonDrop-preview.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-preview.apk",
+                "size": 957153
+              },
+              {
+                "name": "OpenWaterballoonDrop-release-unsigned.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-release-unsigned.apk",
+                "size": 726230
+              },
+              {
+                "name": "OpenWaterballoonDrop-Windows.zip",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-Windows.zip",
+                "size": 35881846
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/SHA256SUMS.txt",
+                "size": 502
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.3.0",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/tag/v0.3.0",
+            "published_at": "2026-12-26T15:16:15Z",
+            "assets": [
+              {
+                "name": "OpenWaterballoonDrop3-debug.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.3.0/OpenWaterballoonDrop3-debug.apk",
+                "size": 935624
+              },
+              {
+                "name": "OpenWaterballoonDrop3-release-unsigned.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.3.0/OpenWaterballoonDrop3-release-unsigned.apk",
+                "size": 708757
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.3.0/SHA256SUMS.txt",
+                "size": 207
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.1",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/tag/v0.2.1",
+            "published_at": "2026-12-24T10:19:48Z",
+            "assets": [
+              {
+                "name": "OpenWaterballoonDrop3-debug.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.1/OpenWaterballoonDrop3-debug.apk",
+                "size": 931296
+              },
+              {
+                "name": "OpenWaterballoonDrop3-release-unsigned.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.1/OpenWaterballoonDrop3-release-unsigned.apk",
+                "size": 705569
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.1/SHA256SUMS.txt",
+                "size": 207
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.2.0",
+            "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/tag/v0.2.0",
+            "published_at": "2026-12-24T09:50:59Z",
+            "assets": [
+              {
+                "name": "OpenWaterballoonDrop3-debug.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.0/OpenWaterballoonDrop3-debug.apk",
+                "size": 930996
+              },
+              {
+                "name": "OpenWaterballoonDrop3-release-unsigned.apk",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.0/OpenWaterballoonDrop3-release-unsigned.apk",
+                "size": 705277
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.0/SHA256SUMS.txt",
+                "size": 207
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -102,10 +930,87 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "OpenWaterballoonDrop-debug.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-debug.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenWaterballoonDrop-desktop.zip",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-desktop.zip",
+          "type": "archive"
+        },
+        {
+          "name": "OpenWaterballoonDrop-preview.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-preview.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenWaterballoonDrop-release-unsigned.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-release-unsigned.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenWaterballoonDrop-Windows.zip",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/OpenWaterballoonDrop-Windows.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.4.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenWaterballoonDrop3-debug.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.3.0/OpenWaterballoonDrop3-debug.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenWaterballoonDrop3-release-unsigned.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.3.0/OpenWaterballoonDrop3-release-unsigned.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.3.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenWaterballoonDrop3-debug.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.1/OpenWaterballoonDrop3-debug.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenWaterballoonDrop3-release-unsigned.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.1/OpenWaterballoonDrop3-release-unsigned.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "OpenWaterballoonDrop3-debug.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.0/OpenWaterballoonDrop3-debug.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "OpenWaterballoonDrop3-release-unsigned.apk",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.0/OpenWaterballoonDrop3-release-unsigned.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop/releases/download/v0.2.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 6,
       "relevance_status": "promising",
@@ -123,7 +1028,115 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:34:55.658159+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:08.148767+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Nintendo Switch port of Injustice: Gods Among Us – Ultimate Edition (Xbox 360), via static recompilation with ReXGlue and a deko3d renderer. Requires your own copy of the game.",
+        "latest_release_url": "https://github.com/FelipheStival/injustice-nx/releases/tag/v0.0.6",
+        "latest_release_name": "injustice-nx 0.0.6",
+        "release_assets": [
+          {
+            "name": "injustice-nx-0.0.6.zip",
+            "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.6/injustice-nx-0.0.6.zip",
+            "size": 124239028
+          }
+        ],
+        "releases": [
+          {
+            "name": "injustice-nx 0.0.6",
+            "url": "https://github.com/FelipheStival/injustice-nx/releases/tag/v0.0.6",
+            "published_at": "2026-12-26T17:22:05Z",
+            "assets": [
+              {
+                "name": "injustice-nx-0.0.6.zip",
+                "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.6/injustice-nx-0.0.6.zip",
+                "size": 124239028
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "injustice-nx 0.0.5",
+            "url": "https://github.com/FelipheStival/injustice-nx/releases/tag/v0.0.5",
+            "published_at": "2026-12-21T18:06:41Z",
+            "assets": [
+              {
+                "name": "injustice-nx-0.0.5.zip",
+                "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.5/injustice-nx-0.0.5.zip",
+                "size": 124172986
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Injustice 0.0.4",
+            "url": "https://github.com/FelipheStival/injustice-nx/releases/tag/v0.0.4",
+            "published_at": "2026-12-21T06:11:10Z",
+            "assets": [
+              {
+                "name": "injustice-nx-0.0.4.zip",
+                "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.4/injustice-nx-0.0.4.zip",
+                "size": 124150934
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Injustice 0.0.3",
+            "url": "https://github.com/FelipheStival/injustice-nx/releases/tag/v0.0.3",
+            "published_at": "2026-12-21T00:03:44Z",
+            "assets": [
+              {
+                "name": "injustice-nx-0.0.3.zip",
+                "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.3/injustice-nx-0.0.3.zip",
+                "size": 123928274
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Injustice 0.0.2",
+            "url": "https://github.com/FelipheStival/injustice-nx/releases/tag/v0.0.2",
+            "published_at": "2026-12-20T20:24:22Z",
+            "assets": [
+              {
+                "name": "injustice-nx-0.0.2.zip",
+                "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.2/injustice-nx-0.0.2.zip",
+                "size": 123961772
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Injustice 0.0.1",
+            "url": "https://github.com/FelipheStival/injustice-nx/releases/tag/v0.0.1",
+            "published_at": "2026-12-20T17:29:05Z",
+            "assets": [
+              {
+                "name": "injustice-nx-0.0.1.zip",
+                "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.1/injustice-nx-0.0.1.zip",
+                "size": 123982327
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
@@ -135,9 +1148,41 @@
           "switch port"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "injustice-nx-0.0.6.zip",
+          "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.6/injustice-nx-0.0.6.zip",
+          "type": "archive"
+        },
+        {
+          "name": "injustice-nx-0.0.5.zip",
+          "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.5/injustice-nx-0.0.5.zip",
+          "type": "archive"
+        },
+        {
+          "name": "injustice-nx-0.0.4.zip",
+          "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.4/injustice-nx-0.0.4.zip",
+          "type": "archive"
+        },
+        {
+          "name": "injustice-nx-0.0.3.zip",
+          "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.3/injustice-nx-0.0.3.zip",
+          "type": "archive"
+        },
+        {
+          "name": "injustice-nx-0.0.2.zip",
+          "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.2/injustice-nx-0.0.2.zip",
+          "type": "archive"
+        },
+        {
+          "name": "injustice-nx-0.0.1.zip",
+          "url": "https://github.com/FelipheStival/injustice-nx/releases/download/v0.0.1/injustice-nx-0.0.1.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -155,7 +1200,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:34:55.656979+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:09.673064+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Project Gotham Racing 4 running natively on Apple silicon Macs: static recompilation, native Metal renderer, 60 fps, 720p to 4K. Beta. No game files included.",
+        "latest_release_url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/tag/v1.0.0-beta.2",
+        "latest_release_name": "Beta 2: Project Gotham Racing 4 on Mac",
+        "release_assets": [
+          {
+            "name": "PGR4-Zen-v1.0.0-beta.2-macos-arm64.zip",
+            "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/download/v1.0.0-beta.2/PGR4-Zen-v1.0.0-beta.2-macos-arm64.zip",
+            "size": 2755279
+          }
+        ],
+        "releases": [
+          {
+            "name": "Beta 2: Project Gotham Racing 4 on Mac",
+            "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/tag/v1.0.0-beta.2",
+            "published_at": "2026-12-26T17:34:27Z",
+            "assets": [
+              {
+                "name": "PGR4-Zen-v1.0.0-beta.2-macos-arm64.zip",
+                "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/download/v1.0.0-beta.2/PGR4-Zen-v1.0.0-beta.2-macos-arm64.zip",
+                "size": 2755279
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Beta 1: Project Gotham Racing 4 on Mac",
+            "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/tag/v1.0.0-beta.1",
+            "published_at": "2026-12-26T16:17:52Z",
+            "assets": [
+              {
+                "name": "PGR4-Zen-v1.0.0-beta.1-macos-arm64.zip",
+                "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/download/v1.0.0-beta.1/PGR4-Zen-v1.0.0-beta.1-macos-arm64.zip",
+                "size": 2752357
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -164,8 +1261,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "PGR4-Zen-v1.0.0-beta.2-macos-arm64.zip",
+          "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/download/v1.0.0-beta.2/PGR4-Zen-v1.0.0-beta.2-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "PGR4-Zen-v1.0.0-beta.1-macos-arm64.zip",
+          "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen/releases/download/v1.0.0-beta.1/PGR4-Zen-v1.0.0-beta.1-macos-arm64.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -182,7 +1292,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:34:52.332691+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:11.305795+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Can you out-cheat an AI? A browser game for ages 14 to 16 about how AI finds loopholes in its rules.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
@@ -217,7 +1344,135 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:34:52.322790+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:12.711511+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Browser and desktop port of the Dutch CD-ROM Kloontje's Cé Dé-Rom (1998): the original Director 6 program recompiled from x86 to WebAssembly, running the unchanged game files. Includes the full decompilation. Developed through AI-assisted reverse engineering.",
+        "latest_release_url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/tag/v1.0.0",
+        "latest_release_name": "Kloontje's Cé Dé-Rom v1.0.0",
+        "release_assets": [
+          {
+            "name": "BUILD-INFO-1.0.0.json",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/BUILD-INFO-1.0.0.json",
+            "size": 434
+          },
+          {
+            "name": "CHANGELOG-1.0.0.md",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/CHANGELOG-1.0.0.md",
+            "size": 1262
+          },
+          {
+            "name": "kloontje-1.0.0-linux-x64.tar.gz",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-linux-x64.tar.gz",
+            "size": 476876782
+          },
+          {
+            "name": "kloontje-1.0.0-linux-x86_64.AppImage",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-linux-x86_64.AppImage",
+            "size": 502091625
+          },
+          {
+            "name": "kloontje-1.0.0-mac-arm64.zip",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-mac-arm64.zip",
+            "size": 503585640
+          },
+          {
+            "name": "kloontje-1.0.0-mac-x64.zip",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-mac-x64.zip",
+            "size": 507308749
+          },
+          {
+            "name": "kloontje-1.0.0-web.zip",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-web.zip",
+            "size": 376577491
+          },
+          {
+            "name": "kloontje-1.0.0-win-x64.exe",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-win-x64.exe",
+            "size": 409281926
+          },
+          {
+            "name": "kloontje-1.0.0-win-x64.zip",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-win-x64.zip",
+            "size": 513417519
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/SHA256SUMS.txt",
+            "size": 837
+          }
+        ],
+        "releases": [
+          {
+            "name": "Kloontje's Cé Dé-Rom v1.0.0",
+            "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/tag/v1.0.0",
+            "published_at": "2026-12-26T16:24:00Z",
+            "assets": [
+              {
+                "name": "BUILD-INFO-1.0.0.json",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/BUILD-INFO-1.0.0.json",
+                "size": 434
+              },
+              {
+                "name": "CHANGELOG-1.0.0.md",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/CHANGELOG-1.0.0.md",
+                "size": 1262
+              },
+              {
+                "name": "kloontje-1.0.0-linux-x64.tar.gz",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-linux-x64.tar.gz",
+                "size": 476876782
+              },
+              {
+                "name": "kloontje-1.0.0-linux-x86_64.AppImage",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-linux-x86_64.AppImage",
+                "size": 502091625
+              },
+              {
+                "name": "kloontje-1.0.0-mac-arm64.zip",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-mac-arm64.zip",
+                "size": 503585640
+              },
+              {
+                "name": "kloontje-1.0.0-mac-x64.zip",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-mac-x64.zip",
+                "size": 507308749
+              },
+              {
+                "name": "kloontje-1.0.0-web.zip",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-web.zip",
+                "size": 376577491
+              },
+              {
+                "name": "kloontje-1.0.0-win-x64.exe",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-win-x64.exe",
+                "size": 409281926
+              },
+              {
+                "name": "kloontje-1.0.0-win-x64.zip",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-win-x64.zip",
+                "size": 513417519
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/SHA256SUMS.txt",
+                "size": 837
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
@@ -230,14 +1485,67 @@
         ],
         "android_terms": [],
         "pc_terms": [
+          "linux",
           "desktop"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "BUILD-INFO-1.0.0.json",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/BUILD-INFO-1.0.0.json",
+          "type": "other_file"
+        },
+        {
+          "name": "CHANGELOG-1.0.0.md",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/CHANGELOG-1.0.0.md",
+          "type": "other_file"
+        },
+        {
+          "name": "kloontje-1.0.0-linux-x64.tar.gz",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "kloontje-1.0.0-linux-x86_64.AppImage",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-linux-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "kloontje-1.0.0-mac-arm64.zip",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-mac-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "kloontje-1.0.0-mac-x64.zip",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-mac-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "kloontje-1.0.0-web.zip",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-web.zip",
+          "type": "archive"
+        },
+        {
+          "name": "kloontje-1.0.0-win-x64.exe",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-win-x64.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "kloontje-1.0.0-win-x64.zip",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/kloontje-1.0.0-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom/releases/download/v1.0.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -255,7 +1563,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T17:34:50.629201+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T23:30:14.166634+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "DOOM Emulator — Classic & Fan Mods Online in Browser 🔥DOOM is a famous and most played DOS game that now is available to play in browser. With virtual mobile controls you also can play in DOOM on mobile.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
