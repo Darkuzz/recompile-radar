@@ -1,7 +1,319 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T11:32:46.608661+00:00",
+  "last_updated": "2026-12-26T17:35:15.791464+00:00",
   "candidates": [
+    {
+      "title": "punitr2007/ProjectShift",
+      "url": "https://github.com/punitr2007/ProjectShift",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-26T16:19:56Z",
+      "summary": "Need for Speed: SHIFT for the Xbox 360, recompiled into a native Android app and Windows program. Touch controls, graphics settings, about 50 fps on a phone. No game files: bring your own disc. Topics: adreno, android, game-port, native-port, need-for-speed, nfs-shift, racing-game, recomp, recompilation, rexglue, static-recompilation, vulkan, windows, xbox-360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:35:02.844490+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "Lukemcpe/Swamp_Attack_to_Vita",
+      "url": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-26T15:20:44Z",
+      "summary": "Unofficial PS Vita wrapper/port of Swamp Attack (Only v3.0.1!, Android) with touchscreen controls and OpenAL audio. Based on shadowfight2-vita / Supercow Vita port. Requires your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:35:01.155379+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "CodaLilitari/OpenWaterballoonDrop",
+      "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T16:30:20Z",
+      "summary": "Play all four 3D Joe Waterballoon Drop games (1997–2000) offline on Android and desktop. Clean-room Kotlin ports for original Macromedia Director 5–7 .dcr files. Bring your own game files. Topics: android, desktop, game-preservation, java, kotlin, linux, macromedia-director, retro-gaming, shockwave, source-port, waterballoon-drop, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:34:59.366810+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source-port",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "FelipheStival/injustice-nx",
+      "url": "https://github.com/FelipheStival/injustice-nx",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T17:22:05Z",
+      "summary": "Unofficial Nintendo Switch port of Injustice: Gods Among Us – Ultimate Edition (Xbox 360), via static recompilation with ReXGlue and a deko3d renderer. Requires your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:34:55.658159+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch",
+          "switch port"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Zen-recomp/Project.Gotham.Racing.4-Zen",
+      "url": "https://github.com/Zen-recomp/Project.Gotham.Racing.4-Zen",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T17:34:27Z",
+      "summary": "Project Gotham Racing 4 running natively on Apple silicon Macs: static recompilation, native Metal renderer, 60 fps, 720p to 4K. Beta. No game files included. Topics: apple-silicon, macos, metal, recomp, static-recompilation, xbox360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:34:55.656979+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "AyuK03/loophole",
+      "url": "https://github.com/AyuK03/loophole",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T15:42:45Z",
+      "summary": "Can you out-cheat an AI? A browser game for ages 14 to 16 about how AI finds loopholes in its rules. Topics: ai-safety, cpp, reinforcement-learning, reward-hacking, typescript, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:34:52.332691+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "NostalgiaRealm/Kloontjes-Ce-De-Rom",
+      "url": "https://github.com/NostalgiaRealm/Kloontjes-Ce-De-Rom",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T16:37:27Z",
+      "summary": "Browser and desktop port of the Dutch CD-ROM Kloontje's Cé Dé-Rom (1998): the original Director 6 program recompiled from x86 to WebAssembly, running the unchanged game files. Includes the full decompilation. Developed through AI-assisted reverse engineering.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:34:52.322790+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, port of, reverse engineering, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, webassembly"
+      ]
+    },
+    {
+      "title": "doom-emu/doom",
+      "url": "https://github.com/doom-emu/doom",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-26T16:54:39Z",
+      "summary": "DOOM Emulator — Classic & Fan Mods Online in Browser 🔥DOOM is a famous and most played DOS game that now is available to play in browser. With virtual mobile controls you also can play in DOOM on mobile.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:34:50.629201+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "vitaliysavchenko42-ui/tank-battle-1985",
+      "url": "https://github.com/vitaliysavchenko42-ui/tank-battle-1985",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-26T16:55:08Z",
+      "summary": "Original single-player tank battle game inspired by classic 8-bit tank games. Play in browser, mobile friendly.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T17:34:50.628094+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
     {
       "title": "luhaouyu/SilentHillCollection-Private",
       "url": "https://github.com/luhaouyu/SilentHillCollection-Private",
@@ -11,7 +323,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:33.611186+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:05.227731+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android ARM64 Vulkan Static Recompilation of Silent Hill 2, Silent Hill 3 & Silent Hill 4 (Xbox + PS2) with Animated 3-Game Launcher",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +373,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:33.609841+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:06.511500+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Every game is becoming native software. NUE is the runtime underneath: code from any console, running on Windows, Linux, Steam Deck, Android, iOS and macOS. Built for static recompilation.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -66,10 +412,10 @@
         "В описании обнаружены признаки Android-поддержки.",
         "В описании обнаружены признаки PC-поддержки."
       ],
-      "relevance_score": 9,
+      "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, windows, linux, android"
       ]
     },
@@ -82,7 +428,33 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:31.937724+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:07.804424+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Android port of Mario Strikers Charged (Wii) based on Recharged (decompilation), using Aurora, Vulkan, and SDL3. Now playable. No game files included, Use your own game disc.",
+        "latest_release_url": "https://github.com/PrdnID/MSCharged-Android/releases/tag/0.1.1",
+        "latest_release_name": "MSCharged Recomp 0.1.1",
+        "release_assets": [],
+        "releases": [
+          {
+            "name": "MSCharged Recomp 0.1.1",
+            "url": "https://github.com/PrdnID/MSCharged-Android/releases/tag/0.1.1",
+            "published_at": "2026-12-26T04:09:59Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найден релиз без прикреплённых файлов.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -116,7 +488,171 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:31.936272+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:09.089944+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Android port of FIFA Street 2 (Xbox) using static recompilation (PrdnXBE), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate NTSC-U/C disc.",
+        "latest_release_url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.6",
+        "latest_release_name": "FIFA Street 2 0.3.6",
+        "release_assets": [
+          {
+            "name": "FIFAStreet2-0.3.6.apk",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.6/FIFAStreet2-0.3.6.apk",
+            "size": 35783437
+          }
+        ],
+        "releases": [
+          {
+            "name": "FIFA Street 2 0.3.6",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.6",
+            "published_at": "2026-12-26T15:08:03Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.3.6.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.6/FIFAStreet2-0.3.6.apk",
+                "size": 35783437
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FS2 Recomp 0.3.5",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.5",
+            "published_at": "2026-12-26T07:37:01Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.3.5.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.5/FIFAStreet2-0.3.5.apk",
+                "size": 35758176
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FS2 Recomp 0.3.4",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.4",
+            "published_at": "2026-12-22T17:15:04Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.3.4.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.4/FIFAStreet2-0.3.4.apk",
+                "size": 35747152
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FIFA Street 2 0.3.2",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.2",
+            "published_at": "2026-12-22T11:05:15Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.3.2.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.2/FIFAStreet2-0.3.2.apk",
+                "size": 35665942
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FS2 Recomp 0.3.1",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.1",
+            "published_at": "2026-12-22T10:26:30Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.3.1.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.1/FIFAStreet2-0.3.1.apk",
+                "size": 35664122
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FIFA Street 2 0.3.0",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.0",
+            "published_at": "2026-12-22T10:05:20Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.3.0.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.0/FIFAStreet2-0.3.0.apk",
+                "size": 35664318
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FIFA Street 2 0.2.8",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.2.8",
+            "published_at": "2026-12-22T09:07:00Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.2.8.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.8/FIFAStreet2-0.2.8.apk",
+                "size": 35660894
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Street2 0.2.7",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.2.7",
+            "published_at": "2026-12-17T03:42:42Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.2.7.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.7/FIFAStreet2-0.2.7.apk",
+                "size": 35613767
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Street2 0.2.6",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.2.6",
+            "published_at": "2026-12-16T11:19:48Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.2.6.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.6/FIFAStreet2-0.2.6.apk",
+                "size": 32427596
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Street2 0.2.5",
+            "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.2.5",
+            "published_at": "2026-12-16T08:01:33Z",
+            "assets": [
+              {
+                "name": "FIFAStreet2-0.2.5.apk",
+                "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.5/FIFAStreet2-0.2.5.apk",
+                "size": 32425932
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -133,10 +669,62 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "FIFAStreet2-0.3.6.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.6/FIFAStreet2-0.3.6.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.3.5.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.5/FIFAStreet2-0.3.5.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.3.4.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.4/FIFAStreet2-0.3.4.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.3.2.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.2/FIFAStreet2-0.3.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.3.1.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.1/FIFAStreet2-0.3.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.3.0.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.3.0/FIFAStreet2-0.3.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.2.8.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.8/FIFAStreet2-0.2.8.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.2.7.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.7/FIFAStreet2-0.2.7.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.2.6.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.6/FIFAStreet2-0.2.6.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "FIFAStreet2-0.2.5.apk",
+          "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.5/FIFAStreet2-0.2.5.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -154,7 +742,85 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:31.934478+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:10.429926+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Kirby: Planet Robobot (3DS) as a native recompilation for PC, Android and iPhone. No emulator. No game files included: bring your own dump. | Ricompilazione nativa, senza emulatore.",
+        "latest_release_url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/tag/pc-v0.1.0",
+        "latest_release_name": "PlanetPort 0.1.0 beta",
+        "release_assets": [
+          {
+            "name": "PlanetPort-android.apk",
+            "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-android.apk",
+            "size": 27002092
+          },
+          {
+            "name": "PlanetPort-iphone.ipa",
+            "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-iphone.ipa",
+            "size": 1639881
+          },
+          {
+            "name": "PlanetPort-windows-x64.tar.gz",
+            "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-windows-x64.tar.gz",
+            "size": 105593108
+          },
+          {
+            "name": "PlanetPort-windows-x64.zip",
+            "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-windows-x64.zip",
+            "size": 106093322
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/SHA256SUMS.txt",
+            "size": 366
+          }
+        ],
+        "releases": [
+          {
+            "name": "PlanetPort 0.1.0 beta",
+            "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/tag/pc-v0.1.0",
+            "published_at": "2026-12-26T09:58:26Z",
+            "assets": [
+              {
+                "name": "PlanetPort-android.apk",
+                "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-android.apk",
+                "size": 27002092
+              },
+              {
+                "name": "PlanetPort-iphone.ipa",
+                "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-iphone.ipa",
+                "size": 1639881
+              },
+              {
+                "name": "PlanetPort-windows-x64.tar.gz",
+                "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-windows-x64.tar.gz",
+                "size": 105593108
+              },
+              {
+                "name": "PlanetPort-windows-x64.zip",
+                "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-windows-x64.zip",
+                "size": 106093322
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/SHA256SUMS.txt",
+                "size": 366
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -170,10 +836,37 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "PlanetPort-android.apk",
+          "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "PlanetPort-iphone.ipa",
+          "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-iphone.ipa",
+          "type": "ios_package"
+        },
+        {
+          "name": "PlanetPort-windows-x64.tar.gz",
+          "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-windows-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "PlanetPort-windows-x64.zip",
+          "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/PlanetPort-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -191,7 +884,33 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:31.932861+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:11.741701+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An independent Android port of OpenBF42 for Battlefield 1942. Play offline with bots, touch controls, gyro flight and classic mods using your own PC game files.",
+        "latest_release_url": "https://github.com/Nikon117/openbf42-android/releases/tag/v1.0.0",
+        "latest_release_name": "OpenBF42 Android v1.0.0",
+        "release_assets": [],
+        "releases": [
+          {
+            "name": "OpenBF42 Android v1.0.0",
+            "url": "https://github.com/Nikon117/openbf42-android/releases/tag/v1.0.0",
+            "published_at": "2026-12-26T10:16:34Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найден релиз без прикреплённых файлов.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -225,7 +944,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:30.207723+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:13.050497+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native port of Super Paper Mario for Android, Windows, Linux and Mac. No game files included: bring your own disc.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -263,7 +999,631 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T11:32:30.206274+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T17:35:14.345678+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "OpenReflux v1.0.0 — Clean-room C23 + Ada 2022 port of Drunken Goddess Reflux for Linux x86_64 & ARM64 (VIM1S/handhelds), Windows x64, and macOS arm64 (GPL-3.0-or-later, zero game assets).",
+        "latest_release_url": "https://github.com/kolim4801/openreflux/releases/tag/v1.0.1",
+        "latest_release_name": "OpenReflux v1.0.1 Stable (with RefluxPack 0.1.7)",
+        "release_assets": [
+          {
+            "name": "openreflux-1.0.1-linux-aarch64.run",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-aarch64.run",
+            "size": 476328
+          },
+          {
+            "name": "openreflux-1.0.1-linux-aarch64.tar.gz",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-aarch64.tar.gz",
+            "size": 474530
+          },
+          {
+            "name": "openreflux-1.0.1-linux-x86_64.run",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-x86_64.run",
+            "size": 485856
+          },
+          {
+            "name": "openreflux-1.0.1-linux-x86_64.tar.gz",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-x86_64.tar.gz",
+            "size": 484061
+          },
+          {
+            "name": "openreflux-1.0.1-macos-arm64.tar.gz",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-macos-arm64.tar.gz",
+            "size": 417669
+          },
+          {
+            "name": "openreflux-1.0.1-SHA256SUMS.txt",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-SHA256SUMS.txt",
+            "size": 999
+          },
+          {
+            "name": "openreflux-1.0.1-src.tar.gz",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-src.tar.gz",
+            "size": 569941
+          },
+          {
+            "name": "openreflux-1.0.1-win-x64.zip",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-win-x64.zip",
+            "size": 49984119
+          },
+          {
+            "name": "reflux-pack-0.1.7-linux-x64.tar.gz",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-linux-x64.tar.gz",
+            "size": 41350266
+          },
+          {
+            "name": "reflux-pack-0.1.7-macos-arm64.tar.gz",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-macos-arm64.tar.gz",
+            "size": 46653566
+          },
+          {
+            "name": "reflux-pack-0.1.7-win-x64.zip",
+            "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-win-x64.zip",
+            "size": 45342827
+          }
+        ],
+        "releases": [
+          {
+            "name": "OpenReflux v1.0.1 Stable (with RefluxPack 0.1.7)",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v1.0.1",
+            "published_at": "2026-12-26T17:17:18Z",
+            "assets": [
+              {
+                "name": "openreflux-1.0.1-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-aarch64.run",
+                "size": 476328
+              },
+              {
+                "name": "openreflux-1.0.1-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-aarch64.tar.gz",
+                "size": 474530
+              },
+              {
+                "name": "openreflux-1.0.1-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-x86_64.run",
+                "size": 485856
+              },
+              {
+                "name": "openreflux-1.0.1-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-x86_64.tar.gz",
+                "size": 484061
+              },
+              {
+                "name": "openreflux-1.0.1-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-macos-arm64.tar.gz",
+                "size": 417669
+              },
+              {
+                "name": "openreflux-1.0.1-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-SHA256SUMS.txt",
+                "size": 999
+              },
+              {
+                "name": "openreflux-1.0.1-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-src.tar.gz",
+                "size": 569941
+              },
+              {
+                "name": "openreflux-1.0.1-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-win-x64.zip",
+                "size": 49984119
+              },
+              {
+                "name": "reflux-pack-0.1.7-linux-x64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-linux-x64.tar.gz",
+                "size": 41350266
+              },
+              {
+                "name": "reflux-pack-0.1.7-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-macos-arm64.tar.gz",
+                "size": 46653566
+              },
+              {
+                "name": "reflux-pack-0.1.7-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-win-x64.zip",
+                "size": 45342827
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v1.0.0 Stable (with RefluxPack 0.1.6)",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v1.0.0",
+            "published_at": "2026-12-26T10:31:16Z",
+            "assets": [
+              {
+                "name": "openreflux-1.0.0-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-aarch64.run",
+                "size": 473025
+              },
+              {
+                "name": "openreflux-1.0.0-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-aarch64.tar.gz",
+                "size": 471227
+              },
+              {
+                "name": "openreflux-1.0.0-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-x86_64.run",
+                "size": 483072
+              },
+              {
+                "name": "openreflux-1.0.0-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-x86_64.tar.gz",
+                "size": 481277
+              },
+              {
+                "name": "openreflux-1.0.0-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-macos-arm64.tar.gz",
+                "size": 402307
+              },
+              {
+                "name": "openreflux-1.0.0-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-SHA256SUMS.txt",
+                "size": 999
+              },
+              {
+                "name": "openreflux-1.0.0-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-src.tar.gz",
+                "size": 557951
+              },
+              {
+                "name": "openreflux-1.0.0-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-win-x64.zip",
+                "size": 49981467
+              },
+              {
+                "name": "reflux-pack-0.1.6-linux-x64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/reflux-pack-0.1.6-linux-x64.tar.gz",
+                "size": 41517113
+              },
+              {
+                "name": "reflux-pack-0.1.6-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/reflux-pack-0.1.6-macos-arm64.tar.gz",
+                "size": 46247665
+              },
+              {
+                "name": "reflux-pack-0.1.6-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/reflux-pack-0.1.6-win-x64.zip",
+                "size": 45282370
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.7 (with RefluxPack 0.1.6)",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.7",
+            "published_at": "2026-12-25T22:28:27Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.7-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-aarch64.run",
+                "size": 425526
+              },
+              {
+                "name": "openreflux-0.2.7-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-aarch64.tar.gz",
+                "size": 423728
+              },
+              {
+                "name": "openreflux-0.2.7-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-x86_64.run",
+                "size": 430269
+              },
+              {
+                "name": "openreflux-0.2.7-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-x86_64.tar.gz",
+                "size": 428474
+              },
+              {
+                "name": "openreflux-0.2.7-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-macos-arm64.tar.gz",
+                "size": 351550
+              },
+              {
+                "name": "openreflux-0.2.7-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-SHA256SUMS.txt",
+                "size": 999
+              },
+              {
+                "name": "openreflux-0.2.7-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-src.tar.gz",
+                "size": 551749
+              },
+              {
+                "name": "openreflux-0.2.7-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-win-x64.zip",
+                "size": 49935528
+              },
+              {
+                "name": "reflux-pack-0.1.6-linux-x64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/reflux-pack-0.1.6-linux-x64.tar.gz",
+                "size": 41517113
+              },
+              {
+                "name": "reflux-pack-0.1.6-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/reflux-pack-0.1.6-macos-arm64.tar.gz",
+                "size": 46247665
+              },
+              {
+                "name": "reflux-pack-0.1.6-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/reflux-pack-0.1.6-win-x64.zip",
+                "size": 45282370
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.6 + RefluxPack 0.1.6",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.6",
+            "published_at": "2026-12-25T22:11:11Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.6-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-aarch64.run",
+                "size": 425202
+              },
+              {
+                "name": "openreflux-0.2.6-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-aarch64.tar.gz",
+                "size": 423404
+              },
+              {
+                "name": "openreflux-0.2.6-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-x86_64.run",
+                "size": 429963
+              },
+              {
+                "name": "openreflux-0.2.6-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-x86_64.tar.gz",
+                "size": 428168
+              },
+              {
+                "name": "openreflux-0.2.6-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-macos-arm64.tar.gz",
+                "size": 351569
+              },
+              {
+                "name": "openreflux-0.2.6-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-SHA256SUMS.txt",
+                "size": 999
+              },
+              {
+                "name": "openreflux-0.2.6-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-src.tar.gz",
+                "size": 551445
+              },
+              {
+                "name": "openreflux-0.2.6-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-win-x64.zip",
+                "size": 49935395
+              },
+              {
+                "name": "reflux-pack-0.1.6-linux-x64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/reflux-pack-0.1.6-linux-x64.tar.gz",
+                "size": 41517113
+              },
+              {
+                "name": "reflux-pack-0.1.6-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/reflux-pack-0.1.6-macos-arm64.tar.gz",
+                "size": 46247665
+              },
+              {
+                "name": "reflux-pack-0.1.6-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/reflux-pack-0.1.6-win-x64.zip",
+                "size": 45282370
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.5 — 4x MSAA, Upgraded CRT/CAS, Audio Polish & Femme Reaction Fixes",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.5",
+            "published_at": "2026-12-25T21:40:00Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.5-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-aarch64.run",
+                "size": 422706
+              },
+              {
+                "name": "openreflux-0.2.5-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-aarch64.tar.gz",
+                "size": 420908
+              },
+              {
+                "name": "openreflux-0.2.5-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-x86_64.run",
+                "size": 427629
+              },
+              {
+                "name": "openreflux-0.2.5-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-x86_64.tar.gz",
+                "size": 425834
+              },
+              {
+                "name": "openreflux-0.2.5-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-macos-arm64.tar.gz",
+                "size": 349023
+              },
+              {
+                "name": "openreflux-0.2.5-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-SHA256SUMS.txt",
+                "size": 699
+              },
+              {
+                "name": "openreflux-0.2.5-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-src.tar.gz",
+                "size": 548652
+              },
+              {
+                "name": "openreflux-0.2.5-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-win-x64.zip",
+                "size": 49933296
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.4 (Early Preview)",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.4",
+            "published_at": "2026-12-25T19:04:16Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.4-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-aarch64.run",
+                "size": 418980
+              },
+              {
+                "name": "openreflux-0.2.4-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-aarch64.tar.gz",
+                "size": 417182
+              },
+              {
+                "name": "openreflux-0.2.4-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-x86_64.run",
+                "size": 423119
+              },
+              {
+                "name": "openreflux-0.2.4-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-x86_64.tar.gz",
+                "size": 421324
+              },
+              {
+                "name": "openreflux-0.2.4-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-macos-arm64.tar.gz",
+                "size": 345113
+              },
+              {
+                "name": "openreflux-0.2.4-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-SHA256SUMS.txt",
+                "size": 699
+              },
+              {
+                "name": "openreflux-0.2.4-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-src.tar.gz",
+                "size": 545165
+              },
+              {
+                "name": "openreflux-0.2.4-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-win-x64.zip",
+                "size": 49929116
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.3 (Early Preview)",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.3",
+            "published_at": "2026-12-25T10:26:50Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.3-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-aarch64.run",
+                "size": 370772
+              },
+              {
+                "name": "openreflux-0.2.3-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-aarch64.tar.gz",
+                "size": 368974
+              },
+              {
+                "name": "openreflux-0.2.3-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-x86_64.run",
+                "size": 372751
+              },
+              {
+                "name": "openreflux-0.2.3-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-x86_64.tar.gz",
+                "size": 370956
+              },
+              {
+                "name": "openreflux-0.2.3-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-macos-arm64.tar.gz",
+                "size": 299642
+              },
+              {
+                "name": "openreflux-0.2.3-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-SHA256SUMS.txt",
+                "size": 699
+              },
+              {
+                "name": "openreflux-0.2.3-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-src.tar.gz",
+                "size": 540323
+              },
+              {
+                "name": "openreflux-0.2.3-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-win-x64.zip",
+                "size": 49888251
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.2 (Early Preview)",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.2",
+            "published_at": "2026-12-25T09:43:57Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.2-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-aarch64.run",
+                "size": 368192
+              },
+              {
+                "name": "openreflux-0.2.2-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-aarch64.tar.gz",
+                "size": 366394
+              },
+              {
+                "name": "openreflux-0.2.2-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-x86_64.run",
+                "size": 370483
+              },
+              {
+                "name": "openreflux-0.2.2-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-x86_64.tar.gz",
+                "size": 368688
+              },
+              {
+                "name": "openreflux-0.2.2-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-macos-arm64.tar.gz",
+                "size": 308602
+              },
+              {
+                "name": "openreflux-0.2.2-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-SHA256SUMS.txt",
+                "size": 699
+              },
+              {
+                "name": "openreflux-0.2.2-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-src.tar.gz",
+                "size": 537779
+              },
+              {
+                "name": "openreflux-0.2.2-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-win-x64.zip",
+                "size": 49885886
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.1 (Early Preview)",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.1",
+            "published_at": "2026-12-25T08:11:45Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.1-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-aarch64.run",
+                "size": 368499
+              },
+              {
+                "name": "openreflux-0.2.1-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-aarch64.tar.gz",
+                "size": 366701
+              },
+              {
+                "name": "openreflux-0.2.1-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-x86_64.run",
+                "size": 370686
+              },
+              {
+                "name": "openreflux-0.2.1-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-x86_64.tar.gz",
+                "size": 368891
+              },
+              {
+                "name": "openreflux-0.2.1-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-macos-arm64.tar.gz",
+                "size": 308418
+              },
+              {
+                "name": "openreflux-0.2.1-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-SHA256SUMS.txt",
+                "size": 699
+              },
+              {
+                "name": "openreflux-0.2.1-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-src.tar.gz",
+                "size": 537425
+              },
+              {
+                "name": "openreflux-0.2.1-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-win-x64.zip",
+                "size": 49885550
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "OpenReflux v0.2.0 — 1:1 Bar Scene 54-Soul Parity & 7 Replayability Modes",
+            "url": "https://github.com/kolim4801/openreflux/releases/tag/v0.2.0",
+            "published_at": "2026-12-24T21:05:10Z",
+            "assets": [
+              {
+                "name": "openreflux-0.2.0-linux-aarch64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-aarch64.run",
+                "size": 365864
+              },
+              {
+                "name": "openreflux-0.2.0-linux-aarch64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-aarch64.tar.gz",
+                "size": 364066
+              },
+              {
+                "name": "openreflux-0.2.0-linux-x86_64.run",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-x86_64.run",
+                "size": 367466
+              },
+              {
+                "name": "openreflux-0.2.0-linux-x86_64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-x86_64.tar.gz",
+                "size": 365671
+              },
+              {
+                "name": "openreflux-0.2.0-macos-arm64.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-macos-arm64.tar.gz",
+                "size": 305696
+              },
+              {
+                "name": "openreflux-0.2.0-SHA256SUMS.txt",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-SHA256SUMS.txt",
+                "size": 699
+              },
+              {
+                "name": "openreflux-0.2.0-src.tar.gz",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-src.tar.gz",
+                "size": 533944
+              },
+              {
+                "name": "openreflux-0.2.0-win-x64.zip",
+                "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-win-x64.zip",
+                "size": 49882160
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -277,9 +1637,471 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "openreflux-1.0.1-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-1.0.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.1-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-1.0.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.1-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.1-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-1.0.1-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.1-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/openreflux-1.0.1-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.7-linux-x64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.7-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.7-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.1/reflux-pack-0.1.7-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.0-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-1.0.0-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.0-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-1.0.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.0-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.0-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-1.0.0-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-1.0.0-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/openreflux-1.0.0-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-linux-x64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/reflux-pack-0.1.6-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/reflux-pack-0.1.6-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v1.0.0/reflux-pack-0.1.6-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.7-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.7-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.7-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.7-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.7-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.7-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.7-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.7-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/openreflux-0.2.7-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-linux-x64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/reflux-pack-0.1.6-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/reflux-pack-0.1.6-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.7/reflux-pack-0.1.6-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.6-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.6-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.6-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.6-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.6-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.6-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.6-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.6-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/openreflux-0.2.6-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-linux-x64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/reflux-pack-0.1.6-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/reflux-pack-0.1.6-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "reflux-pack-0.1.6-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.6/reflux-pack-0.1.6-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.5-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.5-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.5-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.5-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.5-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.5-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.5-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.5-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.5/openreflux-0.2.5-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.4-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.4-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.4-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.4-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.4-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.4-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.4-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.4-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.4/openreflux-0.2.4-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.3-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.3-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.3-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.3-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.3-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.3-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.3-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.3-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.3/openreflux-0.2.3-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.2-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.2-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.2-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.2-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.2-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.2-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.2-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.2-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.2/openreflux-0.2.2-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.1-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.1-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.1-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.1-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.1-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.1-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.1-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.1/openreflux-0.2.1-win-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.0-linux-aarch64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-aarch64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.0-linux-aarch64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-aarch64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.0-linux-x86_64.run",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-x86_64.run",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.0-macos-arm64.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-macos-arm64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.0-SHA256SUMS.txt",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "openreflux-0.2.0-src.tar.gz",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-src.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "openreflux-0.2.0-win-x64.zip",
+          "url": "https://github.com/kolim4801/openreflux/releases/download/v0.2.0/openreflux-0.2.0-win-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 6,
       "relevance_status": "promising",
