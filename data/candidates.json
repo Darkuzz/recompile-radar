@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25T23:50:17.287277+00:00",
+  "last_updated": "2026-12-26T11:32:46.608661+00:00",
   "candidates": [
     {
-      "title": "aerozouw/KUON-PS2-NATIVE",
-      "url": "https://github.com/aerozouw/KUON-PS2-NATIVE",
+      "title": "luhaouyu/SilentHillCollection-Private",
+      "url": "https://github.com/luhaouyu/SilentHillCollection-Private",
       "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-25T20:07:24Z",
-      "summary": "Experimental native Android ARM64 port of Kuon (PS2, 2004) by static recompilation, with a Vulkan renderer and touch controls. No emulator, no game data: bring your own disc. Topics: android, arm64, kuon, native-port, playstation2, ps2, reverse-engineering, static-recompilation, vulkan",
+      "published": "2026-12-26T04:27:25Z",
+      "summary": "Native Android ARM64 Vulkan Static Recompilation of Silent Hill 2, Silent Hill 3 & Silent Hill 4 (Xbox + PS2) with Animated 3-Game Launcher Topics: android, arm64, glslang, horror-game, mobile-gaming, native-port, pcsx2, ps2, recomp, sdl3, silent-hill, silent-hill-2, silent-hill-3, silent-hill-4, static-recompilation, vulkan, xbox",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-25T23:50:04.698068+00:00",
+      "found_at": "2026-12-26T11:32:33.611186+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -28,22 +28,22 @@
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
       ],
-      "relevance_score": 12,
+      "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "edremix/Donkey-Kong-Arcade-PC-Port",
-      "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-25T22:17:24Z",
-      "summary": "Standalone Godot arcade reimplementation by edremix. ROM-free Windows x64 portable and Android releases; requires your own supported dkong.zip. No ROMs or extracted original game assets are distributed.",
+      "title": "leonardo-ferioli/NUE-Engine",
+      "url": "https://github.com/leonardo-ferioli/NUE-Engine",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-26T11:17:34Z",
+      "summary": "Every game is becoming native software. NUE is the runtime underneath: code from any console, running on Windows, Linux, Steam Deck, Android, iOS and macOS. Topics: android, bgfx, cross-platform, directx, dlss, game-engine, game-preservation, native-port, nintendo, playstation, recompilation, reverse-engineering, runtime, sdl3, static-recompilation, steam-deck, upscaling, vulkan, xbox, xbox360",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-25T23:50:03.101482+00:00",
+      "found_at": "2026-12-26T11:32:33.609841+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -56,7 +56,8 @@
           "android"
         ],
         "pc_terms": [
-          "windows"
+          "windows",
+          "linux"
         ],
         "other_platform_terms": []
       },
@@ -65,27 +66,26 @@
         "В описании обнаружены признаки Android-поддержки.",
         "В описании обнаружены признаки PC-поддержки."
       ],
-      "relevance_score": 6,
+      "relevance_score": 9,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: reimplementation",
-        "Есть игровые/платформенные признаки: game, rom, original game, windows, android"
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
       ]
     },
     {
-      "title": "orkosoftware/heman-consolized",
-      "url": "https://github.com/orkosoftware/heman-consolized",
+      "title": "PrdnID/MSCharged-Android",
+      "url": "https://github.com/PrdnID/MSCharged-Android",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-25T22:52:22Z",
-      "summary": "Unofficial Windows and Android port of He-Man: The Most Powerful Game in the Universe, the delisted 2013 mobile game, reworked for controllers. Every move has its own remappable button, with Xbox, PlayStation and Switch prompts and no ads or in-app purchases. Needs your own copy of the Android game (v1.0.3 APK and OBB); no game files included.",
+      "published": "2026-12-26T04:09:59Z",
+      "summary": "Unofficial Android port of Mario Strikers Charged (Wii) based on Recharged (decompilation), using Aurora, Vulkan, and SDL3. Now playable. No game files included, Use your own game disc.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-25T23:50:03.099618+00:00",
+      "found_at": "2026-12-26T11:32:31.937724+00:00",
       "check": null,
-      "category": "pc",
+      "category": "android",
       "platforms_guess": [
-        "Android",
-        "PC"
+        "Android"
       ],
       "category_evidence": {
         "browser_terms": [],
@@ -93,32 +93,29 @@
           "android",
           "android port"
         ],
-        "pc_terms": [
-          "windows"
-        ],
+        "pc_terms": [],
         "other_platform_terms": []
       },
       "build_links": [],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки Android-поддержки."
       ],
-      "relevance_score": 12,
+      "relevance_score": 13,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, windows, android, apk"
+        "Есть прямые признаки порта/рекомпиляции: decompil, port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable, android"
       ]
     },
     {
-      "title": "NeuroToxinCS/portal2-android",
-      "url": "https://github.com/NeuroToxinCS/portal2-android",
+      "title": "PrdnID/FS2-Android",
+      "url": "https://github.com/PrdnID/FS2-Android",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-25T23:48:39Z",
-      "summary": "Portal 2 statically recompiled from its Linux x86 binaries to native ARM64: playable on Android. Bring your own copy of the game.",
+      "published": "2026-12-26T07:37:00Z",
+      "summary": "Unofficial Android port of FIFA Street 2 (Xbox) using static recompilation (PrdnXBE), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate NTSC-U/C disc. Topics: android, arm-64-linux, fifa-street, game-port, mali, sdl3, static-recompilation, vulkan, xbox",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-25T23:50:03.098660+00:00",
+      "found_at": "2026-12-26T11:32:31.936272+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -141,49 +138,22 @@
         "В описании обнаружены признаки Android-поддержки.",
         "В описании обнаружены признаки PC-поддержки."
       ],
-      "relevance_score": 9,
+      "relevance_score": 13,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, playable, linux, android"
       ]
     },
     {
-      "title": "PantaRei1983/cobrasplendente",
-      "url": "https://github.com/PantaRei1983/cobrasplendente",
-      "source_name": "GitHub: static recompilation",
-      "published": "2026-12-25T22:57:51Z",
-      "summary": "Konami Cobra Arcade static recompilation (Racing Jam DX and Fighting Wu-Shu 2nd!) - no game code, data and ROMs included Topics: konami, konami-cobra, racing-jam, racing-jam-dx",
+      "title": "Xaicon-coder/Porting-Kirby-Planet-Robobot",
+      "url": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-26T09:58:26Z",
+      "summary": "Kirby: Planet Robobot (3DS) as a native recompilation for PC, Android and iPhone. No emulator. No game files included: bring your own dump. | Ricompilazione nativa, senza emulatore. Topics: 3ds, android, ios, kirby, kirby-planet-robobot, native-port, nintendo-3ds, planet-robobot, planetport, recompilation, reverse-engineering, static-recompilation, windows",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-25T23:49:57.347617+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [],
-        "pc_terms": [],
-        "other_platform_terms": []
-      },
-      "build_links": [],
-      "classification_notes": [],
-      "relevance_score": 10,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game"
-      ]
-    },
-    {
-      "title": "MPDERPER/lbp-recomp",
-      "url": "https://github.com/MPDERPER/lbp-recomp",
-      "source_name": "GitHub: static recompilation",
-      "published": "2026-12-25T23:01:59Z",
-      "summary": "Static recompilation of LittleBigPlanet GOTY (PS3, BCUS98208) to native Windows and Android (Vulkan), built on ps3recomp. No game files: bring your own dump.",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-25T23:49:57.347106+00:00",
+      "found_at": "2026-12-26T11:32:31.934478+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -205,22 +175,227 @@
         "В описании обнаружены признаки Android-поддержки.",
         "В описании обнаружены признаки PC-поддержки."
       ],
-      "relevance_score": 12,
+      "relevance_score": 9,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, windows, android"
       ]
     },
     {
-      "title": "VictorMarcinschi/ShatteredMemories",
-      "url": "https://github.com/VictorMarcinschi/ShatteredMemories",
-      "source_name": "GitHub: static recompilation",
-      "published": "2026-12-25T23:33:09Z",
-      "summary": "Play Silent Hill: Shattered Memories (Wii, PAL) as a native Windows game: a static recompilation with Vulkan, up to 4K at 60+ fps, keyboard, mouse and controller support. Bring your own disc. Topics: cpp, game-preservation, native-port, nintendo-wii, pc-port, powerpc, recomp, recompilation, recomplauncher, silent-hill, silent-hill-shattered-memories, static-recompilation, survival-horror, vulkan, wii, windows",
+      "title": "Nikon117/openbf42-android",
+      "url": "https://github.com/Nikon117/openbf42-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-26T11:05:33Z",
+      "summary": "An independent Android port of OpenBF42 for Battlefield 1942. Play offline with bots, touch controls, gyro flight and classic mods using your own PC game files. Topics: ai-assisted-development, android, android-ndk, battlefield-1942, bf1942, cpp, game-ai, modding, source-port",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-25T23:49:57.346439+00:00",
+      "found_at": "2026-12-26T11:32:31.932861+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source-port, port of, android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "SomeComputerGuy/SuperPaperFlip",
+      "url": "https://github.com/SomeComputerGuy/SuperPaperFlip",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T11:08:24Z",
+      "summary": "Native port of Super Paper Mario for Android, Windows, Linux and Mac. No game files included: bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:30.207723+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "kolim4801/openreflux",
+      "url": "https://github.com/kolim4801/openreflux",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T10:57:13Z",
+      "summary": "OpenReflux v1.0.0 — Clean-room C23 + Ada 2022 port of Drunken Goddess Reflux for Linux x86_64 & ARM64 (VIM1S/handhelds), Windows x64, and macOS arm64 (GPL-3.0-or-later, zero game assets).",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:30.206274+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "NL-Retro-Decomps/grachtenracer",
+      "url": "https://github.com/NL-Retro-Decomps/grachtenracer",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-26T11:23:57Z",
+      "summary": "Matching decompilation of Grachten Racer (Davilex, 2000, Windows), with a port to Windows, Linux and the browser. Needs your own copy of the game. Topics: davilex, decompilation, game-port, retro-gaming, reverse-engineering",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:30.205206+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "fswolf/open-syndicate",
+      "url": "https://github.com/fswolf/open-syndicate",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-26T10:41:32Z",
+      "summary": "syndicate bullfrog rust game-engine engine-reimplementation source-port open-source-game retro-gaming dos-game reverse-engineering cyberpunk isometric tactical-game multiplayer co-op cross-platform linux windows macos Topics: bullfrog, co-op, cross-platform, cyberpunk, dos-game, engine-reimplementation, game-engine, isometric, linux, macos, multiplayer, open-source-game, retro-gaming, reverse-engineering, rust, source-port, syndicate, tactical-game, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:28.477259+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source-port, reimplementation",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "BenGlut/RaymanRecomp",
+      "url": "https://github.com/BenGlut/RaymanRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T08:49:36Z",
+      "summary": "Rayman (PS1, PAL) native port by static recompilation with psxrecomp. No game data: bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.703054+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Quof/gacha-force",
+      "url": "https://github.com/Quof/gacha-force",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T09:18:21Z",
+      "summary": "Gotcha Force (GameCube) running natively on Windows by static recompilation. Bring your own disc image: nothing of the game is included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.702335+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -246,6 +421,1147 @@
       ]
     },
     {
+      "title": "santiagax99/fh2-recompiled-nx",
+      "url": "https://github.com/santiagax99/fh2-recompiled-nx",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T10:32:44Z",
+      "summary": "Nintendo Switch port of FH2 Recompiled (static recompilation of Forza Horizon 2, Xbox 360). Work in progress. No game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.701596+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch",
+          "switch port"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Simon3Sarkis/ps3-porting-playbook",
+      "url": "https://github.com/Simon3Sarkis/ps3-porting-playbook",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T09:43:36Z",
+      "summary": "Toolkit and guide for turning a PS3 game you own into a native PC program by static recompilation: translators, renderer, DLSS/FSR/XeSS, HDR, simple installation, and instructions for Claude. No game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.700755+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "ArakiW/switch-game-porting-skill",
+      "url": "https://github.com/ArakiW/switch-game-porting-skill",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T10:14:06Z",
+      "summary": "Production-grade AI Agent Skill & engineering encyclopedia for Nintendo Switch game porting, static recompilation, ARM64/ELF32 rehosting, deko3d/Maxwell optimization, NCA LZ4 packaging & MOD pipelines Topics: agent-skills, arm64-neon, deko3d, game-porting, libnx, nintendo-switch, performance-optimization",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.699701+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "iHaiDeeZ/FF-Resonance-PS4",
+      "url": "https://github.com/iHaiDeeZ/FF-Resonance-PS4",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T10:16:28Z",
+      "summary": "Final Fantasy Resonance (Switch) on jailbroken PS4: native static recompilation, NVN on Vulkan/RADV. Source only, bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.698735+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "BenGlut/CrashBandicoot3Recomp",
+      "url": "https://github.com/BenGlut/CrashBandicoot3Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T10:27:23Z",
+      "summary": "Crash Bandicoot 3 - Warped (PS1, PAL) native port by static recompilation with psxrecomp. No game data: bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.697922+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "BenGlut/CrashBashRecomp",
+      "url": "https://github.com/BenGlut/CrashBashRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T10:30:53Z",
+      "summary": "Crash Bash (PS1, PAL) native port by static recompilation with psxrecomp. No game data: bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.697206+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Gaaprdn/Street2-Android",
+      "url": "https://github.com/Gaaprdn/Street2-Android",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T11:06:06Z",
+      "summary": "Unofficial Android port of FIFA Street 2 (Xbox) using static recompilation (PrdnXBE), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate NTSC-U/C disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.696425+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable, android"
+      ]
+    },
+    {
+      "title": "FranciscoNexus/ATV-s-Freestyle",
+      "url": "https://github.com/FranciscoNexus/ATV-s-Freestyle",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-26T11:30:39Z",
+      "summary": "Native ARM64 (Android) port of *Pure*—an ATV racing game originally released for PC in 2008—created via static recompilation. This port does not include any game files; it requires the user to provide their own copy.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:26.695385+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "hakyong-tae/hexgl",
+      "url": "https://github.com/hakyong-tae/hexgl",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-26T03:16:05Z",
+      "summary": "Vite/Verse8 port of HexGL — futuristic WebGL racing game (MIT, by BKcore)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:25.072056+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webgl"
+      ]
+    },
+    {
+      "title": "NL-Retro-Decomps/redcat-rrr",
+      "url": "https://github.com/NL-Retro-Decomps/redcat-rrr",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T10:24:21Z",
+      "summary": "Matching decompilation of RedCat's Razende Rekenrace (Davilex, 1996, DOS), and a port of that source to Linux and the browser. Needs your own copy of the game data. Topics: c, davilex, decompilation, dos, educational-game, emscripten, game-port, racing-game, retro-gaming, reverse-engineering, sdl2, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:23.134987+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, linux"
+      ]
+    },
+    {
+      "title": "NL-Retro-Decomps/a2racer2",
+      "url": "https://github.com/NL-Retro-Decomps/a2racer2",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-26T10:44:40Z",
+      "summary": "Matching decompilation of A2 Racer II (Davilex, 1998, Windows), with a port to Linux and the browser. Needs your own copy of the game. Topics: c, davilex, decompilation, emscripten, game-port, opengl, racing-game, retro-gaming, reverse-engineering, sdl2, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-26T11:32:23.132385+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly, windows, linux"
+      ]
+    },
+    {
+      "title": "aerozouw/KUON-PS2-NATIVE",
+      "url": "https://github.com/aerozouw/KUON-PS2-NATIVE",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-25T20:07:24Z",
+      "summary": "Experimental native Android ARM64 port of Kuon (PS2, 2004) by static recompilation, with a Vulkan renderer and touch controls. No emulator, no game data: bring your own disc. Topics: android, arm64, kuon, native-port, playstation2, ps2, reverse-engineering, static-recompilation, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:50:04.698068+00:00",
+      "check": {
+        "checked_at": "2026-12-26T11:32:35.871933+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Experimental native Android ARM64 port of Kuon (PS2, 2004) by static recompilation, with a Vulkan renderer and touch controls. No emulator, no game data: bring your own disc.",
+        "latest_release_url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/tag/v0.0.2-dev",
+        "latest_release_name": "KUON 0.0.2-dev",
+        "release_assets": [
+          {
+            "name": "Kuon-0.0.2-dev-android.apk",
+            "url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/download/v0.0.2-dev/Kuon-0.0.2-dev-android.apk",
+            "size": 37917226
+          }
+        ],
+        "releases": [
+          {
+            "name": "KUON 0.0.2-dev",
+            "url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/tag/v0.0.2-dev",
+            "published_at": "2026-12-26T04:55:30Z",
+            "assets": [
+              {
+                "name": "Kuon-0.0.2-dev-android.apk",
+                "url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/download/v0.0.2-dev/Kuon-0.0.2-dev-android.apk",
+                "size": 37917226
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "KUON 0.0.1-dev",
+            "url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/tag/v0.0.1-dev",
+            "published_at": "2026-12-25T20:07:24Z",
+            "assets": [
+              {
+                "name": "Kuon-0.0.1-dev-android.apk",
+                "url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/download/v0.0.1-dev/Kuon-0.0.1-dev-android.apk",
+                "size": 37917226
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Kuon-0.0.2-dev-android.apk",
+          "url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/download/v0.0.2-dev/Kuon-0.0.2-dev-android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Kuon-0.0.1-dev-android.apk",
+          "url": "https://github.com/aerozouw/KUON-PS2-NATIVE/releases/download/v0.0.1-dev/Kuon-0.0.1-dev-android.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "edremix/Donkey-Kong-Arcade-PC-Port",
+      "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-25T22:17:24Z",
+      "summary": "Standalone Godot arcade reimplementation by edremix. ROM-free Windows x64 portable and Android releases; requires your own supported dkong.zip. No ROMs or extracted original game assets are distributed.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:50:03.101482+00:00",
+      "check": {
+        "checked_at": "2026-12-26T11:32:37.203210+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Standalone Godot arcade reimplementation by edremix. ROM-free Windows x64 portable and Android releases; requires your own supported dkong.zip. No ROMs or extracted original game assets are distributed.",
+        "latest_release_url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/tag/v1.1.0",
+        "latest_release_name": "v1.1.0 — Windows & Android (ROM-free)",
+        "release_assets": [
+          {
+            "name": "DonkeyKong-v1.1.0-android-universal.apk",
+            "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.1.0/DonkeyKong-v1.1.0-android-universal.apk",
+            "size": 51332493
+          },
+          {
+            "name": "DonkeyKong-v1.1.0-Windows-x64.zip",
+            "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.1.0/DonkeyKong-v1.1.0-Windows-x64.zip",
+            "size": 71717864
+          }
+        ],
+        "releases": [
+          {
+            "name": "v1.1.0 — Windows & Android (ROM-free)",
+            "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/tag/v1.1.0",
+            "published_at": "2026-12-12T01:44:42Z",
+            "assets": [
+              {
+                "name": "DonkeyKong-v1.1.0-android-universal.apk",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.1.0/DonkeyKong-v1.1.0-android-universal.apk",
+                "size": 51332493
+              },
+              {
+                "name": "DonkeyKong-v1.1.0-Windows-x64.zip",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.1.0/DonkeyKong-v1.1.0-Windows-x64.zip",
+                "size": 71717864
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.3 — RecompLauncher support",
+            "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/tag/v1.0.3",
+            "published_at": "2026-12-12T00:10:26Z",
+            "assets": [
+              {
+                "name": "DonkeyKong-v1.0.3-Windows-x64.zip",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.3/DonkeyKong-v1.0.3-Windows-x64.zip",
+                "size": 71556011
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v1.0.2 — ROM-free public edition",
+            "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/tag/v1.0.2",
+            "published_at": "2026-11-29T13:49:50Z",
+            "assets": [
+              {
+                "name": "DonkeyKong-1.0.2-ROM-Free-Source.zip",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/DonkeyKong-1.0.2-ROM-Free-Source.zip",
+                "size": 121557
+              },
+              {
+                "name": "DonkeyKong-1.0.2-Setup-Without-ROM.exe",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/DonkeyKong-1.0.2-Setup-Without-ROM.exe",
+                "size": 66632704
+              },
+              {
+                "name": "INSTALLATION.md",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/INSTALLATION.md",
+                "size": 3278
+              },
+              {
+                "name": "RELEASE-NOTES.md",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/RELEASE-NOTES.md",
+                "size": 412
+              },
+              {
+                "name": "SETUP.md",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/SETUP.md",
+                "size": 3858
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/SHA256SUMS.txt",
+                "size": 453
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "DonkeyKong-v1.1.0-android-universal.apk",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.1.0/DonkeyKong-v1.1.0-android-universal.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "DonkeyKong-v1.1.0-Windows-x64.zip",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.1.0/DonkeyKong-v1.1.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DonkeyKong-v1.0.3-Windows-x64.zip",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.3/DonkeyKong-v1.0.3-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DonkeyKong-1.0.2-ROM-Free-Source.zip",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/DonkeyKong-1.0.2-ROM-Free-Source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DonkeyKong-1.0.2-Setup-Without-ROM.exe",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/DonkeyKong-1.0.2-Setup-Without-ROM.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "INSTALLATION.md",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/INSTALLATION.md",
+          "type": "other_file"
+        },
+        {
+          "name": "RELEASE-NOTES.md",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/RELEASE-NOTES.md",
+          "type": "other_file"
+        },
+        {
+          "name": "SETUP.md",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/SETUP.md",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port/releases/download/v1.0.2/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: reimplementation",
+        "Есть игровые/платформенные признаки: game, rom, original game, windows, android"
+      ]
+    },
+    {
+      "title": "orkosoftware/heman-consolized",
+      "url": "https://github.com/orkosoftware/heman-consolized",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-25T22:52:22Z",
+      "summary": "Unofficial Windows and Android port of He-Man: The Most Powerful Game in the Universe, the delisted 2013 mobile game, reworked for controllers. Every move has its own remappable button, with Xbox, PlayStation and Switch prompts and no ads or in-app purchases. Needs your own copy of the Android game (v1.0.3 APK and OBB); no game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:50:03.099618+00:00",
+      "check": {
+        "checked_at": "2026-12-26T11:32:38.566188+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Windows and Android port of He-Man: The Most Powerful Game in the Universe, the delisted 2013 mobile game, reworked for controllers. Every move has its own remappable button, with Xbox, PlayStation and Switch prompts and no ads or in-app purchases. Needs your own copy of the Android game (v1.0.3 APK and OBB); no game files included.",
+        "latest_release_url": "https://github.com/orkosoftware/heman-consolized/releases/tag/v0.9.1",
+        "latest_release_name": "He-Man: The Most Powerful Game in the Universe - Consolized 0.9.1",
+        "release_assets": [
+          {
+            "name": "HeMan-Consolized-Android-v0.9.1.apk",
+            "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.1/HeMan-Consolized-Android-v0.9.1.apk",
+            "size": 10987972
+          },
+          {
+            "name": "HeMan-Consolized-Windows-x64-v0.9.1.zip",
+            "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.1/HeMan-Consolized-Windows-x64-v0.9.1.zip",
+            "size": 4012307
+          }
+        ],
+        "releases": [
+          {
+            "name": "He-Man: The Most Powerful Game in the Universe - Consolized 0.9.1",
+            "url": "https://github.com/orkosoftware/heman-consolized/releases/tag/v0.9.1",
+            "published_at": "2026-12-26T01:16:24Z",
+            "assets": [
+              {
+                "name": "HeMan-Consolized-Android-v0.9.1.apk",
+                "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.1/HeMan-Consolized-Android-v0.9.1.apk",
+                "size": 10987972
+              },
+              {
+                "name": "HeMan-Consolized-Windows-x64-v0.9.1.zip",
+                "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.1/HeMan-Consolized-Windows-x64-v0.9.1.zip",
+                "size": 4012307
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "He-Man: The Most Powerful Game in the Universe - Consolized 0.9.0",
+            "url": "https://github.com/orkosoftware/heman-consolized/releases/tag/v0.9.0",
+            "published_at": "2026-12-25T22:52:22Z",
+            "assets": [
+              {
+                "name": "HeMan-Consolized-Android-v0.9.0.apk",
+                "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.0/HeMan-Consolized-Android-v0.9.0.apk",
+                "size": 10960003
+              },
+              {
+                "name": "HeMan-Consolized-Windows-x64-v0.9.0.zip",
+                "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.0/HeMan-Consolized-Windows-x64-v0.9.0.zip",
+                "size": 4010132
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "HeMan-Consolized-Android-v0.9.1.apk",
+          "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.1/HeMan-Consolized-Android-v0.9.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "HeMan-Consolized-Windows-x64-v0.9.1.zip",
+          "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.1/HeMan-Consolized-Windows-x64-v0.9.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "HeMan-Consolized-Android-v0.9.0.apk",
+          "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.0/HeMan-Consolized-Android-v0.9.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "HeMan-Consolized-Windows-x64-v0.9.0.zip",
+          "url": "https://github.com/orkosoftware/heman-consolized/releases/download/v0.9.0/HeMan-Consolized-Windows-x64-v0.9.0.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android, apk"
+      ]
+    },
+    {
+      "title": "NeuroToxinCS/portal2-android",
+      "url": "https://github.com/NeuroToxinCS/portal2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-25T23:48:39Z",
+      "summary": "Portal 2 statically recompiled from its Linux x86 binaries to native ARM64: playable on Android. Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:50:03.098660+00:00",
+      "check": {
+        "checked_at": "2026-12-26T11:32:39.900211+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Portal 2 statically recompiled from its Linux x86 binaries to native ARM64: playable on Android. Bring your own copy of the game.",
+        "latest_release_url": "https://github.com/NeuroToxinCS/portal2-android/releases/tag/android-0.1.2",
+        "latest_release_name": "Portal 2 on Android 0.1.2",
+        "release_assets": [
+          {
+            "name": "android-dxvk-3.2-p2.zip",
+            "url": "https://github.com/NeuroToxinCS/portal2-android/releases/download/android-0.1.2/android-dxvk-3.2-p2.zip",
+            "size": 2693376
+          }
+        ],
+        "releases": [
+          {
+            "name": "Portal 2 on Android 0.1.2",
+            "url": "https://github.com/NeuroToxinCS/portal2-android/releases/tag/android-0.1.2",
+            "published_at": "2026-12-25T23:48:06Z",
+            "assets": [
+              {
+                "name": "android-dxvk-3.2-p2.zip",
+                "url": "https://github.com/NeuroToxinCS/portal2-android/releases/download/android-0.1.2/android-dxvk-3.2-p2.zip",
+                "size": 2693376
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Portal 2 on Android 0.1.1",
+            "url": "https://github.com/NeuroToxinCS/portal2-android/releases/tag/android-0.1.1",
+            "published_at": "2026-12-25T22:14:46Z",
+            "assets": [
+              {
+                "name": "android-dxvk-3.2-p1.zip",
+                "url": "https://github.com/NeuroToxinCS/portal2-android/releases/download/android-0.1.1/android-dxvk-3.2-p1.zip",
+                "size": 2692123
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Portal 2 on Android 0.1",
+            "url": "https://github.com/NeuroToxinCS/portal2-android/releases/tag/android-0.1",
+            "published_at": "2026-12-25T21:36:15Z",
+            "assets": [
+              {
+                "name": "android-dxvk-3.2-p1.zip",
+                "url": "https://github.com/NeuroToxinCS/portal2-android/releases/download/android-0.1/android-dxvk-3.2-p1.zip",
+                "size": 2692123
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "android-dxvk-3.2-p2.zip",
+          "url": "https://github.com/NeuroToxinCS/portal2-android/releases/download/android-0.1.2/android-dxvk-3.2-p2.zip",
+          "type": "archive"
+        },
+        {
+          "name": "android-dxvk-3.2-p1.zip",
+          "url": "https://github.com/NeuroToxinCS/portal2-android/releases/download/android-0.1.1/android-dxvk-3.2-p1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "android-dxvk-3.2-p1.zip",
+          "url": "https://github.com/NeuroToxinCS/portal2-android/releases/download/android-0.1/android-dxvk-3.2-p1.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable, linux, android"
+      ]
+    },
+    {
+      "title": "PantaRei1983/cobrasplendente",
+      "url": "https://github.com/PantaRei1983/cobrasplendente",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T22:57:51Z",
+      "summary": "Konami Cobra Arcade static recompilation (Racing Jam DX and Fighting Wu-Shu 2nd!) - no game code, data and ROMs included Topics: konami, konami-cobra, racing-jam, racing-jam-dx",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.347617+00:00",
+      "check": {
+        "checked_at": "2026-12-26T11:32:41.261250+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Konami Cobra Arcade static recompilation (Racing Jam DX and Fighting Wu-Shu 2nd!) - no game code, data and ROMs included",
+        "latest_release_url": "https://github.com/PantaRei1983/cobrasplendente/releases/tag/v0.21b",
+        "latest_release_name": "v0.21b - #2 beta release. Only on Windows",
+        "release_assets": [
+          {
+            "name": "CobraSplendente-windows-v0.21b.zip",
+            "url": "https://github.com/PantaRei1983/cobrasplendente/releases/download/v0.21b/CobraSplendente-windows-v0.21b.zip",
+            "size": 7952483
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.21b - #2 beta release. Only on Windows",
+            "url": "https://github.com/PantaRei1983/cobrasplendente/releases/tag/v0.21b",
+            "published_at": "2026-12-25T22:39:41Z",
+            "assets": [
+              {
+                "name": "CobraSplendente-windows-v0.21b.zip",
+                "url": "https://github.com/PantaRei1983/cobrasplendente/releases/download/v0.21b/CobraSplendente-windows-v0.21b.zip",
+                "size": 7952483
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.20b - First public beta release. Only on Windows",
+            "url": "https://github.com/PantaRei1983/cobrasplendente/releases/tag/v0.20b",
+            "published_at": "2026-12-25T18:20:25Z",
+            "assets": [
+              {
+                "name": "CobraSplendente-windows-v0.20b.zip",
+                "url": "https://github.com/PantaRei1983/cobrasplendente/releases/download/v0.20b/CobraSplendente-windows-v0.20b.zip",
+                "size": 7940738
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "CobraSplendente-windows-v0.21b.zip",
+          "url": "https://github.com/PantaRei1983/cobrasplendente/releases/download/v0.21b/CobraSplendente-windows-v0.21b.zip",
+          "type": "archive"
+        },
+        {
+          "name": "CobraSplendente-windows-v0.20b.zip",
+          "url": "https://github.com/PantaRei1983/cobrasplendente/releases/download/v0.20b/CobraSplendente-windows-v0.20b.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "MPDERPER/lbp-recomp",
+      "url": "https://github.com/MPDERPER/lbp-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T23:01:59Z",
+      "summary": "Static recompilation of LittleBigPlanet GOTY (PS3, BCUS98208) to native Windows and Android (Vulkan), built on ps3recomp. No game files: bring your own dump.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.347106+00:00",
+      "check": {
+        "checked_at": "2026-12-26T11:32:42.612359+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of LittleBigPlanet GOTY (PS3, BCUS98208) to native Windows and Android (Vulkan), built on ps3recomp. No game files: bring your own dump.",
+        "latest_release_url": "https://github.com/MPDERPER/lbp-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "LBP Recomp 0.1.0",
+        "release_assets": [
+          {
+            "name": "LBP-Recomp-0.1.0.apk",
+            "url": "https://github.com/MPDERPER/lbp-recomp/releases/download/v0.1.0/LBP-Recomp-0.1.0.apk",
+            "size": 222288781
+          }
+        ],
+        "releases": [
+          {
+            "name": "LBP Recomp 0.1.0",
+            "url": "https://github.com/MPDERPER/lbp-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-25T23:01:59Z",
+            "assets": [
+              {
+                "name": "LBP-Recomp-0.1.0.apk",
+                "url": "https://github.com/MPDERPER/lbp-recomp/releases/download/v0.1.0/LBP-Recomp-0.1.0.apk",
+                "size": 222288781
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "LBP-Recomp-0.1.0.apk",
+          "url": "https://github.com/MPDERPER/lbp-recomp/releases/download/v0.1.0/LBP-Recomp-0.1.0.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "VictorMarcinschi/ShatteredMemories",
+      "url": "https://github.com/VictorMarcinschi/ShatteredMemories",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-25T23:33:09Z",
+      "summary": "Play Silent Hill: Shattered Memories (Wii, PAL) as a native Windows game: a static recompilation with Vulkan, up to 4K at 60+ fps, keyboard, mouse and controller support. Bring your own disc. Topics: cpp, game-preservation, native-port, nintendo-wii, pc-port, powerpc, recomp, recompilation, recomplauncher, silent-hill, silent-hill-shattered-memories, static-recompilation, survival-horror, vulkan, wii, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-25T23:49:57.346439+00:00",
+      "check": {
+        "checked_at": "2026-12-26T11:32:43.966280+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Play Silent Hill: Shattered Memories (Wii, PAL) as a native Windows game: a static recompilation with Vulkan, up to 4K at 60+ fps, keyboard, mouse and controller support. Bring your own disc.",
+        "latest_release_url": "https://github.com/VictorMarcinschi/ShatteredMemories/releases/tag/v0.1.9",
+        "latest_release_name": "0.1.9",
+        "release_assets": [
+          {
+            "name": "ShatteredMemories-0.1.9-Windows-x64.zip",
+            "url": "https://github.com/VictorMarcinschi/ShatteredMemories/releases/download/v0.1.9/ShatteredMemories-0.1.9-Windows-x64.zip",
+            "size": 1429029
+          }
+        ],
+        "releases": [
+          {
+            "name": "0.1.9",
+            "url": "https://github.com/VictorMarcinschi/ShatteredMemories/releases/tag/v0.1.9",
+            "published_at": "2026-12-25T23:18:53Z",
+            "assets": [
+              {
+                "name": "ShatteredMemories-0.1.9-Windows-x64.zip",
+                "url": "https://github.com/VictorMarcinschi/ShatteredMemories/releases/download/v0.1.9/ShatteredMemories-0.1.9-Windows-x64.zip",
+                "size": 1429029
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "ShatteredMemories-0.1.9-Windows-x64.zip",
+          "url": "https://github.com/VictorMarcinschi/ShatteredMemories/releases/download/v0.1.9/ShatteredMemories-0.1.9-Windows-x64.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
       "title": "VictorMarcinschi/Dead-Space-Extraction-Recomp",
       "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp",
       "source_name": "GitHub: static recompilation",
@@ -254,7 +1570,73 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-25T23:49:57.345618+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-26T11:32:45.295345+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Windows build of Dead Space Extraction (PS3), made by static recompilation with a Direct3D 12 renderer. Built on your PC from your own copy; no game files included.",
+        "latest_release_url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/tag/v0.1.2",
+        "latest_release_name": "v0.1.2: crash fix, button prompts for your device, quit button",
+        "release_assets": [
+          {
+            "name": "DeadSpaceExtraction-v0.1.2-Windows-x64.zip",
+            "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/download/v0.1.2/DeadSpaceExtraction-v0.1.2-Windows-x64.zip",
+            "size": 7307309
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.2: crash fix, button prompts for your device, quit button",
+            "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/tag/v0.1.2",
+            "published_at": "2026-12-25T23:46:45Z",
+            "assets": [
+              {
+                "name": "DeadSpaceExtraction-v0.1.2-Windows-x64.zip",
+                "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/download/v0.1.2/DeadSpaceExtraction-v0.1.2-Windows-x64.zip",
+                "size": 7307309
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.1: crash fix for slower graphics chips",
+            "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-25T19:48:02Z",
+            "assets": [
+              {
+                "name": "DeadSpaceExtraction-v0.1.1-Windows-x64.zip",
+                "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/download/v0.1.1/DeadSpaceExtraction-v0.1.1-Windows-x64.zip",
+                "size": 7271158
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0: first release",
+            "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-24T15:26:59Z",
+            "assets": [
+              {
+                "name": "DeadSpaceExtraction-v0.1.0-Windows-x64.zip",
+                "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/download/v0.1.0/DeadSpaceExtraction-v0.1.0-Windows-x64.zip",
+                "size": 7269462
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -268,9 +1650,26 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "DeadSpaceExtraction-v0.1.2-Windows-x64.zip",
+          "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/download/v0.1.2/DeadSpaceExtraction-v0.1.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DeadSpaceExtraction-v0.1.1-Windows-x64.zip",
+          "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/download/v0.1.1/DeadSpaceExtraction-v0.1.1-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "DeadSpaceExtraction-v0.1.0-Windows-x64.zip",
+          "url": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp/releases/download/v0.1.0/DeadSpaceExtraction-v0.1.0-Windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
