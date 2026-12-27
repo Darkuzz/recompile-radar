@@ -1,49 +1,91 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T17:57:05.131082+00:00",
+  "last_updated": "2026-12-27T23:38:49.754632+00:00",
   "candidates": [
     {
-      "title": "phoenixbyrd/creatures2-android",
-      "url": "https://github.com/phoenixbyrd/creatures2-android",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-27T13:11:56Z",
-      "summary": "Creatures 2 for Android — native port on the Zeetures engine, Android-first touch controls. Bring your own game data.",
+      "title": "nathansweet-sweetrationalism/proofcompile-raptor",
+      "url": "https://github.com/nathansweet-sweetrationalism/proofcompile-raptor",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-27T22:47:30Z",
+      "summary": "Zero-source static binary recompilation of 1994 Raptor: Call of the Shadows (Original 1:1) for Windows x64 and Android ARM32. Closed-source game; bring your own data.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-27T17:56:50.594737+00:00",
+      "found_at": "2026-12-27T23:38:35.619998+00:00",
       "check": null,
-      "category": "android",
+      "category": "pc",
       "platforms_guess": [
-        "Android"
+        "Android",
+        "PC"
       ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
           "android"
         ],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
         "other_platform_terms": []
       },
       "build_links": [],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
       ],
-      "relevance_score": 5,
+      "relevance_score": 9,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: native port",
-        "Есть игровые/платформенные признаки: game, android"
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
       ]
     },
     {
-      "title": "RE4LeonMeow/Signalles",
-      "url": "https://github.com/RE4LeonMeow/Signalles",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-27T15:39:47Z",
-      "summary": "Unofficial native Android port of SIGNALIS with touch controls, controller support and a launcher in the style of the game.",
+      "title": "rages4calm/BreathOfFire4PSXRecomp",
+      "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-27T23:15:14Z",
+      "summary": "Breath of Fire IV (PlayStation, American disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, free camera, save states, rewind, map, guide, HD pictures, randomizer, Archipelago, hacks and translations. Everything optional. Bring your own disc. Topics: android, archipelago, breath-of-fire, breath-of-fire-4, jrpg, linux, playstation, psx, randomizer, recompilation, retroachievements, static-recompilation, steam-deck, widescreen",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-27T17:56:50.593629+00:00",
+      "found_at": "2026-12-27T23:38:35.619074+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "VinTeRuS/witcher-re",
+      "url": "https://github.com/VinTeRuS/witcher-re",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T20:10:17Z",
+      "summary": "Android port of The Witcher: Enhanced Edition (no game files)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T23:38:33.976591+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -70,51 +112,14 @@
       ]
     },
     {
-      "title": "guillaumemonet/banshee-java",
-      "url": "https://github.com/guillaumemonet/banshee-java",
+      "title": "RE4LeonMeow/latsoP-Redux",
+      "url": "https://github.com/RE4LeonMeow/latsoP-Redux",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-27T15:56:41Z",
-      "summary": "Banshee (Core Design, Amiga AGA, 1994), the vertical shoot'em up, in Java for Windows and Android: an unofficial, non-profit fan port with a native engine written from the original's behaviour, no emulation. Reads your own SPS 0633 IPF disks through the studio's start-up screen; nothing downloaded, no game data included. Topics: amiga, amiga-port-kit, android, eloane-studio, game-port, game-preservation, ipf, java, lwjgl, retro-gaming, reverse-engineering, shmup, shoot-em-up",
+      "published": "2026-12-27T23:25:39Z",
+      "summary": "Unofficial native Android port of Postal Redux with touch controls, controller support and a launcher in the style of the game.",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-27T17:56:50.592431+00:00",
-      "check": null,
-      "category": "pc",
-      "platforms_guess": [
-        "Android",
-        "PC"
-      ],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [
-          "android"
-        ],
-        "pc_terms": [
-          "windows"
-        ],
-        "other_platform_terms": []
-      },
-      "build_links": [],
-      "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
-      ],
-      "relevance_score": 6,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: fan port",
-        "Есть игровые/платформенные признаки: game, windows, android"
-      ]
-    },
-    {
-      "title": "xqz42/ToME4-Android",
-      "url": "https://github.com/xqz42/ToME4-Android",
-      "source_name": "GitHub: Android ports",
-      "published": "2026-12-27T17:24:12Z",
-      "summary": "Unofficial ToME4 Android port for ARM64 · Touch controls, inventory and talent UI · English / 日本語 / 中文 · Game files required separately",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-27T17:56:50.590649+00:00",
+      "found_at": "2026-12-27T23:38:33.974072+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -133,76 +138,22 @@
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
       ],
-      "relevance_score": 5,
+      "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
         "Есть игровые/платформенные признаки: game, android"
       ]
     },
     {
-      "title": "DevZer0D4Y/JoJoEoH-iOS",
-      "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS",
+      "title": "alondero/macrogue",
+      "url": "https://github.com/alondero/macrogue",
       "source_name": "GitHub: static recompilation",
-      "published": "2026-12-27T15:39:26Z",
-      "summary": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "published": "2026-12-27T21:52:21Z",
+      "summary": "Static recompilation of Mac Rogue 3.0 for Windows (bring your own game files)",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-27T17:56:44.990790+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [],
-        "pc_terms": [],
-        "other_platform_terms": []
-      },
-      "build_links": [],
-      "classification_notes": [],
-      "relevance_score": 10,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game"
-      ]
-    },
-    {
-      "title": "nikolaygorb/BodycountRecomp",
-      "url": "https://github.com/nikolaygorb/BodycountRecomp",
-      "source_name": "GitHub: static recompilation",
-      "published": "2026-12-27T16:50:18Z",
-      "summary": "Bodycount 2011 [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-27T17:56:44.990174+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [],
-        "pc_terms": [],
-        "other_platform_terms": []
-      },
-      "build_links": [],
-      "classification_notes": [],
-      "relevance_score": 10,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game"
-      ]
-    },
-    {
-      "title": "gallaux/space-jam-recomp",
-      "url": "https://github.com/gallaux/space-jam-recomp",
-      "source_name": "GitHub: static recompilation",
-      "published": "2026-12-27T17:56:25Z",
-      "summary": "Static recompilation of Space Jam (DOS, 1996) to native C: widescreen, 1 to 4 players, online play with rollback, and the best pictures and sound of the PC, Saturn and PlayStation versions. Runs on Windows and Mac. Original game required.",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-27T17:56:44.989452+00:00",
+      "found_at": "2026-12-27T23:38:28.117103+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -220,6 +171,1175 @@
       "classification_notes": [
         "В описании обнаружены признаки PC-поддержки."
       ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "Bizzerowasnotavailable/Ecstasy-NX",
+      "url": "https://github.com/Bizzerowasnotavailable/Ecstasy-NX",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T21:56:19Z",
+      "summary": "Static recompilation of GTA Tropical Edition (PS2 port), a total conversion mod of Vice City, for the Nintendo Switch. No game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T23:38:28.116591+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch",
+          "ps2 port"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Simon3Sarkis/killzone-hd-pc-recomp",
+      "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T22:51:35Z",
+      "summary": "Killzone HD (2012, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T23:38:28.115980+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "zhom/cogore",
+      "url": "https://github.com/zhom/cogore",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T23:28:47Z",
+      "summary": "A free, open source system design game on a live circuit board. Fix real failures with caches, queues and databases. Topics: astro, browser-game, distributed-systems, educational-game, pwa, rust, scalability, simulation, system-design, system-design-interview, typescript, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T23:38:24.579740+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "omerbenguigui/CodeBreaker-Game",
+      "url": "https://github.com/omerbenguigui/CodeBreaker-Game",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T22:59:44Z",
+      "summary": "Bulls and Cows game built in C11 and WebAssembly, featuring four game modes, an algorithmic solver, mobile gameplay, player achievements and cross-device cloud saves for Windows and browser players. Topics: algorithms, browser-game, bulls-and-cows, c, c11, cloud-save, game-development, mobile-game, puzzle-game, supabase, visual-studio, wasm, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T23:38:24.577495+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, gameplay, webassembly, wasm, windows",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "ermancekic/colossus",
+      "url": "https://github.com/ermancekic/colossus",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T23:02:06Z",
+      "summary": "Pixel art city builder on the back of a walking giant. Build a town on a colossal Highland beast, keep it fed and balanced, fight off raiders and outrun the winter. Free in the browser. Rust simulation in WebAssembly, drawn with PixiJS and React. Topics: 2d-game, browser-game, city-builder, colony-sim, game, gamedev, html5-game, indie-game, pixel-art, pixijs, react, rust, simulation-game, strategy-game, survival-game, typescript, vite, wasm, webassembly, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T23:38:24.576493+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "html5",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm, webgl, html5",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "nearbycoder/sweet-tether",
+      "url": "https://github.com/nearbycoder/sweet-tether",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T23:35:41Z",
+      "summary": "384,400 kilometres of taffy. An incremental game made with Blood and WebAssembly. Topics: browser-game, incremental-game, threejs, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T23:38:24.573388+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "phoenixbyrd/creatures2-android",
+      "url": "https://github.com/phoenixbyrd/creatures2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T13:11:56Z",
+      "summary": "Creatures 2 for Android — native port on the Zeetures engine, Android-first touch controls. Bring your own game data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.594737+00:00",
+      "check": {
+        "checked_at": "2026-12-27T23:38:37.558071+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Creatures 2 for Android — native port on the Zeetures engine, Android-first touch controls. Bring your own game data.",
+        "latest_release_url": "https://github.com/phoenixbyrd/creatures2-android/releases/tag/v0.99.1-c2-android24",
+        "latest_release_name": "Creatures 2 for Android c2-android24",
+        "release_assets": [
+          {
+            "name": "creatures2.apk",
+            "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android24/creatures2.apk",
+            "size": 30271773
+          }
+        ],
+        "releases": [
+          {
+            "name": "Creatures 2 for Android c2-android24",
+            "url": "https://github.com/phoenixbyrd/creatures2-android/releases/tag/v0.99.1-c2-android24",
+            "published_at": "2026-12-27T13:11:57Z",
+            "assets": [
+              {
+                "name": "creatures2.apk",
+                "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android24/creatures2.apk",
+                "size": 30271773
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Creatures 2 for Android c2-android23",
+            "url": "https://github.com/phoenixbyrd/creatures2-android/releases/tag/v0.99.1-c2-android23",
+            "published_at": "2026-12-27T12:56:19Z",
+            "assets": [
+              {
+                "name": "creatures2.apk",
+                "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android23/creatures2.apk",
+                "size": 30271773
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Creatures 2 c2-android22",
+            "url": "https://github.com/phoenixbyrd/creatures2-android/releases/tag/v0.99.1-c2-android22",
+            "published_at": "2026-12-27T12:40:44Z",
+            "assets": [
+              {
+                "name": "creatures2.apk",
+                "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android22/creatures2.apk",
+                "size": 30271773
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Creatures 2 c2-android21",
+            "url": "https://github.com/phoenixbyrd/creatures2-android/releases/tag/v0.99.1-c2-android21",
+            "published_at": "2026-12-27T12:24:10Z",
+            "assets": [
+              {
+                "name": "creatures2.apk",
+                "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android21/creatures2.apk",
+                "size": 30271773
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Creatures 2 for Android c2-android20",
+            "url": "https://github.com/phoenixbyrd/creatures2-android/releases/tag/v0.99.1-c2-android20",
+            "published_at": "2026-12-27T12:07:45Z",
+            "assets": [
+              {
+                "name": "creatures2.apk",
+                "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android20/creatures2.apk",
+                "size": 30271773
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Creatures 2 for Android — c2-android19",
+            "url": "https://github.com/phoenixbyrd/creatures2-android/releases/tag/v0.99.1-c2-android19",
+            "published_at": "2026-12-27T11:52:32Z",
+            "assets": [
+              {
+                "name": "creatures2.apk",
+                "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android19/creatures2.apk",
+                "size": 30271773
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "creatures2.apk",
+          "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android24/creatures2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "creatures2.apk",
+          "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android23/creatures2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "creatures2.apk",
+          "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android22/creatures2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "creatures2.apk",
+          "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android21/creatures2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "creatures2.apk",
+          "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android20/creatures2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "creatures2.apk",
+          "url": "https://github.com/phoenixbyrd/creatures2-android/releases/download/v0.99.1-c2-android19/creatures2.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: native port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "RE4LeonMeow/Signalles",
+      "url": "https://github.com/RE4LeonMeow/Signalles",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T15:39:47Z",
+      "summary": "Unofficial native Android port of SIGNALIS with touch controls, controller support and a launcher in the style of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.593629+00:00",
+      "check": {
+        "checked_at": "2026-12-27T23:38:39.263431+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Android port of SIGNALIS with touch controls, controller support and a launcher in the style of the game.",
+        "latest_release_url": "https://github.com/RE4LeonMeow/Signalles/releases/tag/1.0",
+        "latest_release_name": "First Release",
+        "release_assets": [
+          {
+            "name": "Signalles-1.0.apk",
+            "url": "https://github.com/RE4LeonMeow/Signalles/releases/download/1.0/Signalles-1.0.apk",
+            "size": 27324934
+          }
+        ],
+        "releases": [
+          {
+            "name": "First Release",
+            "url": "https://github.com/RE4LeonMeow/Signalles/releases/tag/1.0",
+            "published_at": "2026-12-27T15:39:47Z",
+            "assets": [
+              {
+                "name": "Signalles-1.0.apk",
+                "url": "https://github.com/RE4LeonMeow/Signalles/releases/download/1.0/Signalles-1.0.apk",
+                "size": 27324934
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "1.01 Update",
+            "url": "https://github.com/RE4LeonMeow/Signalles/releases/tag/1.01",
+            "published_at": "2026-12-27T23:34:42Z",
+            "assets": [
+              {
+                "name": "Signalles-1.01.apk",
+                "url": "https://github.com/RE4LeonMeow/Signalles/releases/download/1.01/Signalles-1.01.apk",
+                "size": 27324934
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Signalles-1.0.apk",
+          "url": "https://github.com/RE4LeonMeow/Signalles/releases/download/1.0/Signalles-1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Signalles-1.01.apk",
+          "url": "https://github.com/RE4LeonMeow/Signalles/releases/download/1.01/Signalles-1.01.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "guillaumemonet/banshee-java",
+      "url": "https://github.com/guillaumemonet/banshee-java",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T15:56:41Z",
+      "summary": "Banshee (Core Design, Amiga AGA, 1994), the vertical shoot'em up, in Java for Windows and Android: an unofficial, non-profit fan port with a native engine written from the original's behaviour, no emulation. Reads your own SPS 0633 IPF disks through the studio's start-up screen; nothing downloaded, no game data included. Topics: amiga, amiga-port-kit, android, eloane-studio, game-port, game-preservation, ipf, java, lwjgl, retro-gaming, reverse-engineering, shmup, shoot-em-up",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.592431+00:00",
+      "check": {
+        "checked_at": "2026-12-27T23:38:40.709868+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Banshee (Core Design, Amiga AGA, 1994), the vertical shoot'em up, in Java for Windows and Android: an unofficial, non-profit fan port with a native engine written from the original's behaviour, no emulation. Reads your own SPS 0633 IPF disks through the studio's start-up screen; nothing downloaded, no game data included.",
+        "latest_release_url": "https://github.com/guillaumemonet/banshee-java/releases/tag/v0.4.0",
+        "latest_release_name": "Banshee 0.4.0 — native engine",
+        "release_assets": [
+          {
+            "name": "Banshee-0.4.0-android.apk",
+            "url": "https://github.com/guillaumemonet/banshee-java/releases/download/v0.4.0/Banshee-0.4.0-android.apk",
+            "size": 2963732
+          },
+          {
+            "name": "Banshee-0.4.0-windows.zip",
+            "url": "https://github.com/guillaumemonet/banshee-java/releases/download/v0.4.0/Banshee-0.4.0-windows.zip",
+            "size": 30032597
+          }
+        ],
+        "releases": [
+          {
+            "name": "Banshee 0.4.0 — native engine",
+            "url": "https://github.com/guillaumemonet/banshee-java/releases/tag/v0.4.0",
+            "published_at": "2026-12-27T15:19:59Z",
+            "assets": [
+              {
+                "name": "Banshee-0.4.0-android.apk",
+                "url": "https://github.com/guillaumemonet/banshee-java/releases/download/v0.4.0/Banshee-0.4.0-android.apk",
+                "size": 2963732
+              },
+              {
+                "name": "Banshee-0.4.0-windows.zip",
+                "url": "https://github.com/guillaumemonet/banshee-java/releases/download/v0.4.0/Banshee-0.4.0-windows.zip",
+                "size": 30032597
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Banshee-0.4.0-android.apk",
+          "url": "https://github.com/guillaumemonet/banshee-java/releases/download/v0.4.0/Banshee-0.4.0-android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Banshee-0.4.0-windows.zip",
+          "url": "https://github.com/guillaumemonet/banshee-java/releases/download/v0.4.0/Banshee-0.4.0-windows.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: fan port",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "xqz42/ToME4-Android",
+      "url": "https://github.com/xqz42/ToME4-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T17:24:12Z",
+      "summary": "Unofficial ToME4 Android port for ARM64 · Touch controls, inventory and talent UI · English / 日本語 / 中文 · Game files required separately",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.590649+00:00",
+      "check": {
+        "checked_at": "2026-12-27T23:38:42.321601+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial ToME4 Android port for ARM64 · Touch controls, inventory and talent UI · English / 日本語 / 中文 · Game files required separately",
+        "latest_release_url": "https://github.com/xqz42/ToME4-Android/releases/tag/v0.08-build49",
+        "latest_release_name": "ToME4 Android V0.08 · Build 49 · Multilingual Clean ARM64",
+        "release_assets": [
+          {
+            "name": "ToME4-Android-V0.08-Build49-Clean-ARM64.apk",
+            "url": "https://github.com/xqz42/ToME4-Android/releases/download/v0.08-build49/ToME4-Android-V0.08-Build49-Clean-ARM64.apk",
+            "size": 8684564
+          }
+        ],
+        "releases": [
+          {
+            "name": "ToME4 Android V0.08 · Build 49 · Multilingual Clean ARM64",
+            "url": "https://github.com/xqz42/ToME4-Android/releases/tag/v0.08-build49",
+            "published_at": "2026-12-27T18:06:04Z",
+            "assets": [
+              {
+                "name": "ToME4-Android-V0.08-Build49-Clean-ARM64.apk",
+                "url": "https://github.com/xqz42/ToME4-Android/releases/download/v0.08-build49/ToME4-Android-V0.08-Build49-Clean-ARM64.apk",
+                "size": 8684564
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "ToME4 Android V0.08 · Clean ARM64",
+            "url": "https://github.com/xqz42/ToME4-Android/releases/tag/v0.08",
+            "published_at": "2026-12-27T17:15:31Z",
+            "assets": [
+              {
+                "name": "ToME4-Android-V0.08-Clean-ARM64.apk",
+                "url": "https://github.com/xqz42/ToME4-Android/releases/download/v0.08/ToME4-Android-V0.08-Clean-ARM64.apk",
+                "size": 8619028
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "V0.06 · Android ARM64 纯净版",
+            "url": "https://github.com/xqz42/ToME4-Android/releases/tag/v0.06",
+            "published_at": "2026-12-22T14:48:45Z",
+            "assets": [
+              {
+                "name": "ToME4-Android-V0.06-Clean-ARM64.apk",
+                "url": "https://github.com/xqz42/ToME4-Android/releases/download/v0.06/ToME4-Android-V0.06-Clean-ARM64.apk",
+                "size": 8430474
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "ToME4-Android-V0.08-Build49-Clean-ARM64.apk",
+          "url": "https://github.com/xqz42/ToME4-Android/releases/download/v0.08-build49/ToME4-Android-V0.08-Build49-Clean-ARM64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "ToME4-Android-V0.08-Clean-ARM64.apk",
+          "url": "https://github.com/xqz42/ToME4-Android/releases/download/v0.08/ToME4-Android-V0.08-Clean-ARM64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "ToME4-Android-V0.06-Clean-ARM64.apk",
+          "url": "https://github.com/xqz42/ToME4-Android/releases/download/v0.06/ToME4-Android-V0.06-Clean-ARM64.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "DevZer0D4Y/JoJoEoH-iOS",
+      "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T15:39:26Z",
+      "summary": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:44.990790+00:00",
+      "check": {
+        "checked_at": "2026-12-27T23:38:43.857523+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+        "latest_release_url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/tag/v0.1.0",
+        "latest_release_name": "JoJo's Bizarre Adventure: Eyes of Heaven for iOS 0.1.0",
+        "release_assets": [
+          {
+            "name": "JoJoEoH-iOS.ipa",
+            "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+            "size": 141070354
+          }
+        ],
+        "releases": [
+          {
+            "name": "JoJo's Bizarre Adventure: Eyes of Heaven for iOS 0.1.0",
+            "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/tag/v0.1.0",
+            "published_at": "2026-12-27T15:39:27Z",
+            "assets": [
+              {
+                "name": "JoJoEoH-iOS.ipa",
+                "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+                "size": 141070354
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "JoJoEoH-iOS.ipa",
+          "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+          "type": "ios_package"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "nikolaygorb/BodycountRecomp",
+      "url": "https://github.com/nikolaygorb/BodycountRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T16:50:18Z",
+      "summary": "Bodycount 2011 [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:44.990174+00:00",
+      "check": {
+        "checked_at": "2026-12-27T23:38:45.214534+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Bodycount 2011 [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
+        "latest_release_url": "https://github.com/nikolaygorb/BodycountRecomp/releases/tag/1.1",
+        "latest_release_name": "1.1",
+        "release_assets": [
+          {
+            "name": "Bodycount-Linux-x64.tar.gz",
+            "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.1/Bodycount-Linux-x64.tar.gz",
+            "size": 90413824
+          },
+          {
+            "name": "Bodycount-Windows-x64.zip",
+            "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.1/Bodycount-Windows-x64.zip",
+            "size": 41210414
+          }
+        ],
+        "releases": [
+          {
+            "name": "1.1",
+            "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/tag/1.1",
+            "published_at": "2026-12-27T18:00:14Z",
+            "assets": [
+              {
+                "name": "Bodycount-Linux-x64.tar.gz",
+                "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.1/Bodycount-Linux-x64.tar.gz",
+                "size": 90413824
+              },
+              {
+                "name": "Bodycount-Windows-x64.zip",
+                "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.1/Bodycount-Windows-x64.zip",
+                "size": 41210414
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "1.0",
+            "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/tag/1.0",
+            "published_at": "2026-12-24T08:45:24Z",
+            "assets": [
+              {
+                "name": "Bodycount-Linux-x64.tar.gz",
+                "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.0/Bodycount-Linux-x64.tar.gz",
+                "size": 90256696
+              },
+              {
+                "name": "BodycountRecomp-Windows-x64.zip",
+                "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.0/BodycountRecomp-Windows-x64.zip",
+                "size": 36256839
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "Bodycount-Linux-x64.tar.gz",
+          "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.1/Bodycount-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Bodycount-Windows-x64.zip",
+          "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.1/Bodycount-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Bodycount-Linux-x64.tar.gz",
+          "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.0/Bodycount-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "BodycountRecomp-Windows-x64.zip",
+          "url": "https://github.com/nikolaygorb/BodycountRecomp/releases/download/1.0/BodycountRecomp-Windows-x64.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "gallaux/space-jam-recomp",
+      "url": "https://github.com/gallaux/space-jam-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T17:56:25Z",
+      "summary": "Static recompilation of Space Jam (DOS, 1996) to native C: widescreen, 1 to 4 players, online play with rollback, and the best pictures and sound of the PC, Saturn and PlayStation versions. Runs on Windows and Mac. Original game required.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:44.989452+00:00",
+      "check": {
+        "checked_at": "2026-12-27T23:38:46.686780+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Space Jam (DOS, 1996) to native C: widescreen, 1 to 4 players, online play with rollback, and the best pictures and sound of the PC, Saturn and PlayStation versions. Runs on Windows and Mac. Original game required.",
+        "latest_release_url": "https://github.com/gallaux/space-jam-recomp/releases/tag/v0.2.2",
+        "latest_release_name": "Space Jam Recomp v0.2.2",
+        "release_assets": [
+          {
+            "name": "SpaceJamRecomp-v0.2.2-linux-arm64.AppImage",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-linux-arm64.AppImage",
+            "size": 88869384
+          },
+          {
+            "name": "SpaceJamRecomp-v0.2.2-linux-x64.AppImage",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-linux-x64.AppImage",
+            "size": 96295416
+          },
+          {
+            "name": "SpaceJamRecomp-v0.2.2-macos-arm64.zip",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-macos-arm64.zip",
+            "size": 100544869
+          },
+          {
+            "name": "SpaceJamRecomp-v0.2.2-macos-x64.zip",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-macos-x64.zip",
+            "size": 104014297
+          },
+          {
+            "name": "SpaceJamRecomp-v0.2.2-windows-x64.zip",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-windows-x64.zip",
+            "size": 110795824
+          }
+        ],
+        "releases": [
+          {
+            "name": "Space Jam Recomp v0.2.2",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/tag/v0.2.2",
+            "published_at": "2026-12-27T20:12:19Z",
+            "assets": [
+              {
+                "name": "SpaceJamRecomp-v0.2.2-linux-arm64.AppImage",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-linux-arm64.AppImage",
+                "size": 88869384
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.2-linux-x64.AppImage",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-linux-x64.AppImage",
+                "size": 96295416
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.2-macos-arm64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-macos-arm64.zip",
+                "size": 100544869
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.2-macos-x64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-macos-x64.zip",
+                "size": 104014297
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.2-windows-x64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-windows-x64.zip",
+                "size": 110795824
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Space Jam Recomp v0.2.1",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/tag/v0.2.1",
+            "published_at": "2026-12-27T17:18:41Z",
+            "assets": [
+              {
+                "name": "SpaceJamRecomp-v0.2.1-linux-arm64.AppImage",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-linux-arm64.AppImage",
+                "size": 88869384
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.1-linux-x64.AppImage",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-linux-x64.AppImage",
+                "size": 96295416
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.1-macos-arm64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-macos-arm64.zip",
+                "size": 99702043
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.1-macos-x64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-macos-x64.zip",
+                "size": 103169777
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.1-windows-x64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-windows-x64.zip",
+                "size": 110777397
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Space Jam Recomp v0.2.0",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/tag/v0.2.0",
+            "published_at": "2026-12-27T16:42:38Z",
+            "assets": [
+              {
+                "name": "SpaceJamRecomp-v0.2.0-linux-arm64.AppImage",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-linux-arm64.AppImage",
+                "size": 84560392
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.0-linux-x64.AppImage",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-linux-x64.AppImage",
+                "size": 91744760
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.0-macos-arm64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-macos-arm64.zip",
+                "size": 99702065
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.0-macos-x64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-macos-x64.zip",
+                "size": 103169798
+              },
+              {
+                "name": "SpaceJamRecomp-v0.2.0-windows-x64.zip",
+                "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-windows-x64.zip",
+                "size": 110777415
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Space Jam Recomp v0.1.1",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-27T04:26:00Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Space Jam Recomp v0.1.0",
+            "url": "https://github.com/gallaux/space-jam-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-27T04:10:04Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "SpaceJamRecomp-v0.2.2-linux-arm64.AppImage",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-linux-arm64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.2-linux-x64.AppImage",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.2-macos-arm64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.2-macos-x64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-macos-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.2-windows-x64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.2/SpaceJamRecomp-v0.2.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.1-linux-arm64.AppImage",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-linux-arm64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.1-linux-x64.AppImage",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.1-macos-arm64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.1-macos-x64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-macos-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.1-windows-x64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.1/SpaceJamRecomp-v0.2.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.0-linux-arm64.AppImage",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-linux-arm64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.0-linux-x64.AppImage",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.0-macos-arm64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.0-macos-x64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-macos-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SpaceJamRecomp-v0.2.0-windows-x64.zip",
+          "url": "https://github.com/gallaux/space-jam-recomp/releases/download/v0.2.0/SpaceJamRecomp-v0.2.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 12,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -236,7 +1356,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T17:56:44.988652+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T23:38:48.369944+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Experimental, unofficial Nintendo Switch 2 port of Test Drive Unlimited 2 (Xbox 360) via static recompilation. Source and patches only, no game files.",
+        "latest_release_url": "https://github.com/vFxMz/TDU2-NX2/releases/tag/0.3.5",
+        "latest_release_name": "[TDU2-NX2] - Build 0.3.5",
+        "release_assets": [
+          {
+            "name": "TDU2-NX2.nro",
+            "url": "https://github.com/vFxMz/TDU2-NX2/releases/download/0.3.5/TDU2-NX2.nro",
+            "size": 117047508
+          }
+        ],
+        "releases": [
+          {
+            "name": "[TDU2-NX2] - Build 0.3.5",
+            "url": "https://github.com/vFxMz/TDU2-NX2/releases/tag/0.3.5",
+            "published_at": "2026-12-27T17:06:18Z",
+            "assets": [
+              {
+                "name": "TDU2-NX2.nro",
+                "url": "https://github.com/vFxMz/TDU2-NX2/releases/download/0.3.5/TDU2-NX2.nro",
+                "size": 117047508
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
@@ -247,9 +1405,16 @@
           "nintendo switch"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "TDU2-NX2.nro",
+          "url": "https://github.com/vFxMz/TDU2-NX2/releases/download/0.3.5/TDU2-NX2.nro",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
