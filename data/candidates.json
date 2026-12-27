@@ -1,7 +1,474 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T11:40:46.412702+00:00",
+  "last_updated": "2026-12-27T17:57:05.131082+00:00",
   "candidates": [
+    {
+      "title": "phoenixbyrd/creatures2-android",
+      "url": "https://github.com/phoenixbyrd/creatures2-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T13:11:56Z",
+      "summary": "Creatures 2 for Android — native port on the Zeetures engine, Android-first touch controls. Bring your own game data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.594737+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: native port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "RE4LeonMeow/Signalles",
+      "url": "https://github.com/RE4LeonMeow/Signalles",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T15:39:47Z",
+      "summary": "Unofficial native Android port of SIGNALIS with touch controls, controller support and a launcher in the style of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.593629+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "guillaumemonet/banshee-java",
+      "url": "https://github.com/guillaumemonet/banshee-java",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T15:56:41Z",
+      "summary": "Banshee (Core Design, Amiga AGA, 1994), the vertical shoot'em up, in Java for Windows and Android: an unofficial, non-profit fan port with a native engine written from the original's behaviour, no emulation. Reads your own SPS 0633 IPF disks through the studio's start-up screen; nothing downloaded, no game data included. Topics: amiga, amiga-port-kit, android, eloane-studio, game-port, game-preservation, ipf, java, lwjgl, retro-gaming, reverse-engineering, shmup, shoot-em-up",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.592431+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: fan port",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "xqz42/ToME4-Android",
+      "url": "https://github.com/xqz42/ToME4-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T17:24:12Z",
+      "summary": "Unofficial ToME4 Android port for ARM64 · Touch controls, inventory and talent UI · English / 日本語 / 中文 · Game files required separately",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:50.590649+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "DevZer0D4Y/JoJoEoH-iOS",
+      "url": "https://github.com/DevZer0D4Y/JoJoEoH-iOS",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T15:39:26Z",
+      "summary": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:44.990790+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "nikolaygorb/BodycountRecomp",
+      "url": "https://github.com/nikolaygorb/BodycountRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T16:50:18Z",
+      "summary": "Bodycount 2011 [Xbox360] game Cross-platform OS static recompilation project on native Vulkan render.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:44.990174+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "gallaux/space-jam-recomp",
+      "url": "https://github.com/gallaux/space-jam-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T17:56:25Z",
+      "summary": "Static recompilation of Space Jam (DOS, 1996) to native C: widescreen, 1 to 4 players, online play with rollback, and the best pictures and sound of the PC, Saturn and PlayStation versions. Runs on Windows and Mac. Original game required.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:44.989452+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, windows"
+      ]
+    },
+    {
+      "title": "vFxMz/TDU2-NX2",
+      "url": "https://github.com/vFxMz/TDU2-NX2",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T17:33:44Z",
+      "summary": "Experimental, unofficial Nintendo Switch 2 port of Test Drive Unlimited 2 (Xbox 360) via static recompilation. Source and patches only, no game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:44.988652+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "aryamangodara/porta-nigra-driving-simulator",
+      "url": "https://github.com/aryamangodara/porta-nigra-driving-simulator",
+      "source_name": "GitHub: WebGL ports",
+      "published": "2026-12-27T17:55:12Z",
+      "summary": "Realistic browser driving game in the old town of Trier, Germany: Porta Nigra, Hauptmarkt, cathedral and Hauptbahnhof. By Aryaman Godara. Topics: browser-game, driving-game, driving-simulator, javascript, openstreetmap, porta-nigra, procedural-generation, threejs, trier, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:42.978668+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webgl",
+        "Источник специализируется на портах; требуется проверить сам проект",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "DhanushNehru/dawn-dash",
+      "url": "https://github.com/DhanushNehru/dawn-dash",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T16:12:17Z",
+      "summary": "🧛 You're a vampire and the sun is coming up. Run home. A 3D endless runner for the browser, written in Blood. Topics: blood, blood-lang, browser-game, endless-runner, game, vampire, webassembly, webgl2",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:41.109797+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "calisthenictam/skystacker",
+      "url": "https://github.com/calisthenictam/skystacker",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T17:24:29Z",
+      "summary": "The tower game from our childhood, played with your bare hand. Webcam hand tracking steers a robot arm, right in the browser. Topics: browser-game, computer-vision, hand-tracking, javascript, mediapipe, robotics, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:41.102260+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Ahmed-Berrada/sixty-seconds",
+      "url": "https://github.com/Ahmed-Berrada/sixty-seconds",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T17:39:39Z",
+      "summary": "Make a market for one minute. C++20 order book in the browser through WebAssembly, balanced by robots, same seed same game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:41.101250+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "SammySN-car/rewind-tree",
+      "url": "https://github.com/SammySN-car/rewind-tree",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T17:41:37Z",
+      "summary": "Play 190 free games for 19 consoles in your browser, take back any mistake, and let an AI that learned by playing join as your teammate or opponent. Or open your own game file. Topics: browser-game, emulator, game-ai, game-boy, game-boy-advance, gba, go-explore, homebrew, javascript, nintendo-ds, python, rewind, rust, save-states, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:41.099854+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "navjot07x-dev/ghost-learns-you",
+      "url": "https://github.com/navjot07x-dev/ghost-learns-you",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-27T15:35:40Z",
+      "summary": "Adaptive maze game — a ghost AI that learns your habits with A* pathfinding and behaviour prediction. Play in browser. Topics: a-star, ai, browser-game, game, javascript, maze, pathfinding, threejs",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T17:56:39.335570+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
     {
       "title": "railton/daytona-reborn",
       "url": "https://github.com/railton/daytona-reborn",
@@ -11,7 +478,201 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:30.758559+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:56:54.260956+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Daytona USA (Sega Model 2, 1994) recompiled as a native PC and Android game. Online for up to 8 players, with no server to set up. Bring your own ROM.",
+        "latest_release_url": "https://github.com/railton/daytona-reborn/releases/tag/v0.33.0",
+        "latest_release_name": "Daytona Reborn 0.33.0",
+        "release_assets": [
+          {
+            "name": "Daytona-Builder-0.33.0-macos.dmg",
+            "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-macos.dmg",
+            "size": 23097170
+          },
+          {
+            "name": "Daytona-Builder-0.33.0-windows.exe",
+            "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-windows.exe",
+            "size": 22949892
+          },
+          {
+            "name": "Daytona-Builder-0.33.0-x86_64.AppImage",
+            "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-x86_64.AppImage",
+            "size": 21330424
+          }
+        ],
+        "releases": [
+          {
+            "name": "Daytona Reborn 0.33.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.33.0",
+            "published_at": "2026-12-27T00:25:57Z",
+            "assets": [
+              {
+                "name": "Daytona-Builder-0.33.0-macos.dmg",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-macos.dmg",
+                "size": 23097170
+              },
+              {
+                "name": "Daytona-Builder-0.33.0-windows.exe",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-windows.exe",
+                "size": 22949892
+              },
+              {
+                "name": "Daytona-Builder-0.33.0-x86_64.AppImage",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-x86_64.AppImage",
+                "size": 21330424
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.32.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.32.0",
+            "published_at": "2026-12-19T19:59:04Z",
+            "assets": [
+              {
+                "name": "Daytona-Builder-0.32.0-macos.dmg",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.32.0/Daytona-Builder-0.32.0-macos.dmg",
+                "size": 19848856
+              },
+              {
+                "name": "Daytona-Builder-0.32.0-windows.exe",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.32.0/Daytona-Builder-0.32.0-windows.exe",
+                "size": 21207812
+              },
+              {
+                "name": "Daytona-Builder-0.32.0-x86_64.AppImage",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.32.0/Daytona-Builder-0.32.0-x86_64.AppImage",
+                "size": 19663352
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.31.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.31.0",
+            "published_at": "2026-12-16T03:05:12Z",
+            "assets": [
+              {
+                "name": "Daytona-Builder-0.31.0-macos.dmg",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.31.0/Daytona-Builder-0.31.0-macos.dmg",
+                "size": 19830627
+              },
+              {
+                "name": "Daytona-Builder-0.31.0-windows.exe",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.31.0/Daytona-Builder-0.31.0-windows.exe",
+                "size": 21186788
+              },
+              {
+                "name": "Daytona-Builder-0.31.0-x86_64.AppImage",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.31.0/Daytona-Builder-0.31.0-x86_64.AppImage",
+                "size": 19638776
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.30.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.30.0",
+            "published_at": "2026-12-15T05:34:12Z",
+            "assets": [
+              {
+                "name": "Daytona-Builder-0.30.0-macos.dmg",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.30.0/Daytona-Builder-0.30.0-macos.dmg",
+                "size": 19858716
+              },
+              {
+                "name": "Daytona-Builder-0.30.0-windows.exe",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.30.0/Daytona-Builder-0.30.0-windows.exe",
+                "size": 21178728
+              },
+              {
+                "name": "Daytona-Builder-0.30.0-x86_64.AppImage",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.30.0/Daytona-Builder-0.30.0-x86_64.AppImage",
+                "size": 19630584
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.29.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.29.0",
+            "published_at": "2026-12-13T23:17:34Z",
+            "assets": [
+              {
+                "name": "Daytona-Builder-0.29.0-macos.dmg",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.29.0/Daytona-Builder-0.29.0-macos.dmg",
+                "size": 19840390
+              },
+              {
+                "name": "Daytona-Builder-0.29.0-windows.exe",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.29.0/Daytona-Builder-0.29.0-windows.exe",
+                "size": 21159496
+              },
+              {
+                "name": "Daytona-Builder-0.29.0-x86_64.AppImage",
+                "url": "https://github.com/railton/daytona-reborn/releases/download/v0.29.0/Daytona-Builder-0.29.0-x86_64.AppImage",
+                "size": 19614200
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.28.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.28.0",
+            "published_at": "2026-12-07T16:01:45Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.27.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.27.0",
+            "published_at": "2026-12-02T02:12:23Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.26.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.26.0",
+            "published_at": "2026-11-30T23:04:23Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.25.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.25.0",
+            "published_at": "2026-11-28T20:57:39Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Daytona Reborn 0.24.0",
+            "url": "https://github.com/railton/daytona-reborn/releases/tag/v0.24.0",
+            "published_at": "2026-11-27T17:33:35Z",
+            "assets": [],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -29,10 +690,87 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Daytona-Builder-0.33.0-macos.dmg",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-macos.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.33.0-windows.exe",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "Daytona-Builder-0.33.0-x86_64.AppImage",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.33.0/Daytona-Builder-0.33.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.32.0-macos.dmg",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.32.0/Daytona-Builder-0.32.0-macos.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.32.0-windows.exe",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.32.0/Daytona-Builder-0.32.0-windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "Daytona-Builder-0.32.0-x86_64.AppImage",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.32.0/Daytona-Builder-0.32.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.31.0-macos.dmg",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.31.0/Daytona-Builder-0.31.0-macos.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.31.0-windows.exe",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.31.0/Daytona-Builder-0.31.0-windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "Daytona-Builder-0.31.0-x86_64.AppImage",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.31.0/Daytona-Builder-0.31.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.30.0-macos.dmg",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.30.0/Daytona-Builder-0.30.0-macos.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.30.0-windows.exe",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.30.0/Daytona-Builder-0.30.0-windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "Daytona-Builder-0.30.0-x86_64.AppImage",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.30.0/Daytona-Builder-0.30.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.29.0-macos.dmg",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.29.0/Daytona-Builder-0.29.0-macos.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Daytona-Builder-0.29.0-windows.exe",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.29.0/Daytona-Builder-0.29.0-windows.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "Daytona-Builder-0.29.0-x86_64.AppImage",
+          "url": "https://github.com/railton/daytona-reborn/releases/download/v0.29.0/Daytona-Builder-0.29.0-x86_64.AppImage",
+          "type": "desktop_package"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -50,7 +788,65 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:30.757304+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:56:55.664732+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "GoldenEye 007 (Xbox 360 / XBLA) static recompilation for Android handhelds, Windows and Linux. Source only: you supply your own game files.",
+        "latest_release_url": "https://github.com/theincredibleplexus/grishenko/releases/tag/v1.0",
+        "latest_release_name": "Grishenko 1.0",
+        "release_assets": [
+          {
+            "name": "Grishenko-1.0-android-arm64.apk",
+            "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/Grishenko-1.0-android-arm64.apk",
+            "size": 36560768
+          },
+          {
+            "name": "Grishenko-1.0-branding.zip",
+            "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/Grishenko-1.0-branding.zip",
+            "size": 665699
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/SHA256SUMS.txt",
+            "size": 191
+          }
+        ],
+        "releases": [
+          {
+            "name": "Grishenko 1.0",
+            "url": "https://github.com/theincredibleplexus/grishenko/releases/tag/v1.0",
+            "published_at": "2026-12-27T05:26:16Z",
+            "assets": [
+              {
+                "name": "Grishenko-1.0-android-arm64.apk",
+                "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/Grishenko-1.0-android-arm64.apk",
+                "size": 36560768
+              },
+              {
+                "name": "Grishenko-1.0-branding.zip",
+                "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/Grishenko-1.0-branding.zip",
+                "size": 665699
+              },
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/SHA256SUMS.txt",
+                "size": 191
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -67,10 +863,27 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Grishenko-1.0-android-arm64.apk",
+          "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/Grishenko-1.0-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "Grishenko-1.0-branding.zip",
+          "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/Grishenko-1.0-branding.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/theincredibleplexus/grishenko/releases/download/v1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -88,7 +901,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:28.941840+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:56:56.963723+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android port of the walking park game",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -122,7 +952,85 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:26.896092+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:56:58.342557+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Conker's Bad Fur Day (N64) matching decompilation and Sloprano 64, a native PC port for Windows and Linux. Conker Explorer views and exports the game's assets in your browser.",
+        "latest_release_url": "https://github.com/sholdee/conker-decomp/releases/tag/v1.1.3",
+        "latest_release_name": "Sloprano 64 1.1.3",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/SHA256SUMS",
+            "size": 288
+          },
+          {
+            "name": "SHA256SUMS.sigstore.json",
+            "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/SHA256SUMS.sigstore.json",
+            "size": 10424
+          },
+          {
+            "name": "Sloprano64-1.1.3-runtime-source.tar",
+            "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3-runtime-source.tar",
+            "size": 4720640
+          },
+          {
+            "name": "Sloprano64-1.1.3-x86_64.AppImage",
+            "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3-x86_64.AppImage",
+            "size": 11835792
+          },
+          {
+            "name": "Sloprano64-1.1.3.exe",
+            "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3.exe",
+            "size": 35940352
+          }
+        ],
+        "releases": [
+          {
+            "name": "Sloprano 64 1.1.3",
+            "url": "https://github.com/sholdee/conker-decomp/releases/tag/v1.1.3",
+            "published_at": "2026-12-27T07:17:12Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/SHA256SUMS",
+                "size": 288
+              },
+              {
+                "name": "SHA256SUMS.sigstore.json",
+                "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/SHA256SUMS.sigstore.json",
+                "size": 10424
+              },
+              {
+                "name": "Sloprano64-1.1.3-runtime-source.tar",
+                "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3-runtime-source.tar",
+                "size": 4720640
+              },
+              {
+                "name": "Sloprano64-1.1.3-x86_64.AppImage",
+                "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3-x86_64.AppImage",
+                "size": 11835792
+              },
+              {
+                "name": "Sloprano64-1.1.3.exe",
+                "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3.exe",
+                "size": 35940352
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web",
@@ -141,10 +1049,37 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.sigstore.json",
+          "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/SHA256SUMS.sigstore.json",
+          "type": "other_file"
+        },
+        {
+          "name": "Sloprano64-1.1.3-runtime-source.tar",
+          "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3-runtime-source.tar",
+          "type": "other_file"
+        },
+        {
+          "name": "Sloprano64-1.1.3-x86_64.AppImage",
+          "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "Sloprano64-1.1.3.exe",
+          "url": "https://github.com/sholdee/conker-decomp/releases/download/v1.1.3/Sloprano64-1.1.3.exe",
+          "type": "windows_installer_or_executable"
+        }
+      ],
       "classification_notes": [
         "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -162,7 +1097,309 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:26.894649+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:56:59.691330+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native port of the Xbox game Hunter: The Reckoning - Redeemer for Windows, Linux, Steam Deck and Android. Cross-play online for 4, true widescreen, up to 5x render scale, touch controls, costume packs, optional hi-res textures. Bring your own game disc.",
+        "latest_release_url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/v1.0.4",
+        "latest_release_name": "Hunter: The Reckoning - Redeemer Recomp 1.0.4",
+        "release_assets": [
+          {
+            "name": "HunterRedeemer-1.0.4-Android-arm64.apk",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-1.0.4-Android-arm64.apk",
+            "size": 11478147
+          },
+          {
+            "name": "HunterRedeemer-1.0.4-Android-arm64.apk.sha256",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-1.0.4-Android-arm64.apk.sha256",
+            "size": 105
+          },
+          {
+            "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage",
+            "size": 10291704
+          },
+          {
+            "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.sha256",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.sha256",
+            "size": 110
+          },
+          {
+            "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.zsync",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.zsync",
+            "size": 35439
+          },
+          {
+            "name": "HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz",
+            "size": 10334536
+          },
+          {
+            "name": "HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz.sha256",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz.sha256",
+            "size": 112
+          },
+          {
+            "name": "HunterRedeemer-Setup-1.0.4.exe",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Setup-1.0.4.exe",
+            "size": 11814640
+          },
+          {
+            "name": "HunterRedeemer-Setup-1.0.4.exe.sha256",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Setup-1.0.4.exe.sha256",
+            "size": 97
+          },
+          {
+            "name": "HunterRedeemer-v1.0.4-Windows-x64.zip",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-v1.0.4-Windows-x64.zip",
+            "size": 10459440
+          },
+          {
+            "name": "HunterRedeemer-v1.0.4-Windows-x64.zip.sha256",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-v1.0.4-Windows-x64.zip.sha256",
+            "size": 104
+          }
+        ],
+        "releases": [
+          {
+            "name": "Hunter: The Reckoning - Redeemer Recomp 1.0.4",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/v1.0.4",
+            "published_at": "2026-12-27T07:48:52Z",
+            "assets": [
+              {
+                "name": "HunterRedeemer-1.0.4-Android-arm64.apk",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-1.0.4-Android-arm64.apk",
+                "size": 11478147
+              },
+              {
+                "name": "HunterRedeemer-1.0.4-Android-arm64.apk.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-1.0.4-Android-arm64.apk.sha256",
+                "size": 105
+              },
+              {
+                "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage",
+                "size": 10291704
+              },
+              {
+                "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.sha256",
+                "size": 110
+              },
+              {
+                "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.zsync",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.zsync",
+                "size": 35439
+              },
+              {
+                "name": "HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz",
+                "size": 10334536
+              },
+              {
+                "name": "HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz.sha256",
+                "size": 112
+              },
+              {
+                "name": "HunterRedeemer-Setup-1.0.4.exe",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Setup-1.0.4.exe",
+                "size": 11814640
+              },
+              {
+                "name": "HunterRedeemer-Setup-1.0.4.exe.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Setup-1.0.4.exe.sha256",
+                "size": 97
+              },
+              {
+                "name": "HunterRedeemer-v1.0.4-Windows-x64.zip",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-v1.0.4-Windows-x64.zip",
+                "size": 10459440
+              },
+              {
+                "name": "HunterRedeemer-v1.0.4-Windows-x64.zip.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-v1.0.4-Windows-x64.zip.sha256",
+                "size": 104
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Hunter: The Reckoning - Redeemer Recomp 1.0.3",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/v1.0.3",
+            "published_at": "2026-12-17T01:53:58Z",
+            "assets": [
+              {
+                "name": "HunterRedeemer-Setup-1.0.3.exe",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-Setup-1.0.3.exe",
+                "size": 10751582
+              },
+              {
+                "name": "HunterRedeemer-Setup-1.0.3.exe.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-Setup-1.0.3.exe.sha256",
+                "size": 98
+              },
+              {
+                "name": "HunterRedeemer-v1.0.3-Windows-x64.zip",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-v1.0.3-Windows-x64.zip",
+                "size": 10941029
+              },
+              {
+                "name": "HunterRedeemer-v1.0.3-Windows-x64.zip.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-v1.0.3-Windows-x64.zip.sha256",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Hunter: The Reckoning - Redeemer Recomp 1.0.2",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/v1.0.2",
+            "published_at": "2026-12-12T11:58:14Z",
+            "assets": [
+              {
+                "name": "HunterRedeemer-Setup-1.0.2.exe",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-Setup-1.0.2.exe",
+                "size": 10738501
+              },
+              {
+                "name": "HunterRedeemer-Setup-1.0.2.exe.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-Setup-1.0.2.exe.sha256",
+                "size": 98
+              },
+              {
+                "name": "HunterRedeemer-v1.0.2-Windows-x64.zip",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-v1.0.2-Windows-x64.zip",
+                "size": 10918777
+              },
+              {
+                "name": "HunterRedeemer-v1.0.2-Windows-x64.zip.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-v1.0.2-Windows-x64.zip.sha256",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Hunter: The Reckoning - Redeemer Recomp 1.0.1",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/v1.0.1",
+            "published_at": "2026-12-10T17:56:23Z",
+            "assets": [
+              {
+                "name": "HunterRedeemer-Setup-1.0.1.exe",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-Setup-1.0.1.exe",
+                "size": 10695488
+              },
+              {
+                "name": "HunterRedeemer-Setup-1.0.1.exe.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-Setup-1.0.1.exe.sha256",
+                "size": 98
+              },
+              {
+                "name": "HunterRedeemer-v1.0.1-Windows-x64.zip",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-v1.0.1-Windows-x64.zip",
+                "size": 10858349
+              },
+              {
+                "name": "HunterRedeemer-v1.0.1-Windows-x64.zip.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-v1.0.1-Windows-x64.zip.sha256",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Hunter: The Reckoning - Redeemer Recomp 1.0.0",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/v1.0.0",
+            "published_at": "2026-12-10T04:31:45Z",
+            "assets": [
+              {
+                "name": "HunterRedeemer-HiRes-Textures-1-Setup.exe",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-HiRes-Textures-1-Setup.exe",
+                "size": 4491592
+              },
+              {
+                "name": "HunterRedeemer-HiRes-Textures-1-Setup.exe.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-HiRes-Textures-1-Setup.exe.sha256",
+                "size": 108
+              },
+              {
+                "name": "HunterRedeemer-Setup-1.0.0.exe",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-Setup-1.0.0.exe",
+                "size": 9122719
+              },
+              {
+                "name": "HunterRedeemer-Setup-1.0.0.exe.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-Setup-1.0.0.exe.sha256",
+                "size": 98
+              },
+              {
+                "name": "HunterRedeemer-v1.0.0-Windows-x64.zip",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-v1.0.0-Windows-x64.zip",
+                "size": 8694858
+              },
+              {
+                "name": "HunterRedeemer-v1.0.0-Windows-x64.zip.sha256",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-v1.0.0-Windows-x64.zip.sha256",
+                "size": 105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Shader list",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/shader-keys",
+            "published_at": "2026-12-10T21:36:36Z",
+            "assets": [
+              {
+                "name": "pipelines.bin",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/shader-keys/pipelines.bin",
+                "size": 1195356
+              },
+              {
+                "name": "shader_keys.bin",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/shader-keys/shader_keys.bin",
+                "size": 466826
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Hi-res textures, revision 1",
+            "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/tag/textures-1",
+            "published_at": "2026-11-30T09:52:41Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/textures-1/SHA256SUMS.txt",
+                "size": 81
+              },
+              {
+                "name": "texture-01.bin",
+                "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/textures-1/texture-01.bin",
+                "size": 1707309652
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -179,10 +1416,177 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "HunterRedeemer-1.0.4-Android-arm64.apk",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-1.0.4-Android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "HunterRedeemer-1.0.4-Android-arm64.apk.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-1.0.4-Android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.zsync",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-1.0.4-x86_64.AppImage.zsync",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Recomp-v1.0.4-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.4.exe",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Setup-1.0.4.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.4.exe.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-Setup-1.0.4.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.4-Windows-x64.zip",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-v1.0.4-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.4-Windows-x64.zip.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.4/HunterRedeemer-v1.0.4-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.3.exe",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-Setup-1.0.3.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.3.exe.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-Setup-1.0.3.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.3-Windows-x64.zip",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-v1.0.3-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.3-Windows-x64.zip.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.3/HunterRedeemer-v1.0.3-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.2.exe",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-Setup-1.0.2.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.2.exe.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-Setup-1.0.2.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.2-Windows-x64.zip",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-v1.0.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.2-Windows-x64.zip.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.2/HunterRedeemer-v1.0.2-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.1.exe",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-Setup-1.0.1.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.1.exe.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-Setup-1.0.1.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.1-Windows-x64.zip",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-v1.0.1-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.1-Windows-x64.zip.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.1/HunterRedeemer-v1.0.1-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-HiRes-Textures-1-Setup.exe",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-HiRes-Textures-1-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "HunterRedeemer-HiRes-Textures-1-Setup.exe.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-HiRes-Textures-1-Setup.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.0.exe",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-Setup-1.0.0.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "HunterRedeemer-Setup-1.0.0.exe.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-Setup-1.0.0.exe.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.0-Windows-x64.zip",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-v1.0.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "HunterRedeemer-v1.0.0-Windows-x64.zip.sha256",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/v1.0.0/HunterRedeemer-v1.0.0-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "pipelines.bin",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/shader-keys/pipelines.bin",
+          "type": "other_file"
+        },
+        {
+          "name": "shader_keys.bin",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/shader-keys/shader_keys.bin",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/textures-1/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "texture-01.bin",
+          "url": "https://github.com/dalves408/hunter-redeemer-recomp/releases/download/textures-1/texture-01.bin",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -200,7 +1604,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:24.798998+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:57:01.112269+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "openD3: DOOM 3 on the openQ4 engine. A source port that is GPL end to end, engine and game code alike, running the original 2004 game from your retail files with OpenGL or Vulkan rendering. Early development; Windows x64 only so far.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -234,7 +1655,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:22.728980+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:57:02.465099+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of a PS1 fighting game for Android ARM64 (no game data included)",
+        "latest_release_url": "https://github.com/NandoXuu/TK-Native/releases/tag/v1.0.0",
+        "latest_release_name": "TK-Native v1.0.0",
+        "release_assets": [
+          {
+            "name": "tknative-v1.0.0.apk",
+            "url": "https://github.com/NandoXuu/TK-Native/releases/download/v1.0.0/tknative-v1.0.0.apk",
+            "size": 53834
+          }
+        ],
+        "releases": [
+          {
+            "name": "TK-Native v1.0.0",
+            "url": "https://github.com/NandoXuu/TK-Native/releases/tag/v1.0.0",
+            "published_at": "2026-12-27T05:26:43Z",
+            "assets": [
+              {
+                "name": "tknative-v1.0.0.apk",
+                "url": "https://github.com/NandoXuu/TK-Native/releases/download/v1.0.0/tknative-v1.0.0.apk",
+                "size": 53834
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -247,9 +1706,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "tknative-v1.0.0.apk",
+          "url": "https://github.com/NandoXuu/TK-Native/releases/download/v1.0.0/tknative-v1.0.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -267,7 +1733,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T11:40:18.575033+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T17:57:03.836850+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A snake game in Python (pygame-ce) that you can play in the browser: smooth movement, a snake that digests its food, touch controls, installable and offline.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
