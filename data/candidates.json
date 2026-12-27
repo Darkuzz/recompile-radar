@@ -1,7 +1,441 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-26T23:30:15.586277+00:00",
+  "last_updated": "2026-12-27T11:40:46.412702+00:00",
   "candidates": [
+    {
+      "title": "railton/daytona-reborn",
+      "url": "https://github.com/railton/daytona-reborn",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-27T02:36:33Z",
+      "summary": "Daytona USA (Sega Model 2, 1994) recompiled as a native PC and Android game. Online for up to 8 players, with no server to set up. Bring your own ROM. Topics: android, arcade, cpp, daytona-usa, game-preservation, linux, multiplayer, netcode, online-multiplayer, racing-game, recomp, recompilation, retro-gaming, sdl3, sega, sega-model-2, self-hosted, static-recompilation, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:30.758559+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, windows, linux, android"
+      ]
+    },
+    {
+      "title": "theincredibleplexus/grishenko",
+      "url": "https://github.com/theincredibleplexus/grishenko",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-27T05:25:59Z",
+      "summary": "GoldenEye 007 (Xbox 360 / XBLA) static recompilation for Android handhelds, Windows and Linux. Source only: you supply your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:30.757304+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "lightninguy101/TheWalkingParkDroidPort",
+      "url": "https://github.com/lightninguy101/TheWalkingParkDroidPort",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-27T06:10:09Z",
+      "summary": "Android port of the walking park game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:28.941840+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "sholdee/conker-decomp",
+      "url": "https://github.com/sholdee/conker-decomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-27T08:50:43Z",
+      "summary": "Conker's Bad Fur Day (N64) matching decompilation and Sloprano 64, a native PC port for Windows and Linux. Conker Explorer views and exports the game's assets in your browser. Topics: conker, decompilation, ido, matching-decompilation, n64, native-port, nintendo-64, pc-port, reverse-engineering",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:26.896092+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "dalves408/hunter-redeemer-recomp",
+      "url": "https://github.com/dalves408/hunter-redeemer-recomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-27T09:07:36Z",
+      "summary": "Unofficial native port of the Xbox game Hunter: The Reckoning - Redeemer for Windows, Linux, Steam Deck and Android. Cross-play online for 4, true widescreen, up to 5x render scale, touch controls, costume packs, optional hi-res textures. Bring your own game disc. Topics: android, direct3d11, linux, recompilation, static-recompilation, steam-deck, vulkan, windows, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:26.894649+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "SLOPGATE/openD3",
+      "url": "https://github.com/SLOPGATE/openD3",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-27T01:13:59Z",
+      "summary": "openD3: DOOM 3 on the openQ4 engine. A source port that is GPL end to end, engine and game code alike, running the original 2004 game from your retail files with OpenGL or Vulkan rendering. Early development; Windows x64 only so far. Topics: doom, doom-3, doom3, first-person-shooter, fps, fps-game, game-engine, id-software, idtech, idtech4, linux-gaming, macos-gaming, opengl, retro-gaming, sdl3, source-port, steam-deck, vulkan",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:24.798998+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port, source-port",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "NandoXuu/TK-Native",
+      "url": "https://github.com/NandoXuu/TK-Native",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-27T05:35:10Z",
+      "summary": "Static recompilation of a PS1 fighting game for Android ARM64 (no game data included)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:22.728980+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "deuvarney/snake_game_python",
+      "url": "https://github.com/deuvarney/snake_game_python",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T10:20:37Z",
+      "summary": "A snake game in Python (pygame-ce) that you can play in the browser: smooth movement, a snake that digests its food, touch controls, installable and offline. Topics: game, pwa, pygame, pygame-ce, pygbag, python, snake-game, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:18.575033+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "PacifAIst/waithard",
+      "url": "https://github.com/PacifAIst/waithard",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T10:29:48Z",
+      "summary": "1v1 horror game of patience: two players, one shack, one hatch. Play a friend in the browser with one code, no account. Peer-to-peer, end-to-end encrypted, Rust + WebAssembly + three.js. Topics: browser-game, horror-game, multiplayer, p2p, rust, threejs, webassembly, webrtc",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:18.572070+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "nearbycoder/just-a-dog",
+      "url": "https://github.com/nearbycoder/just-a-dog",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T10:37:31Z",
+      "summary": "A single-player balloon-twisting game about Cerberus, one long balloon and a birthday in the Underworld. Built with Blood and WebAssembly. Topics: balloon, blood-lang, browser-game, indie-game, singleplayer, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:18.569454+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "deuvarney/Asteroids_Python",
+      "url": "https://github.com/deuvarney/Asteroids_Python",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-27T11:05:20Z",
+      "summary": "Asteroids arcade game in Python and pygame. Plays on the desktop and in the browser (pygbag). Topics: arcade-game, asteroids, pygame, pygame-ce, pygbag, python, uv, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:18.564948+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "poragme/porag-city-open-world",
+      "url": "https://github.com/poragme/porag-city-open-world",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-27T06:20:43Z",
+      "summary": "Porag City — GTA-style open-world web game: town, village, bank, police, river boat, helicopter, plane and fighter jet. Play in browser.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-27T11:40:16.565790+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
     {
       "title": "cbtakun11-sudo/ExyDeck",
       "url": "https://github.com/cbtakun11-sudo/ExyDeck",
@@ -11,7 +445,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:30:01.171513+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T11:40:32.980839+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "ExyDeck is a minimalist Switch game launcher for Android engineered exclusively for Exynos chipsets. Utilizing static recompilation to translate game binaries ahead of time for Exynos architecture",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +495,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:29:59.151471+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T11:40:34.725067+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android / OpenGL ES port of our Metin2 client (source only, no game data)",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -77,7 +545,124 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:29:59.148993+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T11:40:36.288598+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Experimental Android ARM64 port of Cryostasis: Sleep of Reason via static x86 recompilation, with touch controls. Requires original game files.",
+        "latest_release_url": "https://github.com/phys-winner/pc_decomp_csor/releases/tag/v0.1.1-dev",
+        "latest_release_name": "Cryostasis: Sleep of Reason for Android v0.1.1-dev",
+        "release_assets": [
+          {
+            "name": "cryostasis-v-0.1.1-dev-4e208106.apk",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-4e208106.apk",
+            "size": 18646331
+          },
+          {
+            "name": "cryostasis-v-0.1.1-dev-4e208106.apk.sha256",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-4e208106.apk.sha256",
+            "size": 102
+          },
+          {
+            "name": "cryostasis-v-0.1.1-dev-changelog-en.md",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-changelog-en.md",
+            "size": 614
+          },
+          {
+            "name": "cryostasis-v-0.1.1-dev-changelog-ru.md",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-changelog-ru.md",
+            "size": 1096
+          },
+          {
+            "name": "update.json",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/update.json",
+            "size": 5063
+          },
+          {
+            "name": "versions.json",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/versions.json",
+            "size": 799
+          }
+        ],
+        "releases": [
+          {
+            "name": "Cryostasis: Sleep of Reason for Android v0.1.1-dev",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/tag/v0.1.1-dev",
+            "published_at": "2026-12-27T06:03:53Z",
+            "assets": [
+              {
+                "name": "cryostasis-v-0.1.1-dev-4e208106.apk",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-4e208106.apk",
+                "size": 18646331
+              },
+              {
+                "name": "cryostasis-v-0.1.1-dev-4e208106.apk.sha256",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-4e208106.apk.sha256",
+                "size": 102
+              },
+              {
+                "name": "cryostasis-v-0.1.1-dev-changelog-en.md",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-changelog-en.md",
+                "size": 614
+              },
+              {
+                "name": "cryostasis-v-0.1.1-dev-changelog-ru.md",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-changelog-ru.md",
+                "size": 1096
+              },
+              {
+                "name": "update.json",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/update.json",
+                "size": 5063
+              },
+              {
+                "name": "versions.json",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/versions.json",
+                "size": 799
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Cryostasis: Sleep of Reason for Android v0.1-dev",
+            "url": "https://github.com/phys-winner/pc_decomp_csor/releases/tag/v0.1-dev",
+            "published_at": "2026-12-26T22:18:59Z",
+            "assets": [
+              {
+                "name": "cryostasis-v-0.1-dev-29a4205d.apk",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-29a4205d.apk",
+                "size": 18638139
+              },
+              {
+                "name": "cryostasis-v-0.1-dev-29a4205d.apk.sha256",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-29a4205d.apk.sha256",
+                "size": 100
+              },
+              {
+                "name": "cryostasis-v-0.1-dev-changelog-en.md",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-changelog-en.md",
+                "size": 1487
+              },
+              {
+                "name": "cryostasis-v-0.1-dev-changelog-ru.md",
+                "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-changelog-ru.md",
+                "size": 2398
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -90,9 +675,61 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "cryostasis-v-0.1.1-dev-4e208106.apk",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-4e208106.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cryostasis-v-0.1.1-dev-4e208106.apk.sha256",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-4e208106.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "cryostasis-v-0.1.1-dev-changelog-en.md",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-changelog-en.md",
+          "type": "other_file"
+        },
+        {
+          "name": "cryostasis-v-0.1.1-dev-changelog-ru.md",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/cryostasis-v-0.1.1-dev-changelog-ru.md",
+          "type": "other_file"
+        },
+        {
+          "name": "update.json",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/update.json",
+          "type": "other_file"
+        },
+        {
+          "name": "versions.json",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1.1-dev/versions.json",
+          "type": "other_file"
+        },
+        {
+          "name": "cryostasis-v-0.1-dev-29a4205d.apk",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-29a4205d.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "cryostasis-v-0.1-dev-29a4205d.apk.sha256",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-29a4205d.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "cryostasis-v-0.1-dev-changelog-en.md",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-changelog-en.md",
+          "type": "other_file"
+        },
+        {
+          "name": "cryostasis-v-0.1-dev-changelog-ru.md",
+          "url": "https://github.com/phys-winner/pc_decomp_csor/releases/download/v0.1-dev/cryostasis-v-0.1-dev-changelog-ru.md",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -110,7 +747,65 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:29:57.387881+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T11:40:37.938537+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A modern Windows, Linux and Steam Deck port of Millennium's The Adventures of Robin Hood (1991), with widescreen, controller support and HD art packs. Requires the original game files",
+        "latest_release_url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/tag/v1.0.0",
+        "latest_release_name": "robinhood-port v1.0.0",
+        "release_assets": [
+          {
+            "name": "hd.v1.0.zip",
+            "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/hd.v1.0.zip",
+            "size": 85809643
+          },
+          {
+            "name": "NewAdventuresofRobinHood-linux",
+            "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/NewAdventuresofRobinHood-linux",
+            "size": 5020448
+          },
+          {
+            "name": "NewAdventuresofRobinHood.exe",
+            "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/NewAdventuresofRobinHood.exe",
+            "size": 4638208
+          }
+        ],
+        "releases": [
+          {
+            "name": "robinhood-port v1.0.0",
+            "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/tag/v1.0.0",
+            "published_at": "2026-12-26T17:33:12Z",
+            "assets": [
+              {
+                "name": "hd.v1.0.zip",
+                "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/hd.v1.0.zip",
+                "size": 85809643
+              },
+              {
+                "name": "NewAdventuresofRobinHood-linux",
+                "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/NewAdventuresofRobinHood-linux",
+                "size": 5020448
+              },
+              {
+                "name": "NewAdventuresofRobinHood.exe",
+                "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/NewAdventuresofRobinHood.exe",
+                "size": 4638208
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -124,9 +819,26 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "hd.v1.0.zip",
+          "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/hd.v1.0.zip",
+          "type": "archive"
+        },
+        {
+          "name": "NewAdventuresofRobinHood-linux",
+          "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/NewAdventuresofRobinHood-linux",
+          "type": "other_file"
+        },
+        {
+          "name": "NewAdventuresofRobinHood.exe",
+          "url": "https://github.com/ValAysir/TheAdventuresofRobinHood/releases/download/v1.0.0/NewAdventuresofRobinHood.exe",
+          "type": "windows_installer_or_executable"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 6,
       "relevance_status": "promising",
@@ -144,7 +856,261 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:29:57.386915+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T11:40:39.564225+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native port of Bugs Bunny: Lost in Time (PC, 1999) for Linux and Windows. Widescreen, smooth frames, controllers, many fixes. Bring your own disc: it contains nothing of the game.",
+        "latest_release_url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.4.2",
+        "latest_release_name": "reNowhere 0.4.2",
+        "release_assets": [
+          {
+            "name": "renowhere-0.4.2-windows-x64.zip",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.2/renowhere-0.4.2-windows-x64.zip",
+            "size": 5738334
+          },
+          {
+            "name": "renowhere-0.4.2-x86_64.AppImage",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.2/renowhere-0.4.2-x86_64.AppImage",
+            "size": 4483576
+          }
+        ],
+        "releases": [
+          {
+            "name": "reNowhere 0.4.2",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.4.2",
+            "published_at": "2026-12-27T11:22:02Z",
+            "assets": [
+              {
+                "name": "renowhere-0.4.2-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.2/renowhere-0.4.2-windows-x64.zip",
+                "size": 5738334
+              },
+              {
+                "name": "renowhere-0.4.2-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.2/renowhere-0.4.2-x86_64.AppImage",
+                "size": 4483576
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.4.1",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.4.1",
+            "published_at": "2026-12-25T01:49:16Z",
+            "assets": [
+              {
+                "name": "renowhere-0.4.1-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.1/renowhere-0.4.1-windows-x64.zip",
+                "size": 5727786
+              },
+              {
+                "name": "renowhere-0.4.1-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.1/renowhere-0.4.1-x86_64.AppImage",
+                "size": 4475384
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.4.0",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.4.0",
+            "published_at": "2026-12-24T20:12:31Z",
+            "assets": [
+              {
+                "name": "renowhere-0.4.0-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.0/renowhere-0.4.0-windows-x64.zip",
+                "size": 5697772
+              },
+              {
+                "name": "renowhere-0.4.0-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.0/renowhere-0.4.0-x86_64.AppImage",
+                "size": 3410424
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.3.1",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.3.1",
+            "published_at": "2026-12-05T02:52:37Z",
+            "assets": [
+              {
+                "name": "renowhere-0.3.1-linux-x86_64.tar.gz",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/renowhere-0.3.1-linux-x86_64.tar.gz",
+                "size": 2382711
+              },
+              {
+                "name": "renowhere-0.3.1-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/renowhere-0.3.1-windows-x64.zip",
+                "size": 3585998
+              },
+              {
+                "name": "renowhere-0.3.1-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/renowhere-0.3.1-x86_64.AppImage",
+                "size": 2923000
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/SHA256SUMS",
+                "size": 298
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.3.0",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.3.0",
+            "published_at": "2026-12-03T09:02:35Z",
+            "assets": [
+              {
+                "name": "renowhere-0.3.0-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.0/renowhere-0.3.0-windows-x64.zip",
+                "size": 3583445
+              },
+              {
+                "name": "renowhere-0.3.0-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.0/renowhere-0.3.0-x86_64.AppImage",
+                "size": 2918904
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.0/SHA256SUMS",
+                "size": 196
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.2.4",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.2.4",
+            "published_at": "2026-12-01T15:38:01Z",
+            "assets": [
+              {
+                "name": "renowhere-0.2.4-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.4/renowhere-0.2.4-windows-x64.zip",
+                "size": 3199133
+              },
+              {
+                "name": "renowhere-0.2.4-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.4/renowhere-0.2.4-x86_64.AppImage",
+                "size": 2644472
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.4/SHA256SUMS",
+                "size": 196
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.2.3",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.2.3",
+            "published_at": "2026-12-01T01:29:36Z",
+            "assets": [
+              {
+                "name": "renowhere-0.2.3-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.3/renowhere-0.2.3-windows-x64.zip",
+                "size": 3168790
+              },
+              {
+                "name": "renowhere-0.2.3-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.3/renowhere-0.2.3-x86_64.AppImage",
+                "size": 2615800
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.3/SHA256SUMS",
+                "size": 196
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.2.2",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.2.2",
+            "published_at": "2026-12-01T00:52:19Z",
+            "assets": [
+              {
+                "name": "renowhere-0.2.2-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.2/renowhere-0.2.2-windows-x64.zip",
+                "size": 3168622
+              },
+              {
+                "name": "renowhere-0.2.2-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.2/renowhere-0.2.2-x86_64.AppImage",
+                "size": 2615800
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.2/SHA256SUMS",
+                "size": 196
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.2.1",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.2.1",
+            "published_at": "2026-11-30T10:14:25Z",
+            "assets": [
+              {
+                "name": "renowhere-0.2.1-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.1/renowhere-0.2.1-windows-x64.zip",
+                "size": 3111499
+              },
+              {
+                "name": "renowhere-0.2.1-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.1/renowhere-0.2.1-x86_64.AppImage",
+                "size": 2615800
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.1/SHA256SUMS",
+                "size": 196
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "reNowhere 0.2.0",
+            "url": "https://github.com/MissingTheDao/reNowhere/releases/tag/v0.2.0",
+            "published_at": "2026-11-30T07:40:39Z",
+            "assets": [
+              {
+                "name": "renowhere-0.2.0-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.0/renowhere-0.2.0-x86_64.AppImage",
+                "size": 2611704
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.0/SHA256SUMS",
+                "size": 98
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -158,9 +1124,146 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "renowhere-0.4.2-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.2/renowhere-0.4.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.4.2-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.2/renowhere-0.4.2-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "renowhere-0.4.1-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.1/renowhere-0.4.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.4.1-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.1/renowhere-0.4.1-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "renowhere-0.4.0-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.0/renowhere-0.4.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.4.0-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.4.0/renowhere-0.4.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "renowhere-0.3.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/renowhere-0.3.1-linux-x86_64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.3.1-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/renowhere-0.3.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.3.1-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/renowhere-0.3.1-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.1/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "renowhere-0.3.0-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.0/renowhere-0.3.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.3.0-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.0/renowhere-0.3.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.3.0/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "renowhere-0.2.4-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.4/renowhere-0.2.4-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.2.4-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.4/renowhere-0.2.4-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.4/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "renowhere-0.2.3-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.3/renowhere-0.2.3-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.2.3-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.3/renowhere-0.2.3-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.3/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "renowhere-0.2.2-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.2/renowhere-0.2.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.2.2-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.2/renowhere-0.2.2-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.2/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "renowhere-0.2.1-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.1/renowhere-0.2.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "renowhere-0.2.1-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.1/renowhere-0.2.1-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.1/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "renowhere-0.2.0-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.0/renowhere-0.2.0-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/MissingTheDao/reNowhere/releases/download/v0.2.0/SHA256SUMS",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -178,7 +1281,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:29:57.385944+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T11:40:41.318664+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native port of Bugs Bunny & Taz: Time Busters (PC) for Linux and Windows. Widescreen up to 21:9, smooth motion, controllers, two players. Bring your own disc: it contains nothing of the game.",
+        "latest_release_url": "https://github.com/MissingTheDao/reGranwich/releases/tag/v0.1.0",
+        "latest_release_name": "reGranwich 0.1.0",
+        "release_assets": [
+          {
+            "name": "regranwich-0.1.0-windows-x64.zip",
+            "url": "https://github.com/MissingTheDao/reGranwich/releases/download/v0.1.0/regranwich-0.1.0-windows-x64.zip",
+            "size": 5361612
+          },
+          {
+            "name": "regranwich-0.1.0-x86_64.AppImage",
+            "url": "https://github.com/MissingTheDao/reGranwich/releases/download/v0.1.0/regranwich-0.1.0-x86_64.AppImage",
+            "size": 4667896
+          }
+        ],
+        "releases": [
+          {
+            "name": "reGranwich 0.1.0",
+            "url": "https://github.com/MissingTheDao/reGranwich/releases/tag/v0.1.0",
+            "published_at": "2026-12-26T19:30:24Z",
+            "assets": [
+              {
+                "name": "regranwich-0.1.0-windows-x64.zip",
+                "url": "https://github.com/MissingTheDao/reGranwich/releases/download/v0.1.0/regranwich-0.1.0-windows-x64.zip",
+                "size": 5361612
+              },
+              {
+                "name": "regranwich-0.1.0-x86_64.AppImage",
+                "url": "https://github.com/MissingTheDao/reGranwich/releases/download/v0.1.0/regranwich-0.1.0-x86_64.AppImage",
+                "size": 4667896
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -192,9 +1343,21 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "regranwich-0.1.0-windows-x64.zip",
+          "url": "https://github.com/MissingTheDao/reGranwich/releases/download/v0.1.0/regranwich-0.1.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "regranwich-0.1.0-x86_64.AppImage",
+          "url": "https://github.com/MissingTheDao/reGranwich/releases/download/v0.1.0/regranwich-0.1.0-x86_64.AppImage",
+          "type": "desktop_package"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -212,7 +1375,351 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:29:57.383736+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-27T11:40:42.960523+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "SDL3 port of FlatOut (PC, 2004) with bit-identical physics, based on flatout-pc-decomp. Playable on 64-bit Linux (PC, ARM) and Windows, with widescreen and splitscreen. You need your own copy of the game.",
+        "latest_release_url": "https://github.com/Torisutan/flatout-pc-sdl/releases/tag/v0.2.2",
+        "latest_release_name": "FlatOut SDL 0.2.2",
+        "release_assets": [
+          {
+            "name": "flatout-sdl-0.2.2-linux-arm64.AppImage",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.AppImage",
+            "size": 3676680
+          },
+          {
+            "name": "flatout-sdl-0.2.2-linux-arm64.debug.xz",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.debug.xz",
+            "size": 7336580
+          },
+          {
+            "name": "flatout-sdl-0.2.2-linux-arm64.tar.xz",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.tar.xz",
+            "size": 2151044
+          },
+          {
+            "name": "flatout-sdl-0.2.2-linux-x64.AppImage",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.AppImage",
+            "size": 3811832
+          },
+          {
+            "name": "flatout-sdl-0.2.2-linux-x64.debug.xz",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.debug.xz",
+            "size": 7540392
+          },
+          {
+            "name": "flatout-sdl-0.2.2-linux-x64.tar.xz",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.tar.xz",
+            "size": 2411308
+          },
+          {
+            "name": "flatout-sdl-0.2.2-macos.debug.zip",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-macos.debug.zip",
+            "size": 11877499
+          },
+          {
+            "name": "flatout-sdl-0.2.2-macos.zip",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-macos.zip",
+            "size": 4737395
+          },
+          {
+            "name": "flatout-sdl-0.2.2-windows-x64.debug.xz",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-windows-x64.debug.xz",
+            "size": 8253808
+          },
+          {
+            "name": "flatout-sdl-0.2.2-windows-x64.zip",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-windows-x64.zip",
+            "size": 3574526
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/SHA256SUMS",
+            "size": 1019
+          }
+        ],
+        "releases": [
+          {
+            "name": "FlatOut SDL 0.2.2",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/tag/v0.2.2",
+            "published_at": "2026-12-27T09:20:33Z",
+            "assets": [
+              {
+                "name": "flatout-sdl-0.2.2-linux-arm64.AppImage",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.AppImage",
+                "size": 3676680
+              },
+              {
+                "name": "flatout-sdl-0.2.2-linux-arm64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.debug.xz",
+                "size": 7336580
+              },
+              {
+                "name": "flatout-sdl-0.2.2-linux-arm64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.tar.xz",
+                "size": 2151044
+              },
+              {
+                "name": "flatout-sdl-0.2.2-linux-x64.AppImage",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.AppImage",
+                "size": 3811832
+              },
+              {
+                "name": "flatout-sdl-0.2.2-linux-x64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.debug.xz",
+                "size": 7540392
+              },
+              {
+                "name": "flatout-sdl-0.2.2-linux-x64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.tar.xz",
+                "size": 2411308
+              },
+              {
+                "name": "flatout-sdl-0.2.2-macos.debug.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-macos.debug.zip",
+                "size": 11877499
+              },
+              {
+                "name": "flatout-sdl-0.2.2-macos.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-macos.zip",
+                "size": 4737395
+              },
+              {
+                "name": "flatout-sdl-0.2.2-windows-x64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-windows-x64.debug.xz",
+                "size": 8253808
+              },
+              {
+                "name": "flatout-sdl-0.2.2-windows-x64.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-windows-x64.zip",
+                "size": 3574526
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/SHA256SUMS",
+                "size": 1019
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FlatOut SDL 0.2.1",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/tag/v0.2.1",
+            "published_at": "2026-12-27T08:09:27Z",
+            "assets": [
+              {
+                "name": "flatout-sdl-0.2.1-linux-arm64.AppImage",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-arm64.AppImage",
+                "size": 3688968
+              },
+              {
+                "name": "flatout-sdl-0.2.1-linux-arm64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-arm64.debug.xz",
+                "size": 7322776
+              },
+              {
+                "name": "flatout-sdl-0.2.1-linux-arm64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-arm64.tar.xz",
+                "size": 2151008
+              },
+              {
+                "name": "flatout-sdl-0.2.1-linux-x64.AppImage",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-x64.AppImage",
+                "size": 3807736
+              },
+              {
+                "name": "flatout-sdl-0.2.1-linux-x64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-x64.debug.xz",
+                "size": 7523184
+              },
+              {
+                "name": "flatout-sdl-0.2.1-linux-x64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-x64.tar.xz",
+                "size": 2409588
+              },
+              {
+                "name": "flatout-sdl-0.2.1-macos.dSYM.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-macos.dSYM.zip",
+                "size": 11869160
+              },
+              {
+                "name": "flatout-sdl-0.2.1-macos.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-macos.zip",
+                "size": 4732105
+              },
+              {
+                "name": "flatout-sdl-0.2.1-windows-x64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-windows-x64.debug.xz",
+                "size": 8237656
+              },
+              {
+                "name": "flatout-sdl-0.2.1-windows-x64.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-windows-x64.zip",
+                "size": 3573549
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/SHA256SUMS",
+                "size": 1018
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FlatOut SDL 0.2.0",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/tag/v0.2.0",
+            "published_at": "2026-12-27T06:48:17Z",
+            "assets": [
+              {
+                "name": "flatout-sdl-0.2.0-linux-arm64.AppImage",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-arm64.AppImage",
+                "size": 3672584
+              },
+              {
+                "name": "flatout-sdl-0.2.0-linux-arm64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-arm64.debug.xz",
+                "size": 7323756
+              },
+              {
+                "name": "flatout-sdl-0.2.0-linux-arm64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-arm64.tar.xz",
+                "size": 2149564
+              },
+              {
+                "name": "flatout-sdl-0.2.0-linux-x64.AppImage",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-x64.AppImage",
+                "size": 3807736
+              },
+              {
+                "name": "flatout-sdl-0.2.0-linux-x64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-x64.debug.xz",
+                "size": 7524856
+              },
+              {
+                "name": "flatout-sdl-0.2.0-linux-x64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-x64.tar.xz",
+                "size": 2409696
+              },
+              {
+                "name": "flatout-sdl-0.2.0-macos.dSYM.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-macos.dSYM.zip",
+                "size": 11868351
+              },
+              {
+                "name": "flatout-sdl-0.2.0-macos.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-macos.zip",
+                "size": 4731305
+              },
+              {
+                "name": "flatout-sdl-0.2.0-windows-x64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-windows-x64.debug.xz",
+                "size": 8236956
+              },
+              {
+                "name": "flatout-sdl-0.2.0-windows-x64.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-windows-x64.zip",
+                "size": 3573456
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/SHA256SUMS",
+                "size": 1018
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FlatOut SDL 0.1.1",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/tag/v0.1.1",
+            "published_at": "2026-12-26T20:42:59Z",
+            "assets": [
+              {
+                "name": "flatout-sdl-0.1.1-linux-aarch64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-aarch64.debug.xz",
+                "size": 6315604
+              },
+              {
+                "name": "flatout-sdl-0.1.1-linux-aarch64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-aarch64.tar.xz",
+                "size": 2036884
+              },
+              {
+                "name": "flatout-sdl-0.1.1-linux-x86_64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-x86_64.debug.xz",
+                "size": 6480056
+              },
+              {
+                "name": "flatout-sdl-0.1.1-linux-x86_64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-x86_64.tar.xz",
+                "size": 2283592
+              },
+              {
+                "name": "flatout-sdl-0.1.1-windows-x64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-windows-x64.debug.xz",
+                "size": 7168496
+              },
+              {
+                "name": "flatout-sdl-0.1.1-windows-x64.zip",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-windows-x64.zip",
+                "size": 3414599
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/SHA256SUMS",
+                "size": 627
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "FlatOut SDL 0.1",
+            "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/tag/v0.1",
+            "published_at": "2026-12-26T19:19:57Z",
+            "assets": [
+              {
+                "name": "flatout-sdl-0.1-linux-aarch64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-aarch64.debug.xz",
+                "size": 6305356
+              },
+              {
+                "name": "flatout-sdl-0.1-linux-aarch64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-aarch64.tar.xz",
+                "size": 2035392
+              },
+              {
+                "name": "flatout-sdl-0.1-linux-x86_64.debug.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-x86_64.debug.xz",
+                "size": 6472284
+              },
+              {
+                "name": "flatout-sdl-0.1-linux-x86_64.tar.xz",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-x86_64.tar.xz",
+                "size": 2281904
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/SHA256SUMS",
+                "size": 414
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -226,9 +1733,236 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "flatout-sdl-0.2.2-linux-arm64.AppImage",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-linux-arm64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-linux-arm64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-arm64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-linux-x64.AppImage",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-linux-x64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-linux-x64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-linux-x64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-macos.debug.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-macos.debug.zip",
+          "type": "archive"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-macos.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-macos.zip",
+          "type": "archive"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-windows-x64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-windows-x64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.2-windows-x64.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/flatout-sdl-0.2.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.2/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-linux-arm64.AppImage",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-arm64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-linux-arm64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-arm64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-linux-arm64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-arm64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-linux-x64.AppImage",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-linux-x64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-x64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-linux-x64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-linux-x64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-macos.dSYM.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-macos.dSYM.zip",
+          "type": "archive"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-macos.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-macos.zip",
+          "type": "archive"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-windows-x64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-windows-x64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.1-windows-x64.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/flatout-sdl-0.2.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.1/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-linux-arm64.AppImage",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-arm64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-linux-arm64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-arm64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-linux-arm64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-arm64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-linux-x64.AppImage",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-linux-x64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-x64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-linux-x64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-linux-x64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-macos.dSYM.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-macos.dSYM.zip",
+          "type": "archive"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-macos.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-macos.zip",
+          "type": "archive"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-windows-x64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-windows-x64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.2.0-windows-x64.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/flatout-sdl-0.2.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.2.0/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1.1-linux-aarch64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-aarch64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1.1-linux-aarch64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-aarch64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1.1-linux-x86_64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-x86_64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1.1-linux-x86_64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-linux-x86_64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1.1-windows-x64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-windows-x64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1.1-windows-x64.zip",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/flatout-sdl-0.1.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1.1/SHA256SUMS",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1-linux-aarch64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-aarch64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1-linux-aarch64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-aarch64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1-linux-x86_64.debug.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-x86_64.debug.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "flatout-sdl-0.1-linux-x86_64.tar.xz",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/flatout-sdl-0.1-linux-x86_64.tar.xz",
+          "type": "other_file"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/Torisutan/flatout-pc-sdl/releases/download/v0.1/SHA256SUMS",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 6,
       "relevance_status": "promising",
@@ -246,17 +1980,138 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-26T23:29:53.456447+00:00",
-      "check": null,
-      "category": "needs_review",
-      "platforms_guess": [],
+      "check": {
+        "checked_at": "2026-12-27T11:40:44.732907+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Gran Turismo 2 (PS1, PAL) native port by static recompilation with psxrecomp: Arcade Mode and Gran Turismo Mode. No game data: bring your own discs.",
+        "latest_release_url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/tag/v0.1.1",
+        "latest_release_name": "Gran Turismo 2 Recompiled 0.1.1",
+        "release_assets": [
+          {
+            "name": "GranTurismo2Recomp-0.1.1-linux-x64.zip",
+            "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-linux-x64.zip",
+            "size": 65569956
+          },
+          {
+            "name": "GranTurismo2Recomp-0.1.1-macos-arm64.zip",
+            "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-macos-arm64.zip",
+            "size": 61769441
+          },
+          {
+            "name": "GranTurismo2Recomp-0.1.1-windows-x64.zip",
+            "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-windows-x64.zip",
+            "size": 67479993
+          }
+        ],
+        "releases": [
+          {
+            "name": "Gran Turismo 2 Recompiled 0.1.1",
+            "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-26T22:10:39Z",
+            "assets": [
+              {
+                "name": "GranTurismo2Recomp-0.1.1-linux-x64.zip",
+                "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-linux-x64.zip",
+                "size": 65569956
+              },
+              {
+                "name": "GranTurismo2Recomp-0.1.1-macos-arm64.zip",
+                "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-macos-arm64.zip",
+                "size": 61769441
+              },
+              {
+                "name": "GranTurismo2Recomp-0.1.1-windows-x64.zip",
+                "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-windows-x64.zip",
+                "size": 67479993
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Gran Turismo 2 Recompiled 0.1.0",
+            "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-26T13:55:41Z",
+            "assets": [
+              {
+                "name": "GranTurismo2Recomp-0.1.0-linux-x64.zip",
+                "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.0/GranTurismo2Recomp-0.1.0-linux-x64.zip",
+                "size": 65774970
+              },
+              {
+                "name": "GranTurismo2Recomp-0.1.0-macos-arm64.zip",
+                "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.0/GranTurismo2Recomp-0.1.0-macos-arm64.zip",
+                "size": 61926788
+              },
+              {
+                "name": "GranTurismo2Recomp-0.1.0-windows-x64.zip",
+                "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.0/GranTurismo2Recomp-0.1.0-windows-x64.zip",
+                "size": 67681750
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "GranTurismo2Recomp-0.1.1-linux-x64.zip",
+          "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "GranTurismo2Recomp-0.1.1-macos-arm64.zip",
+          "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "GranTurismo2Recomp-0.1.1-windows-x64.zip",
+          "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.1/GranTurismo2Recomp-0.1.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "GranTurismo2Recomp-0.1.0-linux-x64.zip",
+          "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.0/GranTurismo2Recomp-0.1.0-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "GranTurismo2Recomp-0.1.0-macos-arm64.zip",
+          "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.0/GranTurismo2Recomp-0.1.0-macos-arm64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "GranTurismo2Recomp-0.1.0-windows-x64.zip",
+          "url": "https://github.com/BenGlut/GranTurismo2Recomp/releases/download/v0.1.0/GranTurismo2Recomp-0.1.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 11,
       "relevance_status": "promising",
       "relevance_reasons": [
