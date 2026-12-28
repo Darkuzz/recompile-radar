@@ -1,7 +1,538 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-27T23:38:49.754632+00:00",
+  "last_updated": "2026-12-28T14:00:56.007363+00:00",
   "candidates": [
+    {
+      "title": "dalves408/mvsc2-recomp",
+      "url": "https://github.com/dalves408/mvsc2-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-28T10:04:36Z",
+      "summary": "Marvel vs. Capcom 2 (Original Xbox) as a native game for Windows, Linux and Android: rollback online play, a public server and rooms you can host, spectators, bots, controllers and touch controls. A static recompilation, not an emulator. Bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:41.902578+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux, android"
+      ]
+    },
+    {
+      "title": "Expanivers/Skylanders-Trap-Team-Android-Port",
+      "url": "https://github.com/Expanivers/Skylanders-Trap-Team-Android-Port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-28T13:06:12Z",
+      "summary": "Native Android and Windows port of Skylanders Trap Team (Wii U). No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:40.078728+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "Lostforever07/killing-antidote-android",
+      "url": "https://github.com/Lostforever07/killing-antidote-android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-28T13:44:09Z",
+      "summary": "Native ARM64 Android port of The Killing Antidote (PC DX11) powered by Cranelift x86-64->ARM64 JIT/AOT, DXVK-Native 2.7.1, SGSR upscaling, custom touch HUD, and a built-in .pak mod manager. Bring your own PC game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:40.076906+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Everton30/super-stardust-hd-pc-port",
+      "url": "https://github.com/Everton30/super-stardust-hd-pc-port",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-28T11:33:49Z",
+      "summary": "Unofficial native PC port of Super Stardust HD (PS3) for Windows, Linux and Steam Deck. Requires your own game dump. Topics: pc-port, ps3, static-recompilation, steam-deck, super-stardust-hd, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:38.002528+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "TheBozos/Kuon_Recomp",
+      "url": "https://github.com/TheBozos/Kuon_Recomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-28T11:44:15Z",
+      "summary": "Native PC port of Kuon (PS2, NTSC-U, SLUS-21007), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data) Topics: bozoengine, cpp, game-preservation, kuon, linux, native-port, opengl, pc-port, playstation-2, ps2, r5900, recompilation, reverse-engineering, sdl3, static-recompilation, the-bozos, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:38.001326+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "PotatoRecomp/UltramanNexus-PS2Recomp",
+      "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T12:08:22Z",
+      "summary": "An unofficial native PC (Windows x64) and Android (ARM64) port of Ultraman Nexus (PS2) via static recompilation. Bring your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.168215+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "riseio/NowThisIsPodRacing",
+      "url": "https://github.com/riseio/NowThisIsPodRacing",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T12:18:15Z",
+      "summary": "Now This Is Pod Racing - A static recompilation project of the N64 game Star Wars Episode I: Racer",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.167417+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "MorastBlitz/gamecube-static-recompile",
+      "url": "https://github.com/MorastBlitz/gamecube-static-recompile",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T12:39:28Z",
+      "summary": "Toolkit and Claude Code skill for static recompilation of GameCube games to native Apple Silicon programs. No game data included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.166614+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "MochiKernel/Wild2Recomp",
+      "url": "https://github.com/MochiKernel/Wild2Recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T13:03:08Z",
+      "summary": "Static recompilation of BOTW (Ounce Edition) for PS5. Bring your own game dump.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.165856+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Noneawe/xbox-game-porting-skill",
+      "url": "https://github.com/Noneawe/xbox-game-porting-skill",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T13:25:57Z",
+      "summary": "Claude Code skill: porting original Xbox games to Linux and Android by static recompilation. Problems, causes, fixes and tools from seven games. Topics: android, claude-code, claude-skill, game-porting, nv2a, static-recompilation, vulkan, xbox, xboxrecomp",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.164930+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux, android"
+      ]
+    },
+    {
+      "title": "Taktloss/MadWorldRecomp",
+      "url": "https://github.com/Taktloss/MadWorldRecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T14:00:08Z",
+      "summary": "MadWorld (Wii, PAL) running natively on PC through static recompilation. Contains no game data.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.163989+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Djassie18698/ssx-on-tour-pc",
+      "url": "https://github.com/Djassie18698/ssx-on-tour-pc",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T13:54:28Z",
+      "summary": "SSX on Tour (PS2, SLUS-21278) as a Windows program: static recompilation. Needs your own disc image; no game data here.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.163213+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "MorastBlitz/das-dritte-zeitalter-recomp",
+      "url": "https://github.com/MorastBlitz/das-dritte-zeitalter-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-28T13:56:07Z",
+      "summary": "Unofficial static recompilation of a GameCube game (G3AD69) for Apple Silicon. Source code only, no game data; you need your own discs.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:34.162328+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "theNeuralHorizon/break-the-bank",
+      "url": "https://github.com/theNeuralHorizon/break-the-bank",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-28T12:52:07Z",
+      "summary": "A puzzle game: freeze, unplug and cut off two servers until the bank loses money Topics: browser-game, concurrency, distributed-locks, distributed-systems, education, game, golang, puzzle-game, race-conditions, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:30.305467+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "ZappyEmil/rakkarok",
+      "url": "https://github.com/ZappyEmil/rakkarok",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-28T12:54:11Z",
+      "summary": "Steal back the sun, one chain reaction at a time. A browser game with raccoons, rune stones and a frozen fjord. Blood → WebAssembly, raw WebGL 2, no dependencies. Topics: browser-game, javascript-game, norse, procedural-audio, raccoon, roguelike, webassembly, webgl2",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:30.304233+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, webgl",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "tomasz-grzeskowiak/slava",
+      "url": "https://github.com/tomasz-grzeskowiak/slava",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-28T14:00:18Z",
+      "summary": "A real-time strategy game in a Slavic fantasy world, playable in the browser. Built in Godot 4 Topics: 2d-game, game, gdscript, github-pages, godot, godot4, rts, slavic-mythology, strategy-game, webassembly, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-28T14:00:30.297171+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, playable, webassembly, webgl",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "nathansweet-sweetrationalism/proofcompile-raptor",
       "url": "https://github.com/nathansweet-sweetrationalism/proofcompile-raptor",
@@ -11,7 +542,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:35.619998+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:44.278294+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": false,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub вернул 404. Проект не удаляем; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -48,7 +595,164 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:35.619074+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:45.000290+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Breath of Fire IV (PlayStation, American disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, free camera, save states, rewind, map, guide, HD pictures, randomizer, Archipelago, hacks and translations. Everything optional. Bring your own disc.",
+        "latest_release_url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/tag/v0.1.1",
+        "latest_release_name": "Breath of Fire IV Recomp 0.1.1",
+        "release_assets": [
+          {
+            "name": "breathoffire4-0.1.1-android-arm64.apk",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-android-arm64.apk",
+            "size": 76198461
+          },
+          {
+            "name": "breathoffire4-0.1.1-android-arm64.apk.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-android-arm64.apk.sha256",
+            "size": 104
+          },
+          {
+            "name": "BreathOfFire4-0.1.1-Linux-x64.AppImage",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/BreathOfFire4-0.1.1-Linux-x64.AppImage",
+            "size": 96520696
+          },
+          {
+            "name": "BreathOfFire4-0.1.1-Linux-x64.AppImage.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/BreathOfFire4-0.1.1-Linux-x64.AppImage.sha256",
+            "size": 105
+          },
+          {
+            "name": "breathoffire4-0.1.1-linux-x64.zip",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-linux-x64.zip",
+            "size": 109765348
+          },
+          {
+            "name": "breathoffire4-0.1.1-linux-x64.zip.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-linux-x64.zip.sha256",
+            "size": 100
+          },
+          {
+            "name": "breathoffire4-0.1.1-windows-x64.zip",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-windows-x64.zip",
+            "size": 67937347
+          },
+          {
+            "name": "breathoffire4-0.1.1-windows-x64.zip.sha256",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-windows-x64.zip.sha256",
+            "size": 102
+          }
+        ],
+        "releases": [
+          {
+            "name": "Breath of Fire IV Recomp 0.1.1",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-27T23:05:15Z",
+            "assets": [
+              {
+                "name": "breathoffire4-0.1.1-android-arm64.apk",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-android-arm64.apk",
+                "size": 76198461
+              },
+              {
+                "name": "breathoffire4-0.1.1-android-arm64.apk.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-android-arm64.apk.sha256",
+                "size": 104
+              },
+              {
+                "name": "BreathOfFire4-0.1.1-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/BreathOfFire4-0.1.1-Linux-x64.AppImage",
+                "size": 96520696
+              },
+              {
+                "name": "BreathOfFire4-0.1.1-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/BreathOfFire4-0.1.1-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire4-0.1.1-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-linux-x64.zip",
+                "size": 109765348
+              },
+              {
+                "name": "breathoffire4-0.1.1-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire4-0.1.1-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-windows-x64.zip",
+                "size": 67937347
+              },
+              {
+                "name": "breathoffire4-0.1.1-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Breath of Fire IV Recomp 0.1.0",
+            "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-27T20:40:18Z",
+            "assets": [
+              {
+                "name": "breathoffire4-0.1.0-android-arm64.apk",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-android-arm64.apk",
+                "size": 76145213
+              },
+              {
+                "name": "breathoffire4-0.1.0-android-arm64.apk.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-android-arm64.apk.sha256",
+                "size": 104
+              },
+              {
+                "name": "BreathOfFire4-0.1.0-Linux-x64.AppImage",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/BreathOfFire4-0.1.0-Linux-x64.AppImage",
+                "size": 96528888
+              },
+              {
+                "name": "BreathOfFire4-0.1.0-Linux-x64.AppImage.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/BreathOfFire4-0.1.0-Linux-x64.AppImage.sha256",
+                "size": 105
+              },
+              {
+                "name": "breathoffire4-0.1.0-linux-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-linux-x64.zip",
+                "size": 109762304
+              },
+              {
+                "name": "breathoffire4-0.1.0-linux-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-linux-x64.zip.sha256",
+                "size": 100
+              },
+              {
+                "name": "breathoffire4-0.1.0-windows-x64.zip",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-windows-x64.zip",
+                "size": 67936079
+              },
+              {
+                "name": "breathoffire4-0.1.0-windows-x64.zip.sha256",
+                "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-windows-x64.zip.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -65,10 +769,92 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "breathoffire4-0.1.1-android-arm64.apk",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "breathoffire4-0.1.1-android-arm64.apk.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire4-0.1.1-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/BreathOfFire4-0.1.1-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire4-0.1.1-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/BreathOfFire4-0.1.1-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire4-0.1.1-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire4-0.1.1-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire4-0.1.1-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire4-0.1.1-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.1/breathoffire4-0.1.1-windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire4-0.1.0-android-arm64.apk",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-android-arm64.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "breathoffire4-0.1.0-android-arm64.apk.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-android-arm64.apk.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "BreathOfFire4-0.1.0-Linux-x64.AppImage",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/BreathOfFire4-0.1.0-Linux-x64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "BreathOfFire4-0.1.0-Linux-x64.AppImage.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/BreathOfFire4-0.1.0-Linux-x64.AppImage.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire4-0.1.0-linux-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-linux-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire4-0.1.0-linux-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-linux-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "breathoffire4-0.1.0-windows-x64.zip",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "breathoffire4-0.1.0-windows-x64.zip.sha256",
+          "url": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.1.0/breathoffire4-0.1.0-windows-x64.zip.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 9,
       "relevance_status": "promising",
@@ -86,7 +872,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:33.976591+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:46.509764+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android port of The Witcher: Enhanced Edition (no game files)",
+        "latest_release_url": "https://github.com/VinTeRuS/witcher-re/releases/tag/v0.0.10",
+        "latest_release_name": "0.0.10",
+        "release_assets": [
+          {
+            "name": "witcher-0.0.10.apk",
+            "url": "https://github.com/VinTeRuS/witcher-re/releases/download/v0.0.10/witcher-0.0.10.apk",
+            "size": 81136747
+          }
+        ],
+        "releases": [
+          {
+            "name": "0.0.10",
+            "url": "https://github.com/VinTeRuS/witcher-re/releases/tag/v0.0.10",
+            "published_at": "2026-12-27T19:47:42Z",
+            "assets": [
+              {
+                "name": "witcher-0.0.10.apk",
+                "url": "https://github.com/VinTeRuS/witcher-re/releases/download/v0.0.10/witcher-0.0.10.apk",
+                "size": 81136747
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "0.0.9",
+            "url": "https://github.com/VinTeRuS/witcher-re/releases/tag/v0.0.9",
+            "published_at": "2026-12-25T10:10:39Z",
+            "assets": [
+              {
+                "name": "witcher-0.0.9-beta.apk",
+                "url": "https://github.com/VinTeRuS/witcher-re/releases/download/v0.0.9/witcher-0.0.9-beta.apk",
+                "size": 88423531
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -100,9 +938,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "witcher-0.0.10.apk",
+          "url": "https://github.com/VinTeRuS/witcher-re/releases/download/v0.0.10/witcher-0.0.10.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "witcher-0.0.9-beta.apk",
+          "url": "https://github.com/VinTeRuS/witcher-re/releases/download/v0.0.9/witcher-0.0.9-beta.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -120,7 +970,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:33.974072+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:48.373320+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Android port of Postal Redux with touch controls, controller support and a launcher in the style of the game.",
+        "latest_release_url": "https://github.com/RE4LeonMeow/latsoP-Redux/releases/tag/1.0",
+        "latest_release_name": "first release",
+        "release_assets": [
+          {
+            "name": "latsoP-Redux-v1.0.apk",
+            "url": "https://github.com/RE4LeonMeow/latsoP-Redux/releases/download/1.0/latsoP-Redux-v1.0.apk",
+            "size": 24634734
+          }
+        ],
+        "releases": [
+          {
+            "name": "first release",
+            "url": "https://github.com/RE4LeonMeow/latsoP-Redux/releases/tag/1.0",
+            "published_at": "2026-12-27T23:25:39Z",
+            "assets": [
+              {
+                "name": "latsoP-Redux-v1.0.apk",
+                "url": "https://github.com/RE4LeonMeow/latsoP-Redux/releases/download/1.0/latsoP-Redux-v1.0.apk",
+                "size": 24634734
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -134,9 +1022,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "latsoP-Redux-v1.0.apk",
+          "url": "https://github.com/RE4LeonMeow/latsoP-Redux/releases/download/1.0/latsoP-Redux-v1.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -154,7 +1049,69 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:28.117103+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:49.886534+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of Mac Rogue 3.0 for Windows (bring your own game files)",
+        "latest_release_url": "https://github.com/alondero/macrogue/releases/tag/v0.0.2",
+        "latest_release_name": "Mac Rogue v0.0.2",
+        "release_assets": [
+          {
+            "name": "macrogue-v0.0.2-linux-x64.tar.gz",
+            "url": "https://github.com/alondero/macrogue/releases/download/v0.0.2/macrogue-v0.0.2-linux-x64.tar.gz",
+            "size": 20069461
+          },
+          {
+            "name": "macrogue-v0.0.2-windows-x64.zip",
+            "url": "https://github.com/alondero/macrogue/releases/download/v0.0.2/macrogue-v0.0.2-windows-x64.zip",
+            "size": 10329743
+          }
+        ],
+        "releases": [
+          {
+            "name": "Mac Rogue v0.0.2",
+            "url": "https://github.com/alondero/macrogue/releases/tag/v0.0.2",
+            "published_at": "2026-12-27T21:52:21Z",
+            "assets": [
+              {
+                "name": "macrogue-v0.0.2-linux-x64.tar.gz",
+                "url": "https://github.com/alondero/macrogue/releases/download/v0.0.2/macrogue-v0.0.2-linux-x64.tar.gz",
+                "size": 20069461
+              },
+              {
+                "name": "macrogue-v0.0.2-windows-x64.zip",
+                "url": "https://github.com/alondero/macrogue/releases/download/v0.0.2/macrogue-v0.0.2-windows-x64.zip",
+                "size": 10329743
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Mac Rogue v0.0.1",
+            "url": "https://github.com/alondero/macrogue/releases/tag/v0.0.1",
+            "published_at": "2026-12-27T11:12:15Z",
+            "assets": [
+              {
+                "name": "macrogue-v0.0.1-source.zip",
+                "url": "https://github.com/alondero/macrogue/releases/download/v0.0.1/macrogue-v0.0.1-source.zip",
+                "size": 497058
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -163,13 +1120,31 @@
         "browser_terms": [],
         "android_terms": [],
         "pc_terms": [
-          "windows"
+          "windows",
+          "linux"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "macrogue-v0.0.2-linux-x64.tar.gz",
+          "url": "https://github.com/alondero/macrogue/releases/download/v0.0.2/macrogue-v0.0.2-linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "macrogue-v0.0.2-windows-x64.zip",
+          "url": "https://github.com/alondero/macrogue/releases/download/v0.0.2/macrogue-v0.0.2-windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "macrogue-v0.0.1-source.zip",
+          "url": "https://github.com/alondero/macrogue/releases/download/v0.0.1/macrogue-v0.0.1-source.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -187,7 +1162,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:28.116591+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:51.395926+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Static recompilation of GTA Tropical Edition (PS2 port), a total conversion mod of Vice City, for the Nintendo Switch. No game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "other",
       "platforms_guess": [],
       "category_evidence": {
@@ -219,7 +1211,220 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:28.115980+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:52.953591+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Killzone HD (2012, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included.",
+        "latest_release_url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/tag/v1.0.5",
+        "latest_release_name": "Killzone HD on PC 1.0.5",
+        "release_assets": [
+          {
+            "name": "Killzone-HD-v1.0.5-Linux-x64.tar.gz",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Linux-x64.tar.gz",
+            "size": 109398882
+          },
+          {
+            "name": "Killzone-HD-v1.0.5-Linux-x64.tar.gz.sha256",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Linux-x64.tar.gz.sha256",
+            "size": 102
+          },
+          {
+            "name": "Killzone-HD-v1.0.5-Windows-x64.zip",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Windows-x64.zip",
+            "size": 87882357
+          },
+          {
+            "name": "Killzone-HD-v1.0.5-Windows-x64.zip.sha256",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Windows-x64.zip.sha256",
+            "size": 101
+          }
+        ],
+        "releases": [
+          {
+            "name": "Killzone HD on PC 1.0.5",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/tag/v1.0.5",
+            "published_at": "2026-12-28T09:02:26Z",
+            "assets": [
+              {
+                "name": "Killzone-HD-v1.0.5-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Linux-x64.tar.gz",
+                "size": 109398882
+              },
+              {
+                "name": "Killzone-HD-v1.0.5-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Linux-x64.tar.gz.sha256",
+                "size": 102
+              },
+              {
+                "name": "Killzone-HD-v1.0.5-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Windows-x64.zip",
+                "size": 87882357
+              },
+              {
+                "name": "Killzone-HD-v1.0.5-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killzone HD on PC 1.0.4",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/tag/v1.0.4",
+            "published_at": "2026-12-28T05:43:00Z",
+            "assets": [
+              {
+                "name": "Killzone-HD-v1.0.4-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Linux-x64.tar.gz",
+                "size": 109393267
+              },
+              {
+                "name": "Killzone-HD-v1.0.4-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Linux-x64.tar.gz.sha256",
+                "size": 102
+              },
+              {
+                "name": "Killzone-HD-v1.0.4-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Windows-x64.zip",
+                "size": 87850156
+              },
+              {
+                "name": "Killzone-HD-v1.0.4-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killzone HD on PC 1.0.3",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/tag/v1.0.3",
+            "published_at": "2026-12-28T02:12:40Z",
+            "assets": [
+              {
+                "name": "Killzone-HD-v1.0.3-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Linux-x64.tar.gz",
+                "size": 109309865
+              },
+              {
+                "name": "Killzone-HD-v1.0.3-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Linux-x64.tar.gz.sha256",
+                "size": 102
+              },
+              {
+                "name": "Killzone-HD-v1.0.3-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Windows-x64.zip",
+                "size": 87806166
+              },
+              {
+                "name": "Killzone-HD-v1.0.3-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killzone HD on PC 1.0.2",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/tag/v1.0.2",
+            "published_at": "2026-12-27T22:23:46Z",
+            "assets": [
+              {
+                "name": "Killzone-HD-v1.0.2-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Linux-x64.tar.gz",
+                "size": 109282439
+              },
+              {
+                "name": "Killzone-HD-v1.0.2-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Linux-x64.tar.gz.sha256",
+                "size": 102
+              },
+              {
+                "name": "Killzone-HD-v1.0.2-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Windows-x64.zip",
+                "size": 87351910
+              },
+              {
+                "name": "Killzone-HD-v1.0.2-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killzone HD on PC 1.0.1",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/tag/v1.0.1",
+            "published_at": "2026-12-27T18:04:05Z",
+            "assets": [
+              {
+                "name": "Killzone-HD-v1.0.1-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Linux-x64.tar.gz",
+                "size": 105940511
+              },
+              {
+                "name": "Killzone-HD-v1.0.1-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Linux-x64.tar.gz.sha256",
+                "size": 102
+              },
+              {
+                "name": "Killzone-HD-v1.0.1-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Windows-x64.zip",
+                "size": 87269881
+              },
+              {
+                "name": "Killzone-HD-v1.0.1-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Killzone HD on PC 1.0.0",
+            "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/tag/v1.0.0",
+            "published_at": "2026-12-27T11:51:04Z",
+            "assets": [
+              {
+                "name": "Killzone-HD-v1.0.0-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Linux-x64.tar.gz",
+                "size": 105940108
+              },
+              {
+                "name": "Killzone-HD-v1.0.0-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Linux-x64.tar.gz.sha256",
+                "size": 102
+              },
+              {
+                "name": "Killzone-HD-v1.0.0-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Windows-x64.zip",
+                "size": 87269886
+              },
+              {
+                "name": "Killzone-HD-v1.0.0-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Windows-x64.zip.sha256",
+                "size": 101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -229,14 +1434,137 @@
         "android_terms": [],
         "pc_terms": [
           "windows",
+          "linux",
           "pc port",
           "native pc"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Killzone-HD-v1.0.5-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.5-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.5-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.5-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.5/Killzone-HD-v1.0.5-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.4-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.4-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.4-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.4-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.4/Killzone-HD-v1.0.4-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.3-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.3-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.3-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.3-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.3/Killzone-HD-v1.0.3-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.2-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.2-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.2-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.2-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.2/Killzone-HD-v1.0.2-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.1-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.1-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.1-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.1-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.1/Killzone-HD-v1.0.1-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.0-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.0-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Killzone-HD-v1.0.0-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Killzone-HD-v1.0.0-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/releases/download/v1.0.0/Killzone-HD-v1.0.0-Windows-x64.zip.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -254,7 +1582,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-27T23:38:24.579740+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-28T14:00:54.521488+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A free, open source system design game on a live circuit board. Fix real failures with caches, queues and databases.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "browser",
       "platforms_guess": [
         "Web"
