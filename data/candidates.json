@@ -1,7 +1,406 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T02:52:36.031442+00:00",
+  "last_updated": "2026-12-29T13:25:25.733010+00:00",
   "candidates": [
+    {
+      "title": "PrdnID/SM2-Android",
+      "url": "https://github.com/PrdnID/SM2-Android",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-29T12:34:03Z",
+      "summary": "Unofficial Android port of Spiderman2 (Xbox) using static recompilation (PrdnXBE), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate NTSC-U/C disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:12.420484+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable, android"
+      ]
+    },
+    {
+      "title": "Lazaer-YZY/sekiro-recomp",
+      "url": "https://github.com/Lazaer-YZY/sekiro-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-29T11:36:00Z",
+      "summary": "Unofficial: the PC version of Sekiro: Shadows Die Twice on Snapdragon phones and handhelds. Bring your own copy of the game. Topics: adreno, android, ayn-thor, recompilation, sekiro, turnip, vulkan, winlator",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:12.419784+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "CM586x/DMC4-SE-Recomp-Android",
+      "url": "https://github.com/CM586x/DMC4-SE-Recomp-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-29T08:25:04Z",
+      "summary": "Unofficial Android (ARM64/Vulkan) static recompilation port of Devil May Cry 4 Special Edition (GOG, BYO game files).",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:10.699795+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Lite-Galaxy3309/landroid-java",
+      "url": "https://github.com/Lite-Galaxy3309/landroid-java",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-29T11:47:06Z",
+      "summary": "Java 8+ desktop port of the Android Landroid Easter egg (Android 16 classic + Android 17 reference). Topics: android, desktop, easter-egg, game, java, landroid, swing",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:10.698035+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "desktop"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "xav12k/undefeated-port",
+      "url": "https://github.com/xav12k/undefeated-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-29T13:19:20Z",
+      "summary": "UNDEFEATED Android port by Shadow Xavier (work in progress, no game files)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:10.697482+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "gminustwo/RondoRecomp",
+      "url": "https://github.com/gminustwo/RondoRecomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-29T08:09:31Z",
+      "summary": "A PC port of Castlevania: Rondo of Blood (PC Engine CD) for Windows, Linux, Steam Deck and macOS, built on a decompilation of the game. Bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:08.780951+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "wenyhtt/nba2k11-recomp",
+      "url": "https://github.com/wenyhtt/nba2k11-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T11:10:09Z",
+      "summary": "Unofficial NBA 2K11 Xbox 360 static recompilation for macOS x86_64 using ReXGlue. Requires your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:05.068584+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "Garyx2018/project-igi-ps3",
+      "url": "https://github.com/Garyx2018/project-igi-ps3",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T11:50:53Z",
+      "summary": "Project I.G.I. (2000) native PlayStation 3 (PSL1GHT/RSX) static recompilation port — source code only, no game assets",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:05.067981+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "SamiEnazi/infamous-port",
+      "url": "https://github.com/SamiEnazi/infamous-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T11:57:25Z",
+      "summary": "inFAMOUS (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included. Topics: infamous, linux, ps3, recompilation, static-recompilation, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:05.067300+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "CodaLilitari/wdwracing-recomp",
+      "url": "https://github.com/CodaLilitari/wdwracing-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T13:18:41Z",
+      "summary": "Static recompilation of the Windows version of Walt Disney World Quest: Magical Racing Tour, with sp00nz's pcrecomp toolchain. Lifted, not running yet. No game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:05.066619+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "mkorpela/kipina",
+      "url": "https://github.com/mkorpela/kipina",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-29T12:52:17Z",
+      "summary": "A comic-book metroidvania in the browser: a small robot fox, a dark ship, a very late letter. Rules in the Blood programming language, compiled to WebAssembly. Built with Claude Code. Topics: blood-lang, browser-game, claude-code, game, html5-canvas, metroidvania, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:01.035395+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "html5"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, html5",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "loruorg/cogore",
+      "url": "https://github.com/loruorg/cogore",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-29T13:09:33Z",
+      "summary": "Free, open source lessons and labs for LLM training, RL environments, inference and system design. Skip tests, review cards, interview practice and a system design game. Topics: astro, browser-game, distributed-systems, educational-game, interview-preparation, llm, machine-learning, pwa, reinforcement-learning, rust, simulation, spaced-repetition, system-design, system-design-interview, typescript, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T13:25:01.033619+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "REF4IK/mirrors-edge-android-recomp",
       "url": "https://github.com/REF4IK/mirrors-edge-android-recomp",
@@ -11,7 +410,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:20.504629+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T13:25:14.371993+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": false,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub вернул 404. Проект не удаляем; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +459,95 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:20.503931+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T13:25:15.075677+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "On-device Game Boy and Game Boy Color recompilation for ARM64 Android.",
+        "latest_release_url": "https://github.com/zmolabs/recomp-boy/releases/tag/v0.1.0",
+        "latest_release_name": "Recomp Boy v0.1.0",
+        "release_assets": [
+          {
+            "name": "Dusk-Relay.zip",
+            "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/Dusk-Relay.zip",
+            "size": 61704
+          },
+          {
+            "name": "recomp-boy-0.1.0-arm64-v8a.apk",
+            "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-arm64-v8a.apk",
+            "size": 10330358
+          },
+          {
+            "name": "recomp-boy-0.1.0-notices.tar.gz",
+            "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-notices.tar.gz",
+            "size": 57707
+          },
+          {
+            "name": "recomp-boy-0.1.0-source.tar.gz",
+            "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-source.tar.gz",
+            "size": 1322244
+          },
+          {
+            "name": "recomp-boy-0.1.0-source.zip",
+            "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-source.zip",
+            "size": 1484779
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/SHA256SUMS",
+            "size": 467
+          }
+        ],
+        "releases": [
+          {
+            "name": "Recomp Boy v0.1.0",
+            "url": "https://github.com/zmolabs/recomp-boy/releases/tag/v0.1.0",
+            "published_at": "2026-12-28T15:54:49Z",
+            "assets": [
+              {
+                "name": "Dusk-Relay.zip",
+                "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/Dusk-Relay.zip",
+                "size": 61704
+              },
+              {
+                "name": "recomp-boy-0.1.0-arm64-v8a.apk",
+                "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-arm64-v8a.apk",
+                "size": 10330358
+              },
+              {
+                "name": "recomp-boy-0.1.0-notices.tar.gz",
+                "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-notices.tar.gz",
+                "size": 57707
+              },
+              {
+                "name": "recomp-boy-0.1.0-source.tar.gz",
+                "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-source.tar.gz",
+                "size": 1322244
+              },
+              {
+                "name": "recomp-boy-0.1.0-source.zip",
+                "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-source.zip",
+                "size": 1484779
+              },
+              {
+                "name": "SHA256SUMS",
+                "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/SHA256SUMS",
+                "size": 467
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -52,14 +555,47 @@
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
-          "android"
+          "android",
+          "arm64-v8a"
         ],
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Dusk-Relay.zip",
+          "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/Dusk-Relay.zip",
+          "type": "archive"
+        },
+        {
+          "name": "recomp-boy-0.1.0-arm64-v8a.apk",
+          "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-arm64-v8a.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "recomp-boy-0.1.0-notices.tar.gz",
+          "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-notices.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "recomp-boy-0.1.0-source.tar.gz",
+          "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-source.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "recomp-boy-0.1.0-source.zip",
+          "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/recomp-boy-0.1.0-source.zip",
+          "type": "archive"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/zmolabs/recomp-boy/releases/download/v0.1.0/SHA256SUMS",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -77,7 +613,89 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:20.503339+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T13:25:16.694585+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android ARM64 port of POSTAL 2 (Steam PC build): static recompilation, Win32/D3D host, DXVK on Turnip. Bring your own game.",
+        "latest_release_url": "https://github.com/Plastiquewind/Postal2Recomp/releases/tag/v0.1.1",
+        "latest_release_name": "v0.1.1",
+        "release_assets": [
+          {
+            "name": "postal-2-0.1.1.apk",
+            "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/postal-2-0.1.1.apk",
+            "size": 35066371
+          },
+          {
+            "name": "update.json",
+            "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/update.json",
+            "size": 4078
+          },
+          {
+            "name": "versions.json",
+            "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/versions.json",
+            "size": 807
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.1",
+            "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-29T10:57:01Z",
+            "assets": [
+              {
+                "name": "postal-2-0.1.1.apk",
+                "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/postal-2-0.1.1.apk",
+                "size": 35066371
+              },
+              {
+                "name": "update.json",
+                "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/update.json",
+                "size": 4078
+              },
+              {
+                "name": "versions.json",
+                "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/versions.json",
+                "size": 807
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-28T20:34:53Z",
+            "assets": [
+              {
+                "name": "postal-2-0.1.0.apk",
+                "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.0/postal-2-0.1.0.apk",
+                "size": 35045891
+              },
+              {
+                "name": "update.json",
+                "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.0/update.json",
+                "size": 3653
+              },
+              {
+                "name": "versions.json",
+                "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.0/versions.json",
+                "size": 405
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -90,9 +708,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "postal-2-0.1.1.apk",
+          "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/postal-2-0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "update.json",
+          "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/update.json",
+          "type": "other_file"
+        },
+        {
+          "name": "versions.json",
+          "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.1/versions.json",
+          "type": "other_file"
+        },
+        {
+          "name": "postal-2-0.1.0.apk",
+          "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.0/postal-2-0.1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "update.json",
+          "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.0/update.json",
+          "type": "other_file"
+        },
+        {
+          "name": "versions.json",
+          "url": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.0/versions.json",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -110,22 +760,71 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:20.502676+00:00",
-      "check": null,
-      "category": "android",
+      "check": {
+        "checked_at": "2026-12-29T13:25:18.196856+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Dave Mirra Freestyle BMX 2 (GameCube) static recompilation for Android: native ARM64, no emulator. Bring your own disc.",
+        "latest_release_url": "https://github.com/ADHD-TISM/Dave-Mirra-2-GameCube-Android/releases/tag/v0.1.0",
+        "latest_release_name": "v0.1.0",
+        "release_assets": [
+          {
+            "name": "Dave-Mirra-2-GC-v0.1.0-windows.zip",
+            "url": "https://github.com/ADHD-TISM/Dave-Mirra-2-GameCube-Android/releases/download/v0.1.0/Dave-Mirra-2-GC-v0.1.0-windows.zip",
+            "size": 14069367
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.1.0",
+            "url": "https://github.com/ADHD-TISM/Dave-Mirra-2-GameCube-Android/releases/tag/v0.1.0",
+            "published_at": "2026-12-28T21:44:32Z",
+            "assets": [
+              {
+                "name": "Dave-Mirra-2-GC-v0.1.0-windows.zip",
+                "url": "https://github.com/ADHD-TISM/Dave-Mirra-2-GameCube-Android/releases/download/v0.1.0/Dave-Mirra-2-GC-v0.1.0-windows.zip",
+                "size": 14069367
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
       "platforms_guess": [
-        "Android"
+        "Android",
+        "PC"
       ],
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
           "android"
         ],
-        "pc_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Dave-Mirra-2-GC-v0.1.0-windows.zip",
+          "url": "https://github.com/ADHD-TISM/Dave-Mirra-2-GameCube-Android/releases/download/v0.1.0/Dave-Mirra-2-GC-v0.1.0-windows.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 10,
       "relevance_status": "promising",
@@ -143,7 +842,113 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:20.501826+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T13:25:19.720343+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "MX vs. ATV Untamed as a native Android app, built on your device from your own disc. No emulator, and no game included",
+        "latest_release_url": "https://github.com/itchyparrot53/untamed-recomp/releases/tag/v1.2.0",
+        "latest_release_name": "Untamed Recompiled 1.2.0",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/SHA256SUMS.txt",
+            "size": 169
+          },
+          {
+            "name": "THIRD-PARTY-LICENSES.txt",
+            "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/THIRD-PARTY-LICENSES.txt",
+            "size": 705667
+          },
+          {
+            "name": "Untamed.apk",
+            "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/Untamed.apk",
+            "size": 50475264
+          }
+        ],
+        "releases": [
+          {
+            "name": "Untamed Recompiled 1.2.0",
+            "url": "https://github.com/itchyparrot53/untamed-recomp/releases/tag/v1.2.0",
+            "published_at": "2026-12-29T05:11:57Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/SHA256SUMS.txt",
+                "size": 169
+              },
+              {
+                "name": "THIRD-PARTY-LICENSES.txt",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/THIRD-PARTY-LICENSES.txt",
+                "size": 705667
+              },
+              {
+                "name": "Untamed.apk",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/Untamed.apk",
+                "size": 50475264
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Untamed Recompiled 1.1.0",
+            "url": "https://github.com/itchyparrot53/untamed-recomp/releases/tag/v1.1.0",
+            "published_at": "2026-12-29T01:32:12Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.1.0/SHA256SUMS.txt",
+                "size": 169
+              },
+              {
+                "name": "THIRD-PARTY-LICENSES.txt",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.1.0/THIRD-PARTY-LICENSES.txt",
+                "size": 705667
+              },
+              {
+                "name": "Untamed.apk",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.1.0/Untamed.apk",
+                "size": 49360597
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Untamed Recompiled 1.0.0",
+            "url": "https://github.com/itchyparrot53/untamed-recomp/releases/tag/v1.0.0",
+            "published_at": "2026-12-28T23:19:07Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.0.0/SHA256SUMS.txt",
+                "size": 169
+              },
+              {
+                "name": "THIRD-PARTY-LICENSES.txt",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.0.0/THIRD-PARTY-LICENSES.txt",
+                "size": 705667
+              },
+              {
+                "name": "Untamed.apk",
+                "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.0.0/Untamed.apk",
+                "size": 49176280
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -156,9 +961,56 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "THIRD-PARTY-LICENSES.txt",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/THIRD-PARTY-LICENSES.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Untamed.apk",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.2.0/Untamed.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "THIRD-PARTY-LICENSES.txt",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.1.0/THIRD-PARTY-LICENSES.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Untamed.apk",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.1.0/Untamed.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.0.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "THIRD-PARTY-LICENSES.txt",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.0.0/THIRD-PARTY-LICENSES.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Untamed.apk",
+          "url": "https://github.com/itchyparrot53/untamed-recomp/releases/download/v1.0.0/Untamed.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -176,7 +1028,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:18.667562+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T13:25:21.225704+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A port of the Android game Stick Hero by Ketchapp to the Playstation Vita.",
+        "latest_release_url": "https://github.com/shaywu21/stick-hero-vita/releases/tag/v0.9",
+        "latest_release_name": "Stick Hero Vita v0.9",
+        "release_assets": [
+          {
+            "name": "stickhero.vpk",
+            "url": "https://github.com/shaywu21/stick-hero-vita/releases/download/v0.9/stickhero.vpk",
+            "size": 905458
+          }
+        ],
+        "releases": [
+          {
+            "name": "Stick Hero Vita v0.9",
+            "url": "https://github.com/shaywu21/stick-hero-vita/releases/tag/v0.9",
+            "published_at": "2026-12-28T23:05:17Z",
+            "assets": [
+              {
+                "name": "stickhero.vpk",
+                "url": "https://github.com/shaywu21/stick-hero-vita/releases/download/v0.9/stickhero.vpk",
+                "size": 905458
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -191,10 +1081,17 @@
           "playstation vita"
         ]
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "stickhero.vpk",
+          "url": "https://github.com/shaywu21/stick-hero-vita/releases/download/v0.9/stickhero.vpk",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 8,
       "relevance_status": "promising",
@@ -212,7 +1109,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:18.666070+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T13:25:22.723372+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native port of Earth Seeker (Wii, 2011) for Windows and Android, a static recompilation in Rust. Needs your own copy of the game.",
+        "latest_release_url": "https://github.com/olivergrosche/earth-seeker-port/releases/tag/v0.2.0",
+        "latest_release_name": "Earth Seeker Port 0.2.0",
+        "release_assets": [
+          {
+            "name": "EarthSeekerPort-0.2.0-windows-x64.zip",
+            "url": "https://github.com/olivergrosche/earth-seeker-port/releases/download/v0.2.0/EarthSeekerPort-0.2.0-windows-x64.zip",
+            "size": 6250645
+          }
+        ],
+        "releases": [
+          {
+            "name": "Earth Seeker Port 0.2.0",
+            "url": "https://github.com/olivergrosche/earth-seeker-port/releases/tag/v0.2.0",
+            "published_at": "2026-12-29T00:40:11Z",
+            "assets": [
+              {
+                "name": "EarthSeekerPort-0.2.0-windows-x64.zip",
+                "url": "https://github.com/olivergrosche/earth-seeker-port/releases/download/v0.2.0/EarthSeekerPort-0.2.0-windows-x64.zip",
+                "size": 6250645
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -228,10 +1163,17 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "EarthSeekerPort-0.2.0-windows-x64.zip",
+          "url": "https://github.com/olivergrosche/earth-seeker-port/releases/download/v0.2.0/EarthSeekerPort-0.2.0-windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -249,7 +1191,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T02:52:14.593483+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T13:25:24.322021+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial AceSpeeder! source port; build locally from your own game installer",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
