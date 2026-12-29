@@ -1,7 +1,823 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-28T14:00:56.007363+00:00",
+  "last_updated": "2026-12-29T02:52:36.031442+00:00",
   "candidates": [
+    {
+      "title": "REF4IK/mirrors-edge-android-recomp",
+      "url": "https://github.com/REF4IK/mirrors-edge-android-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-28T15:53:29Z",
+      "summary": "Static recompilation of Mirror's Edge (2008) PC version to native Android ARM64: PE -> lifted C -> AArch64 on the dx9-x86-backend host, DXVK 2.3.1, no emulator/JIT. Needs your own game copy. Topics: android, arm64, mirrors-edge, recompa, recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:20.504629+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "zmolabs/recomp-boy",
+      "url": "https://github.com/zmolabs/recomp-boy",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-28T15:54:41Z",
+      "summary": "On-device Game Boy and Game Boy Color recompilation for ARM64 Android.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:20.503931+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "Plastiquewind/Postal2Recomp",
+      "url": "https://github.com/Plastiquewind/Postal2Recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-28T21:13:46Z",
+      "summary": "Native Android ARM64 port of POSTAL 2 (Steam PC build): static recompilation, Win32/D3D host, DXVK on Turnip. Bring your own game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:20.503339+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "ADHD-TISM/Dave-Mirra-2-GameCube-Android",
+      "url": "https://github.com/ADHD-TISM/Dave-Mirra-2-GameCube-Android",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-28T21:49:39Z",
+      "summary": "Dave Mirra Freestyle BMX 2 (GameCube) static recompilation for Android: native ARM64, no emulator. Bring your own disc.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:20.502676+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: android"
+      ]
+    },
+    {
+      "title": "itchyparrot53/untamed-recomp",
+      "url": "https://github.com/itchyparrot53/untamed-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-29T01:12:07Z",
+      "summary": "MX vs. ATV Untamed as a native Android app, built on your device from your own disc. No emulator, and no game included Topics: android, ayn-thor, cpp, game-preservation, handheld, java, mx-vs-atv, native-port, recompilation, rexglue, snapdragon, static-recompilation, turnip, vulkan, xbox-360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:20.501826+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "shaywu21/stick-hero-vita",
+      "url": "https://github.com/shaywu21/stick-hero-vita",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-28T23:05:17Z",
+      "summary": "A port of the Android game Stick Hero by Ketchapp to the Playstation Vita.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:18.667562+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "playstation vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "olivergrosche/earth-seeker-port",
+      "url": "https://github.com/olivergrosche/earth-seeker-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-29T00:40:05Z",
+      "summary": "Unofficial native port of Earth Seeker (Wii, 2011) for Windows and Android, a static recompilation in Rust. Needs your own copy of the game. Topics: native-port, recompilation, rust, vulkan, wii",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:18.666070+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "nivaldomcj/acespeeder",
+      "url": "https://github.com/nivaldomcj/acespeeder",
+      "source_name": "GitHub: source ports",
+      "published": "2026-12-28T22:38:02Z",
+      "summary": "Unofficial AceSpeeder! source port; build locally from your own game installer",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:14.593483+00:00",
+      "check": null,
+      "category": "needs_review",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: source port",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "jeremybris/SplinterCell-Recompiled",
+      "url": "https://github.com/jeremybris/SplinterCell-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T01:18:53Z",
+      "summary": "Unofficial native Windows port of Tom Clancy's Splinter Cell (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.521962+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/SplinterCellPT-Recompiled",
+      "url": "https://github.com/jeremybris/SplinterCellPT-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T01:28:25Z",
+      "summary": "Unofficial native Windows port of Tom Clancy's Splinter Cell: Pandora Tomorrow (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.521269+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/TotalOverdose-Recompiled",
+      "url": "https://github.com/jeremybris/TotalOverdose-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T01:19:56Z",
+      "summary": "Unofficial native Windows and Linux port of Total Overdose (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.520559+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "jeremybris/SplinterCell-ChaosTheory-Recompiled",
+      "url": "https://github.com/jeremybris/SplinterCell-ChaosTheory-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T01:20:01Z",
+      "summary": "Unofficial native Windows port of Splinter Cell: Chaos Theory (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.519878+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/HauntedMansion-Recompiled",
+      "url": "https://github.com/jeremybris/HauntedMansion-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T01:27:18Z",
+      "summary": "Unofficial native Windows and Linux port of Disney's The Haunted Mansion (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.519169+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "jeremybris/Ratatouille-Recompiled",
+      "url": "https://github.com/jeremybris/Ratatouille-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T01:29:02Z",
+      "summary": "Unofficial native Windows port of Ratatouille (2007, original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.518487+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "jeremybris/007Legends-PS3-Recompiled",
+      "url": "https://github.com/jeremybris/007Legends-PS3-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T01:48:14Z",
+      "summary": "Unofficial native Windows port of 007 Legends (PlayStation 3) by static recompilation. No game files included; bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.517824+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "daniellodz35-source/Dead-Space---Recomp-Android",
+      "url": "https://github.com/daniellodz35-source/Dead-Space---Recomp-Android",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-29T02:32:58Z",
+      "summary": "Unofficial Android port of Dead Space (Xbox 360) via static recompilation. The app builds the game on your phone from your own game files. No game data included. Not affiliated with EA.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:12.517079+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "TeddyHuang-00/still-thinking",
+      "url": "https://github.com/TeddyHuang-00/still-thinking",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-29T01:15:32Z",
+      "summary": "Small puzzles for while your AI is still thinking. An incremental game. Topics: browser-game, chiptune, idle-game, incremental-game, minesweeper, puzzle-game, rust, svelte, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:08.190604+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "CardSorting/HEAV3NS-CLIENT",
+      "url": "https://github.com/CardSorting/HEAV3NS-CLIENT",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-29T01:16:17Z",
+      "summary": "Browser and mobile game client for HEAV3NS — play directly in your browser with no download required. Topics: browser-game, capacitor, cloudflare-workers, game, multiplayer, rust, threejs, typescript, webassembly, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:08.189742+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, webgl",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "davetha/Open82",
+      "url": "https://github.com/davetha/Open82",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-29T02:40:36Z",
+      "summary": "Open82: clean-room Rust + WebAssembly engine reimplementation for Interstate '82 (1999) with modern multiplayer (bring your own game files). Topics: bevy, clean-room, game-engine, interstate-82, multiplayer, reimplementation, retro-gaming, rust, vehicular-combat, webassembly, webgl2",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:08.187467+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: reimplementation",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
+    {
+      "title": "blood-stack/brightwick",
+      "url": "https://github.com/blood-stack/brightwick",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-29T02:51:34Z",
+      "summary": "Explore a snowy 3D courtyard, leave footprints and chat with companions in a Blood game running on WebAssembly and WebGL2. Topics: 3d-game, blood-lang, browser-game, javascript, procedural-generation, touch-controls, webassembly, webgl2, winter",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:08.183492+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "SoraShiunin/Underbough",
+      "url": "https://github.com/SoraShiunin/Underbough",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-29T02:43:47Z",
+      "summary": "Roll a marble through 17 procedural biomes. A browser game built with Blood, WebAssembly and WebGL2.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:08.182062+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "codewithfuzail/snake-game",
+      "url": "https://github.com/codewithfuzail/snake-game",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-28T15:54:53Z",
+      "summary": "Classic Snake game - play in browser or install the Android APK",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:06.128627+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [
+          "android",
+          "android apk"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser, android, apk",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "isalnikov/Dictator",
+      "url": "https://github.com/isalnikov/Dictator",
+      "source_name": "GitHub: browser playable",
+      "published": "2026-12-28T20:14:02Z",
+      "summary": "DICTATOR: New Year Edition — free satirical political strategy browser game (EN/RU/ES). 24 leaders, 207 events, 48-month term; play in browser or offline, no download.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:06.127882+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "play in browser"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, play in browser",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса"
+      ]
+    },
+    {
+      "title": "tihonove/theocracy",
+      "url": "https://github.com/tihonove/theocracy",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-28T23:04:32Z",
+      "summary": "Unofficial browser port of Theocracy (2000), a real-time strategy game. Bring your own copy of the game. Topics: browser-game, canvas, game-port, retro-gaming, rts, strategy-game, theocracy, typescript",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-29T02:52:03.596388+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
     {
       "title": "dalves408/mvsc2-recomp",
       "url": "https://github.com/dalves408/mvsc2-recomp",
@@ -11,7 +827,286 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:41.902578+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:22.586767+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Marvel vs. Capcom 2 (Original Xbox) as a native game for Windows, Linux and Android: rollback online play, a public server and rooms you can host, spectators, bots, controllers and touch controls. A static recompilation, not an emulator. Bring your own disc.",
+        "latest_release_url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.1.2",
+        "latest_release_name": "Marvel vs. Capcom 2 1.1.2",
+        "release_assets": [
+          {
+            "name": "MvC2-Recomp-1.1.2-Android.apk",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-Android.apk",
+            "size": 9577595
+          },
+          {
+            "name": "MvC2-Recomp-1.1.2-x86_64.AppImage",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-x86_64.AppImage",
+            "size": 12012024
+          },
+          {
+            "name": "MvC2-Recomp-1.1.2-x86_64.AppImage.zsync",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-x86_64.AppImage.zsync",
+            "size": 41299
+          },
+          {
+            "name": "MvC2-Server-aarch64.AppImage",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Server-aarch64.AppImage",
+            "size": 1227272
+          },
+          {
+            "name": "MvC2-Server-x86_64.AppImage",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Server-x86_64.AppImage",
+            "size": 1239544
+          },
+          {
+            "name": "MvC2-Setup-1.1.2.exe",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Setup-1.1.2.exe",
+            "size": 11661718
+          },
+          {
+            "name": "MvC2-v1.1.2-Windows-x64.zip",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-v1.1.2-Windows-x64.zip",
+            "size": 13477120
+          }
+        ],
+        "releases": [
+          {
+            "name": "Marvel vs. Capcom 2 1.1.2",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.1.2",
+            "published_at": "2026-12-28T01:51:35Z",
+            "assets": [
+              {
+                "name": "MvC2-Recomp-1.1.2-Android.apk",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-Android.apk",
+                "size": 9577595
+              },
+              {
+                "name": "MvC2-Recomp-1.1.2-x86_64.AppImage",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-x86_64.AppImage",
+                "size": 12012024
+              },
+              {
+                "name": "MvC2-Recomp-1.1.2-x86_64.AppImage.zsync",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-x86_64.AppImage.zsync",
+                "size": 41299
+              },
+              {
+                "name": "MvC2-Server-aarch64.AppImage",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Server-aarch64.AppImage",
+                "size": 1227272
+              },
+              {
+                "name": "MvC2-Server-x86_64.AppImage",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Server-x86_64.AppImage",
+                "size": 1239544
+              },
+              {
+                "name": "MvC2-Setup-1.1.2.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Setup-1.1.2.exe",
+                "size": 11661718
+              },
+              {
+                "name": "MvC2-v1.1.2-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-v1.1.2-Windows-x64.zip",
+                "size": 13477120
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.1.0",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.1.0",
+            "published_at": "2026-12-23T05:03:00Z",
+            "assets": [
+              {
+                "name": "MvC2-Server-aarch64.AppImage",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-Server-aarch64.AppImage",
+                "size": 1190408
+              },
+              {
+                "name": "MvC2-Server-x86_64.AppImage",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-Server-x86_64.AppImage",
+                "size": 1206776
+              },
+              {
+                "name": "MvC2-Setup-1.1.0.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-Setup-1.1.0.exe",
+                "size": 11570075
+              },
+              {
+                "name": "MvC2-v1.1.0-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-v1.1.0-Windows-x64.zip",
+                "size": 13344009
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.9",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.9",
+            "published_at": "2026-12-02T18:53:45Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.9.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.9/MvC2-Setup-1.0.9.exe",
+                "size": 11251232
+              },
+              {
+                "name": "MvC2-v1.0.9-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.9/MvC2-v1.0.9-Windows-x64.zip",
+                "size": 12523785
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.8",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.8",
+            "published_at": "2026-12-01T16:34:13Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.8.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.8/MvC2-Setup-1.0.8.exe",
+                "size": 11179322
+              },
+              {
+                "name": "MvC2-v1.0.8-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.8/MvC2-v1.0.8-Windows-x64.zip",
+                "size": 12435741
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.7",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.7",
+            "published_at": "2026-11-30T20:56:03Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.7.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.7/MvC2-Setup-1.0.7.exe",
+                "size": 11178665
+              },
+              {
+                "name": "MvC2-v1.0.7-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.7/MvC2-v1.0.7-Windows-x64.zip",
+                "size": 12436101
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.6",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.6",
+            "published_at": "2026-11-30T19:52:22Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.6.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.6/MvC2-Setup-1.0.6.exe",
+                "size": 11155103
+              },
+              {
+                "name": "MvC2-v1.0.6-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.6/MvC2-v1.0.6-Windows-x64.zip",
+                "size": 12293986
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.5",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.5",
+            "published_at": "2026-11-30T16:50:40Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.5.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.5/MvC2-Setup-1.0.5.exe",
+                "size": 11153663
+              },
+              {
+                "name": "MvC2-v1.0.5-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.5/MvC2-v1.0.5-Windows-x64.zip",
+                "size": 12293366
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.4",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.4",
+            "published_at": "2026-11-30T06:16:31Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.4.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.4/MvC2-Setup-1.0.4.exe",
+                "size": 11149865
+              },
+              {
+                "name": "MvC2-v1.0.4-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.4/MvC2-v1.0.4-Windows-x64.zip",
+                "size": 12289629
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.3",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.3",
+            "published_at": "2026-11-20T11:24:34Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.3.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.3/MvC2-Setup-1.0.3.exe",
+                "size": 10180394
+              },
+              {
+                "name": "MvC2-v1.0.3-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.3/MvC2-v1.0.3-Windows-x64.zip",
+                "size": 11667766
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Marvel vs. Capcom 2 1.0.2",
+            "url": "https://github.com/dalves408/mvsc2-recomp/releases/tag/v1.0.2",
+            "published_at": "2026-11-12T01:59:13Z",
+            "assets": [
+              {
+                "name": "MvC2-Setup-1.0.2.exe",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.2/MvC2-Setup-1.0.2.exe",
+                "size": 9375642
+              },
+              {
+                "name": "MvC2-v1.0.2-Windows-x64.zip",
+                "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.2/MvC2-v1.0.2-Windows-x64.zip",
+                "size": 10500160
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -28,10 +1123,147 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "MvC2-Recomp-1.1.2-Android.apk",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-Android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "MvC2-Recomp-1.1.2-x86_64.AppImage",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "MvC2-Recomp-1.1.2-x86_64.AppImage.zsync",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Recomp-1.1.2-x86_64.AppImage.zsync",
+          "type": "other_file"
+        },
+        {
+          "name": "MvC2-Server-aarch64.AppImage",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Server-aarch64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "MvC2-Server-x86_64.AppImage",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Server-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "MvC2-Setup-1.1.2.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-Setup-1.1.2.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.1.2-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.2/MvC2-v1.1.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Server-aarch64.AppImage",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-Server-aarch64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "MvC2-Server-x86_64.AppImage",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-Server-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "MvC2-Setup-1.1.0.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-Setup-1.1.0.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.1.0-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.0/MvC2-v1.1.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.9.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.9/MvC2-Setup-1.0.9.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.9-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.9/MvC2-v1.0.9-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.8.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.8/MvC2-Setup-1.0.8.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.8-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.8/MvC2-v1.0.8-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.7.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.7/MvC2-Setup-1.0.7.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.7-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.7/MvC2-v1.0.7-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.6.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.6/MvC2-Setup-1.0.6.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.6-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.6/MvC2-v1.0.6-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.5.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.5/MvC2-Setup-1.0.5.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.5-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.5/MvC2-v1.0.5-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.4.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.4/MvC2-Setup-1.0.4.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.4-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.4/MvC2-v1.0.4-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.3.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.3/MvC2-Setup-1.0.3.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.3-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.3/MvC2-v1.0.3-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "MvC2-Setup-1.0.2.exe",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.2/MvC2-Setup-1.0.2.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "MvC2-v1.0.2-Windows-x64.zip",
+          "url": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.0.2/MvC2-v1.0.2-Windows-x64.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -49,7 +1281,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:40.078728+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:24.343007+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native Android and Windows port of Skylanders Trap Team (Wii U). No game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -86,7 +1335,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:40.076906+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:25.949068+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native ARM64 Android port of The Killing Antidote (PC) featuring Vulkan rendering, SGSR upscaling, custom touch controls, graphics presets, and a built-in mod manager. Bring your own PC game files.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -120,7 +1386,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:38.002528+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:27.523685+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native PC port of Super Stardust HD (PS3) for Windows, Linux and Steam Deck. Requires your own game dump.",
+        "latest_release_url": "https://github.com/Everton30/super-stardust-hd-pc-port/releases/tag/v1.1",
+        "latest_release_name": "Super Stardust HD PC Port v1.1 - Everton1989",
+        "release_assets": [
+          {
+            "name": "super-stardust-hd-pc-port.zip",
+            "url": "https://github.com/Everton30/super-stardust-hd-pc-port/releases/download/v1.1/super-stardust-hd-pc-port.zip",
+            "size": 6787960
+          }
+        ],
+        "releases": [
+          {
+            "name": "Super Stardust HD PC Port v1.1 - Everton1989",
+            "url": "https://github.com/Everton30/super-stardust-hd-pc-port/releases/tag/v1.1",
+            "published_at": "2026-12-28T11:33:50Z",
+            "assets": [
+              {
+                "name": "super-stardust-hd-pc-port.zip",
+                "url": "https://github.com/Everton30/super-stardust-hd-pc-port/releases/download/v1.1/super-stardust-hd-pc-port.zip",
+                "size": 6787960
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -136,9 +1440,16 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "super-stardust-hd-pc-port.zip",
+          "url": "https://github.com/Everton30/super-stardust-hd-pc-port/releases/download/v1.1/super-stardust-hd-pc-port.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -156,7 +1467,95 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:38.001326+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:29.162670+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Native PC port of Kuon (PS2, NTSC-U, SLUS-21007), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
+        "latest_release_url": "https://github.com/TheBozos/Kuon_Recomp/releases/tag/v0.1.0",
+        "latest_release_name": "Kuon_Recomp 0.1.0",
+        "release_assets": [
+          {
+            "name": "Kuon_Recomp-0.1.0-bozo-sources.zip",
+            "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo-sources.zip",
+            "size": 452279760
+          },
+          {
+            "name": "Kuon_Recomp-0.1.0-bozo-sources.zip.sha256",
+            "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo-sources.zip.sha256",
+            "size": 101
+          },
+          {
+            "name": "Kuon_Recomp-0.1.0-bozo.zip",
+            "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo.zip",
+            "size": 138086079
+          },
+          {
+            "name": "Kuon_Recomp-0.1.0-bozo.zip.sha256",
+            "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo.zip.sha256",
+            "size": 93
+          },
+          {
+            "name": "Kuon_Recomp-0.1.0-linux.tar.gz",
+            "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-linux.tar.gz",
+            "size": 11920107
+          },
+          {
+            "name": "Kuon_Recomp-0.1.0-linux.tar.gz.sha256",
+            "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-linux.tar.gz.sha256",
+            "size": 97
+          }
+        ],
+        "releases": [
+          {
+            "name": "Kuon_Recomp 0.1.0",
+            "url": "https://github.com/TheBozos/Kuon_Recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-28T11:44:12Z",
+            "assets": [
+              {
+                "name": "Kuon_Recomp-0.1.0-bozo-sources.zip",
+                "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo-sources.zip",
+                "size": 452279760
+              },
+              {
+                "name": "Kuon_Recomp-0.1.0-bozo-sources.zip.sha256",
+                "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo-sources.zip.sha256",
+                "size": 101
+              },
+              {
+                "name": "Kuon_Recomp-0.1.0-bozo.zip",
+                "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo.zip",
+                "size": 138086079
+              },
+              {
+                "name": "Kuon_Recomp-0.1.0-bozo.zip.sha256",
+                "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo.zip.sha256",
+                "size": 93
+              },
+              {
+                "name": "Kuon_Recomp-0.1.0-linux.tar.gz",
+                "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-linux.tar.gz",
+                "size": 11920107
+              },
+              {
+                "name": "Kuon_Recomp-0.1.0-linux.tar.gz.sha256",
+                "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-linux.tar.gz.sha256",
+                "size": 97
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -172,9 +1571,41 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Kuon_Recomp-0.1.0-bozo-sources.zip",
+          "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo-sources.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Kuon_Recomp-0.1.0-bozo-sources.zip.sha256",
+          "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo-sources.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Kuon_Recomp-0.1.0-bozo.zip",
+          "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Kuon_Recomp-0.1.0-bozo.zip.sha256",
+          "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-bozo.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Kuon_Recomp-0.1.0-linux.tar.gz",
+          "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-linux.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Kuon_Recomp-0.1.0-linux.tar.gz.sha256",
+          "url": "https://github.com/TheBozos/Kuon_Recomp/releases/download/v0.1.0/Kuon_Recomp-0.1.0-linux.tar.gz.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -192,7 +1623,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:34.168215+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:30.960109+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "An unofficial native PC (Windows x64) and Android (ARM64) port of Ultraman Nexus (PS2) via static recompilation. Bring your own game files.",
+        "latest_release_url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/tag/v0.1.0",
+        "latest_release_name": "Ultraman Nexus v0.1.0",
+        "release_assets": [
+          {
+            "name": "UltramanNexus-Android.apk",
+            "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/download/v0.1.0/UltramanNexus-Android.apk",
+            "size": 14975511
+          },
+          {
+            "name": "UltramanNexus-PS2Recomp.zip",
+            "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/download/v0.1.0/UltramanNexus-PS2Recomp.zip",
+            "size": 106852582
+          }
+        ],
+        "releases": [
+          {
+            "name": "Ultraman Nexus v0.1.0",
+            "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-28T12:08:22Z",
+            "assets": [
+              {
+                "name": "UltramanNexus-Android.apk",
+                "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/download/v0.1.0/UltramanNexus-Android.apk",
+                "size": 14975511
+              },
+              {
+                "name": "UltramanNexus-PS2Recomp.zip",
+                "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/download/v0.1.0/UltramanNexus-PS2Recomp.zip",
+                "size": 106852582
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -209,10 +1688,22 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "UltramanNexus-Android.apk",
+          "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/download/v0.1.0/UltramanNexus-Android.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "UltramanNexus-PS2Recomp.zip",
+          "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp/releases/download/v0.1.0/UltramanNexus-PS2Recomp.zip",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки.",
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 13,
       "relevance_status": "promising",
@@ -230,7 +1721,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:34.167417+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:32.788062+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Now This Is Pod Racing - A static recompilation project of the N64 game Star Wars Episode I: Racer",
+        "latest_release_url": "https://github.com/riseio/NowThisIsPodRacing/releases/tag/NowThisIsPodRacing_0.4.0",
+        "latest_release_name": "Now This Is Pod Racing 0.4.0",
+        "release_assets": [
+          {
+            "name": "NowThisIsPodRacing-Portable.exe",
+            "url": "https://github.com/riseio/NowThisIsPodRacing/releases/download/NowThisIsPodRacing_0.4.0/NowThisIsPodRacing-Portable.exe",
+            "size": 99294720
+          },
+          {
+            "name": "NowThisIsPodRacing-SteamDeck-x86_64.AppImage",
+            "url": "https://github.com/riseio/NowThisIsPodRacing/releases/download/NowThisIsPodRacing_0.4.0/NowThisIsPodRacing-SteamDeck-x86_64.AppImage",
+            "size": 124471800
+          }
+        ],
+        "releases": [
+          {
+            "name": "Now This Is Pod Racing 0.4.0",
+            "url": "https://github.com/riseio/NowThisIsPodRacing/releases/tag/NowThisIsPodRacing_0.4.0",
+            "published_at": "2026-12-28T12:18:15Z",
+            "assets": [
+              {
+                "name": "NowThisIsPodRacing-Portable.exe",
+                "url": "https://github.com/riseio/NowThisIsPodRacing/releases/download/NowThisIsPodRacing_0.4.0/NowThisIsPodRacing-Portable.exe",
+                "size": 99294720
+              },
+              {
+                "name": "NowThisIsPodRacing-SteamDeck-x86_64.AppImage",
+                "url": "https://github.com/riseio/NowThisIsPodRacing/releases/download/NowThisIsPodRacing_0.4.0/NowThisIsPodRacing-SteamDeck-x86_64.AppImage",
+                "size": 124471800
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -239,8 +1778,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "NowThisIsPodRacing-Portable.exe",
+          "url": "https://github.com/riseio/NowThisIsPodRacing/releases/download/NowThisIsPodRacing_0.4.0/NowThisIsPodRacing-Portable.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "NowThisIsPodRacing-SteamDeck-x86_64.AppImage",
+          "url": "https://github.com/riseio/NowThisIsPodRacing/releases/download/NowThisIsPodRacing_0.4.0/NowThisIsPodRacing-SteamDeck-x86_64.AppImage",
+          "type": "desktop_package"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -257,7 +1809,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-28T14:00:34.166614+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-29T02:52:34.434416+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Toolkit and Claude Code skill for static recompilation of GameCube games to native Apple Silicon programs. No game data included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
