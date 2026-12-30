@@ -1,7 +1,326 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T13:25:25.733010+00:00",
+  "last_updated": "2026-12-30T01:16:36.578774+00:00",
   "candidates": [
+    {
+      "title": "tmcleroy/diamonds-recomp",
+      "url": "https://github.com/tmcleroy/diamonds-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-29T19:44:42Z",
+      "summary": "Quick proof of concept: the 1990s Mac games Diamonds and More Diamonds as native macOS and Android programs (static recompilation). No game files included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:30.025193+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "mubemu/Lollipop-Native",
+      "url": "https://github.com/mubemu/Lollipop-Native",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-30T00:46:51Z",
+      "summary": "An unofficial Android port of Lollipop Chainsaw for the AYN Thor. Set up the game directly from your Xbox 360 ISO.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:28.231567+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, android port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "robitec97/path-of-neo-decomp",
+      "url": "https://github.com/robitec97/path-of-neo-decomp",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-29T22:16:07Z",
+      "summary": "Decompilation & native port of The Matrix: Path of Neo (Original Xbox) — 100% validated C++ reconstruction running natively on Apple Silicon macOS (plus Linux & Windows cross-builds) via wasm2c, SDL3 & OpenGL. Bring your own PAL .iso; no game assets included. Topics: apple-silicon, decompilation, game-preservation, macos, matrix, path-of-neo, reverse-engineering, sdl3, wasm2c, xbox",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:26.315859+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, port of, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "munniebun/n-blox",
+      "url": "https://github.com/munniebun/n-blox",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-29T22:44:47Z",
+      "summary": "A native port of Tetris N-Blox to Windows & Linux. Topics: csharp, csharp-game, dotnet, flash-game, flash-game-remake, game, game-port, linux-gaming, native-port, port, puzzle-game, sdl3, tetris, tetris-game",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:26.315109+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "Glowing0rb/creep-night-recomp",
+      "url": "https://github.com/Glowing0rb/creep-night-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-30T00:25:20Z",
+      "summary": "Native Windows/Linux port of 3-D Ultra Pinball: Creep Night by static recompilation. Bring your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:22.714283+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "olivergrosche/another-code-r-port",
+      "url": "https://github.com/olivergrosche/another-code-r-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-30T00:35:23Z",
+      "summary": "Unofficial native port of Another Code: R (Wii, 2009) for Windows and Android, a static recompilation in Rust. Needs your own copy of the game. Topics: native-port, recompilation, rust, vulkan, wii",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:22.713793+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "olivergrosche/fragile-dreams-port",
+      "url": "https://github.com/olivergrosche/fragile-dreams-port",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-30T00:38:07Z",
+      "summary": "Unofficial native port of Fragile Dreams: Farewell Ruins of the Moon (Wii, 2009) for Windows and Android, a static recompilation in Rust. Needs your own copy of the game. Topics: native-port, recompilation, rust, vulkan, wii",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:22.713186+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, native port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, android"
+      ]
+    },
+    {
+      "title": "chalkwalk/cold-intake",
+      "url": "https://github.com/chalkwalk/cold-intake",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-30T01:06:14Z",
+      "summary": "A racing game whose engines are worked out from their geometry, not recorded. C++17, OpenGL, and in the browser. Topics: cpp17, opengl, physical-modeling, procedural-audio, racing-game, simulation, webassembly, webgl",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:18.063882+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, webgl",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "Tcclterry/henpri-online",
+      "url": "https://github.com/Tcclterry/henpri-online",
+      "source_name": "GitHub: browser ports",
+      "published": "2026-12-29T20:43:02Z",
+      "summary": "HENPRI browser port — browser-native visual novel prototype (WebAssembly + WebGL2 + WebAudio; non-official; game assets not included) Topics: cloudflare-pages, emscripten, henpri, visual-novel, webassembly, webaudio, webgl2",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T01:16:13.936674+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl",
+          "browser port"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: browser port, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, webassembly"
+      ]
+    },
     {
       "title": "PrdnID/SM2-Android",
       "url": "https://github.com/PrdnID/SM2-Android",
@@ -11,7 +330,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:12.420484+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:31.817223+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -45,7 +380,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:12.419784+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:32.450429+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -78,7 +429,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:10.699795+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:33.034841+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -111,7 +478,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:10.698035+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:33.634307+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "Android",
@@ -148,7 +531,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:10.697482+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:34.229273+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -182,7 +581,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:08.780951+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:34.808264+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -217,7 +632,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:05.068584+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:35.387978+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -244,7 +675,23 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-29T13:25:05.067981+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-30T01:16:35.994252+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": null,
+        "archived": null,
+        "default_branch": null,
+        "description": "",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "GitHub API вернул HTTP 403; проверку нужно повторить."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
