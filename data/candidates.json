@@ -1,82 +1,53 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T12:40:38.690782+00:00",
+  "last_updated": "2026-12-31T00:58:18.125662+00:00",
   "candidates": [
     {
-      "title": "itchyparrot53/shift2-recomp",
-      "url": "https://github.com/itchyparrot53/shift2-recomp",
-      "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-30T06:02:16Z",
-      "summary": "Need for Speed: Shift 2 Unleashed as a native Android app, built on your device from your own disc. No emulator, and no game included Topics: android, ayn-thor, cpp, game-preservation, handheld, java, native-port, need-for-speed, recompilation, rexglue, snapdragon, static-recompilation, turnip, vulkan, xbox-360",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-30T12:40:24.619712+00:00",
-      "check": null,
-      "category": "android",
-      "platforms_guess": [
-        "Android"
-      ],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [
-          "android"
-        ],
-        "pc_terms": [],
-        "other_platform_terms": []
-      },
-      "build_links": [],
-      "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
-      ],
-      "relevance_score": 8,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, android"
-      ]
-    },
-    {
-      "title": "itchyparrot53/shift-recomp",
-      "url": "https://github.com/itchyparrot53/shift-recomp",
-      "source_name": "GitHub: Android recompilation",
-      "published": "2026-12-30T06:02:16Z",
-      "summary": "Need for Speed: Shift as a native Android app, built on your device from your own disc. No emulator, and no game included Topics: android, ayn-thor, cpp, game-preservation, handheld, java, native-port, need-for-speed, recompilation, rexglue, snapdragon, static-recompilation, turnip, vulkan, xbox-360",
-      "status": "unverified",
-      "browser_playable": "unknown",
-      "found_at": "2026-12-30T12:40:24.618889+00:00",
-      "check": null,
-      "category": "android",
-      "platforms_guess": [
-        "Android"
-      ],
-      "category_evidence": {
-        "browser_terms": [],
-        "android_terms": [
-          "android"
-        ],
-        "pc_terms": [],
-        "other_platform_terms": []
-      },
-      "build_links": [],
-      "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
-      ],
-      "relevance_score": 8,
-      "relevance_status": "promising",
-      "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
-        "Есть игровые/платформенные признаки: game, android"
-      ]
-    },
-    {
-      "title": "HaruZaki-Natari/streets-of-rogue-android-port",
-      "url": "https://github.com/HaruZaki-Natari/streets-of-rogue-android-port",
+      "title": "BossKnew/Six-Guns-PC-Port",
+      "url": "https://github.com/BossKnew/Six-Guns-PC-Port",
       "source_name": "GitHub: Android ports",
-      "published": "2026-12-30T09:06:10Z",
-      "summary": "Experimental Streets of Rogue Android port investigation. No playable APK released yet; original game files are not included.",
+      "published": "2026-12-30T20:38:53Z",
+      "summary": "Native Windows x64 port of Six-Guns via static recompilation. Features Direct3D 12, 4K 60 FPS, XeSS upscaling & frame gen, mouse & keyboard controls, and a full offline shop. Original game files required. Topics: android, arm64, cpp20, directx-12, game-port, gameloft, open-world, reverse-engineering, six-guns, static-recompilation, windows, xess",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-30T12:40:22.743302+00:00",
+      "found_at": "2026-12-31T00:58:02.648931+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, original game, windows, android"
+      ]
+    },
+    {
+      "title": "ucraneo83/DemonsCrest-FirebrandReComp",
+      "url": "https://github.com/ucraneo83/DemonsCrest-FirebrandReComp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-30T20:58:35Z",
+      "summary": "Demon's Crest (SNES) recompiled for PC, Steam Deck and Android, built on magnopaz's port. No ROM or game data; you supply your own. Estimated completion: about 55% (30 Dec 2026).",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:58:02.648038+00:00",
       "check": null,
       "category": "android",
       "platforms_guess": [
@@ -85,8 +56,7 @@
       "category_evidence": {
         "browser_terms": [],
         "android_terms": [
-          "android",
-          "android port"
+          "android"
         ],
         "pc_terms": [],
         "other_platform_terms": []
@@ -94,23 +64,126 @@
       "build_links": [],
       "classification_notes": [
         "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, android"
+      ]
+    },
+    {
+      "title": "CM586x/DMC4-Vanilla-Recomp-Android",
+      "url": "https://github.com/CM586x/DMC4-Vanilla-Recomp-Android",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-30T21:04:11Z",
+      "summary": "Unofficial Devil May Cry 4 (2008, DX9) static recompilation port for Android ARM64 / Vulkan (source & patches only, no game files)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:58:02.647520+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "ucraneo83/GargoylesQuest-FirebrandReComp",
+      "url": "https://github.com/ucraneo83/GargoylesQuest-FirebrandReComp",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-30T23:41:31Z",
+      "summary": "Gargoyle's Quest (Game Boy) native port for Windows, Steam Deck and Android. No ROM or game data; you supply your own. Estimated completion: about 95% (30 Dec 2026).",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:58:02.646565+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "Android",
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "В описании обнаружены признаки PC-поддержки."
       ],
       "relevance_score": 6,
       "relevance_status": "promising",
       "relevance_reasons": [
-        "Есть прямые признаки порта/рекомпиляции: android port",
-        "Есть игровые/платформенные признаки: game, original game, playable, android, apk"
+        "Есть прямые признаки порта/рекомпиляции: native port",
+        "Есть игровые/платформенные признаки: game, rom, windows, android"
       ]
     },
     {
-      "title": "ValAysir/TheChaosEngineCD32",
-      "url": "https://github.com/ValAysir/TheChaosEngineCD32",
-      "source_name": "GitHub: PC ports",
-      "published": "2026-12-30T12:03:13Z",
-      "summary": "Unofficial modern port of the Amiga CD32 version of The Chaos Engine, in Rust: sharp pixels, twin-stick controls, up to 3 players local and online, for Windows, Linux and Steam Deck. Bring your own game files.",
+      "title": "inhalew/greedconnection",
+      "url": "https://github.com/inhalew/greedconnection",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-31T00:26:44Z",
+      "summary": "devilconnection (でびるコネクショん) Android native port (NOT OFFICIAL). Requires bought game in Steam. Supports steam achievements and game time!!1!!11 Topics: devil-connection, devilconnection, game, games, port",
       "status": "unverified",
       "browser_playable": "unknown",
-      "found_at": "2026-12-30T12:40:20.810802+00:00",
+      "found_at": "2026-12-31T00:58:02.645742+00:00",
+      "check": null,
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: native port",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "NL-Retro-Decomps/batterycheck",
+      "url": "https://github.com/NL-Retro-Decomps/batterycheck",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-31T00:04:55Z",
+      "summary": "Matching decompilation of Battery Check (Orange Games, 1998, Windows; 100% matched, Jazz Jackrabbit 2 engine) in Visual C++ 5.0, with an SDL3 Linux port in progress. Needs your own copy of the game. Topics: battery-check, c, decompilation, dutch, game-port, game-preservation, ghidra, jazz-jackrabbit-2, matching-decompilation, msvc5, open-source-game, orange-games, pc-game, platformer, retro-gaming, reverse-engineering, sdl3, win32, x86",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:58:00.865266+00:00",
       "check": null,
       "category": "pc",
       "platforms_guess": [
@@ -129,6 +202,603 @@
       "classification_notes": [
         "В описании обнаружены признаки PC-поддержки."
       ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: decompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "boruno-dev/champions-of-norrath-vita",
+      "url": "https://github.com/boruno-dev/champions-of-norrath-vita",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-30T23:33:33Z",
+      "summary": "Native PS Vita port of Champions of Norrath (PS2, USA) by static recompilation. Needs your own copy of the game.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:57:57.047730+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "VasyanVC/Reclassified",
+      "url": "https://github.com/VasyanVC/Reclassified",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-31T00:01:18Z",
+      "summary": "Reclassified — an unofficial, non-commercial project to bring Call of Duty: Black Ops Declassified (PS Vita) to multiple platforms through static recompilation. Built on Project Nativ. Requires your own legally purchased copy of the game. Topics: apple-silicon, arm64, black-ops, black-ops-declassified, call-of-duty, decompilation, game-port, game-preservation, linux, macos, nativ-project, psvita, recompilation, reverse-engineering, static-recompilation, switch, ubuntu, vasyanvc, windows, x86-64",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:57:57.046962+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": [
+          "ps vita"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 13,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "startuga/project-little-angels",
+      "url": "https://github.com/startuga/project-little-angels",
+      "source_name": "GitHub: static recompilation",
+      "published": "2026-12-31T00:20:57Z",
+      "summary": "Unofficial native Windows port of a Nintendo Switch game, made by static recompilation: AArch64 to C++20, NVN to Vulkan. No game files included. Topics: aarch64, cpp20, dlss, hdr, recompilation, static-recompilation, vulkan, windows",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:57:57.046106+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "alexander-uspenskiy/masters-of-the-rift",
+      "url": "https://github.com/alexander-uspenskiy/masters-of-the-rift",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-31T00:30:16Z",
+      "summary": "Turn-based space strategy game for the browser: four races, 3D fleet battles, rules in Blood compiled to WebAssembly. Topics: 4x, blender, blood, browser-game, strategy-game, turn-based-strategy, webassembly, webgl2",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:57:52.793841+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "webgl"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "samcorcos/legatum",
+      "url": "https://github.com/samcorcos/legatum",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-31T00:56:20Z",
+      "summary": "A free historical 4X strategy game on a 3D hex map. Play solo or online with friends in your browser. Topics: 4x, browser-game, hex-map, historical, multiplayer, rust, strategy-game, turn-based-strategy, typescript, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:57:52.792996+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "ArmoredRaven17/mhgu-lookup-blazor",
+      "url": "https://github.com/ArmoredRaven17/mhgu-lookup-blazor",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2026-12-31T00:45:59Z",
+      "summary": "C# / Blazor WebAssembly port of MHGU LookUp, a Monster Hunter Generations Ultimate reference app read from the game's ROM",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-31T00:57:52.791784+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, rom, webassembly"
+      ]
+    },
+    {
+      "title": "itchyparrot53/shift2-recomp",
+      "url": "https://github.com/itchyparrot53/shift2-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-30T06:02:16Z",
+      "summary": "Need for Speed: Shift 2 Unleashed as a native Android app, built on your device from your own disc. No emulator, and no game included Topics: android, ayn-thor, cpp, game-preservation, handheld, java, native-port, need-for-speed, recompilation, rexglue, snapdragon, static-recompilation, turnip, vulkan, xbox-360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T12:40:24.619712+00:00",
+      "check": {
+        "checked_at": "2026-12-31T00:58:06.357491+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Need for Speed: Shift 2 Unleashed as a native Android app, built on your device from your own disc. No emulator, and no game included",
+        "latest_release_url": "https://github.com/itchyparrot53/shift2-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "Shift 2 Recompiled 0.1.0",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 168
+          },
+          {
+            "name": "Shift2.apk",
+            "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/Shift2.apk",
+            "size": 49991856
+          },
+          {
+            "name": "THIRD-PARTY-LICENSES.txt",
+            "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/THIRD-PARTY-LICENSES.txt",
+            "size": 705668
+          }
+        ],
+        "releases": [
+          {
+            "name": "Shift 2 Recompiled 0.1.0",
+            "url": "https://github.com/itchyparrot53/shift2-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-30T15:19:07Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 168
+              },
+              {
+                "name": "Shift2.apk",
+                "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/Shift2.apk",
+                "size": 49991856
+              },
+              {
+                "name": "THIRD-PARTY-LICENSES.txt",
+                "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/THIRD-PARTY-LICENSES.txt",
+                "size": 705668
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Shift2.apk",
+          "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/Shift2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "THIRD-PARTY-LICENSES.txt",
+          "url": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/THIRD-PARTY-LICENSES.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "itchyparrot53/shift-recomp",
+      "url": "https://github.com/itchyparrot53/shift-recomp",
+      "source_name": "GitHub: Android recompilation",
+      "published": "2026-12-30T06:02:16Z",
+      "summary": "Need for Speed: Shift as a native Android app, built on your device from your own disc. No emulator, and no game included Topics: android, ayn-thor, cpp, game-preservation, handheld, java, native-port, need-for-speed, recompilation, rexglue, snapdragon, static-recompilation, turnip, vulkan, xbox-360",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T12:40:24.618889+00:00",
+      "check": {
+        "checked_at": "2026-12-31T00:58:07.872472+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Need for Speed: Shift as a native Android app, built on your device from your own disc. No emulator, and no game included",
+        "latest_release_url": "https://github.com/itchyparrot53/shift-recomp/releases/tag/v0.1.0",
+        "latest_release_name": "Shift Recompiled 0.1.0",
+        "release_assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+            "size": 167
+          },
+          {
+            "name": "Shift.apk",
+            "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/Shift.apk",
+            "size": 49909855
+          },
+          {
+            "name": "THIRD-PARTY-LICENSES.txt",
+            "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/THIRD-PARTY-LICENSES.txt",
+            "size": 705668
+          }
+        ],
+        "releases": [
+          {
+            "name": "Shift Recompiled 0.1.0",
+            "url": "https://github.com/itchyparrot53/shift-recomp/releases/tag/v0.1.0",
+            "published_at": "2026-12-30T15:20:37Z",
+            "assets": [
+              {
+                "name": "SHA256SUMS.txt",
+                "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+                "size": 167
+              },
+              {
+                "name": "Shift.apk",
+                "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/Shift.apk",
+                "size": 49909855
+              },
+              {
+                "name": "THIRD-PARTY-LICENSES.txt",
+                "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/THIRD-PARTY-LICENSES.txt",
+                "size": 705668
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/SHA256SUMS.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "Shift.apk",
+          "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/Shift.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "THIRD-PARTY-LICENSES.txt",
+          "url": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/THIRD-PARTY-LICENSES.txt",
+          "type": "other_file"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 8,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, android"
+      ]
+    },
+    {
+      "title": "HaruZaki-Natari/streets-of-rogue-android-port",
+      "url": "https://github.com/HaruZaki-Natari/streets-of-rogue-android-port",
+      "source_name": "GitHub: Android ports",
+      "published": "2026-12-30T09:06:10Z",
+      "summary": "Experimental Streets of Rogue Android port investigation. No playable APK released yet; original game files are not included.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T12:40:22.743302+00:00",
+      "check": {
+        "checked_at": "2026-12-31T00:58:09.401721+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Experimental Streets of Rogue Android port investigation. No playable APK released yet; original game files are not included.",
+        "latest_release_url": "https://github.com/HaruZaki-Natari/streets-of-rogue-android-port/releases/tag/v0.0.13",
+        "latest_release_name": "0.0.13 — Pixel mobile controls (experimental)",
+        "release_assets": [
+          {
+            "name": "StreetsOfRogue-pixel-controls-v13-arm64.apk",
+            "url": "https://github.com/HaruZaki-Natari/streets-of-rogue-android-port/releases/download/v0.0.13/StreetsOfRogue-pixel-controls-v13-arm64.apk",
+            "size": 452807565
+          }
+        ],
+        "releases": [
+          {
+            "name": "0.0.13 — Pixel mobile controls (experimental)",
+            "url": "https://github.com/HaruZaki-Natari/streets-of-rogue-android-port/releases/tag/v0.0.13",
+            "published_at": "2026-12-30T09:06:11Z",
+            "assets": [
+              {
+                "name": "StreetsOfRogue-pixel-controls-v13-arm64.apk",
+                "url": "https://github.com/HaruZaki-Natari/streets-of-rogue-android-port/releases/download/v0.0.13/StreetsOfRogue-pixel-controls-v13-arm64.apk",
+                "size": 452807565
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "android",
+      "platforms_guess": [
+        "Android"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [
+          "android",
+          "android port"
+        ],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "StreetsOfRogue-pixel-controls-v13-arm64.apk",
+          "url": "https://github.com/HaruZaki-Natari/streets-of-rogue-android-port/releases/download/v0.0.13/StreetsOfRogue-pixel-controls-v13-arm64.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: android port",
+        "Есть игровые/платформенные признаки: game, original game, playable, android, apk"
+      ]
+    },
+    {
+      "title": "ValAysir/TheChaosEngineCD32",
+      "url": "https://github.com/ValAysir/TheChaosEngineCD32",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-30T12:03:13Z",
+      "summary": "Unofficial modern port of the Amiga CD32 version of The Chaos Engine, in Rust: sharp pixels, twin-stick controls, up to 3 players local and online, for Windows, Linux and Steam Deck. Bring your own game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2026-12-30T12:40:20.810802+00:00",
+      "check": {
+        "checked_at": "2026-12-31T00:58:10.845062+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial modern port of the Amiga CD32 version of The Chaos Engine, in Rust: sharp pixels, twin-stick controls, up to 3 players local and online, for Windows, Linux and Steam Deck. Bring your own game files.",
+        "latest_release_url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/tag/v1.0.0",
+        "latest_release_name": "chaosengineCD32 v1.0.0",
+        "release_assets": [
+          {
+            "name": "ChaosEngine-SteamDeck.tar.gz",
+            "url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/download/v1.0.0/ChaosEngine-SteamDeck.tar.gz",
+            "size": 3338470
+          },
+          {
+            "name": "ChaosEngine-Windows.zip",
+            "url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/download/v1.0.0/ChaosEngine-Windows.zip",
+            "size": 4362840
+          }
+        ],
+        "releases": [
+          {
+            "name": "chaosengineCD32 v1.0.0",
+            "url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/tag/v1.0.0",
+            "published_at": "2026-12-30T12:03:13Z",
+            "assets": [
+              {
+                "name": "ChaosEngine-SteamDeck.tar.gz",
+                "url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/download/v1.0.0/ChaosEngine-SteamDeck.tar.gz",
+                "size": 3338470
+              },
+              {
+                "name": "ChaosEngine-Windows.zip",
+                "url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/download/v1.0.0/ChaosEngine-Windows.zip",
+                "size": 4362840
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [
+        {
+          "name": "ChaosEngine-SteamDeck.tar.gz",
+          "url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/download/v1.0.0/ChaosEngine-SteamDeck.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "ChaosEngine-Windows.zip",
+          "url": "https://github.com/ValAysir/TheChaosEngineCD32/releases/download/v1.0.0/ChaosEngine-Windows.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 6,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -145,7 +815,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-30T12:40:18.880099+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-31T00:58:12.352834+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Master catalog & dashboard of native Android game ports (decomp/recomp/source ports) — 2,216 entries, 1,680 games",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -178,7 +865,249 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-30T12:40:16.919342+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-31T00:58:13.810347+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Resistance: Fall of Man (2006, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included.",
+        "latest_release_url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.6",
+        "latest_release_name": "Resistance: Fall of Man on PC 1.0.6",
+        "release_assets": [
+          {
+            "name": "Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz",
+            "size": 103194295
+          },
+          {
+            "name": "Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz.sha256",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz.sha256",
+            "size": 113
+          },
+          {
+            "name": "Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip",
+            "size": 93572571
+          },
+          {
+            "name": "Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip.sha256",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip.sha256",
+            "size": 112
+          }
+        ],
+        "releases": [
+          {
+            "name": "Resistance: Fall of Man on PC 1.0.6",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.6",
+            "published_at": "2026-12-30T20:37:21Z",
+            "assets": [
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz",
+                "size": 103194295
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz.sha256",
+                "size": 113
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip",
+                "size": 93572571
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip.sha256",
+                "size": 112
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Resistance: Fall of Man on PC 1.0.5",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.5",
+            "published_at": "2026-12-30T13:00:59Z",
+            "assets": [
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz",
+                "size": 103191224
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz.sha256",
+                "size": 113
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip",
+                "size": 93577961
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip.sha256",
+                "size": 112
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Resistance: Fall of Man on PC 1.0.4",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.4",
+            "published_at": "2026-12-30T05:50:08Z",
+            "assets": [
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz",
+                "size": 103132267
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz.sha256",
+                "size": 113
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip",
+                "size": 93507172
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip.sha256",
+                "size": 112
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Resistance: Fall of Man on PC 1.0.3",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.3",
+            "published_at": "2026-12-29T21:15:12Z",
+            "assets": [
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz",
+                "size": 103077390
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz.sha256",
+                "size": 113
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip",
+                "size": 93390248
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip.sha256",
+                "size": 112
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Resistance: Fall of Man on PC 1.0.2",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.2",
+            "published_at": "2026-12-29T15:44:13Z",
+            "assets": [
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz",
+                "size": 102758151
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz.sha256",
+                "size": 113
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip",
+                "size": 93348163
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip.sha256",
+                "size": 112
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Resistance: Fall of Man on PC 1.0.1",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.1",
+            "published_at": "2026-12-29T04:53:26Z",
+            "assets": [
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz",
+                "size": 102725652
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz.sha256",
+                "size": 113
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip",
+                "size": 93282982
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip.sha256",
+                "size": 112
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Resistance: Fall of Man on PC 1.0.0",
+            "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/tag/v1.0.0",
+            "published_at": "2026-12-29T04:07:04Z",
+            "assets": [
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz",
+                "size": 102725693
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz.sha256",
+                "size": 113
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip",
+                "size": 93279732
+              },
+              {
+                "name": "Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip.sha256",
+                "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip.sha256",
+                "size": 112
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -188,14 +1117,157 @@
         "android_terms": [],
         "pc_terms": [
           "windows",
+          "linux",
           "pc port",
           "native pc"
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.6/Resistance-Fall-of-Man-v1.0.6-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.5/Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.4/Resistance-Fall-of-Man-v1.0.4-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.3/Resistance-Fall-of-Man-v1.0.3-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.2/Resistance-Fall-of-Man-v1.0.2-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.1/Resistance-Fall-of-Man-v1.0.1-Windows-x64.zip.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Linux-x64.tar.gz.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip.sha256",
+          "url": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/releases/download/v1.0.0/Resistance-Fall-of-Man-v1.0.0-Windows-x64.zip.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -213,7 +1285,131 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-30T12:40:16.918648+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-31T00:58:15.400520+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Need for Speed PC games (SE, II SE, III, High Stakes, Porsche Unleashed) as native Apple Silicon macOS apps: static recompilation, built on your Mac from your own copy. No game files.",
+        "latest_release_url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/tag/v0.2.1",
+        "latest_release_name": "Need for Speed Classics PC for Mac 0.2.1",
+        "release_assets": [
+          {
+            "name": "nfs-classics-pc-recompile.dmg",
+            "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.1/nfs-classics-pc-recompile.dmg",
+            "size": 7380731
+          },
+          {
+            "name": "nfs-classics-pc-recompile.dmg.sha256",
+            "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.1/nfs-classics-pc-recompile.dmg.sha256",
+            "size": 96
+          }
+        ],
+        "releases": [
+          {
+            "name": "Need for Speed Classics PC for Mac 0.2.1",
+            "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/tag/v0.2.1",
+            "published_at": "2026-12-30T10:07:59Z",
+            "assets": [
+              {
+                "name": "nfs-classics-pc-recompile.dmg",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.1/nfs-classics-pc-recompile.dmg",
+                "size": 7380731
+              },
+              {
+                "name": "nfs-classics-pc-recompile.dmg.sha256",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.1/nfs-classics-pc-recompile.dmg.sha256",
+                "size": 96
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Need for Speed Classics PC for Mac 0.2.0",
+            "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/tag/v0.2.0",
+            "published_at": "2026-12-27T18:18:26Z",
+            "assets": [
+              {
+                "name": "nfs-classics-pc-recompile.dmg",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.0/nfs-classics-pc-recompile.dmg",
+                "size": 7375667
+              },
+              {
+                "name": "nfs-classics-pc-recompile.dmg.sha256",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.0/nfs-classics-pc-recompile.dmg.sha256",
+                "size": 96
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Need for Speed Classics PC for Mac 0.1.2",
+            "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/tag/v0.1.2",
+            "published_at": "2026-12-10T11:24:53Z",
+            "assets": [
+              {
+                "name": "nfs-classics-pc-recompile-0.1.2.dmg",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.2/nfs-classics-pc-recompile-0.1.2.dmg",
+                "size": 6436731
+              },
+              {
+                "name": "nfs-classics-pc-recompile-0.1.2.dmg.sha256",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.2/nfs-classics-pc-recompile-0.1.2.dmg.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Need for Speed Classics PC for Mac 0.1.1",
+            "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/tag/v0.1.1",
+            "published_at": "2026-12-09T20:45:35Z",
+            "assets": [
+              {
+                "name": "nfs-classics-pc-recompile-0.1.1.dmg",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.1/nfs-classics-pc-recompile-0.1.1.dmg",
+                "size": 6420070
+              },
+              {
+                "name": "nfs-classics-pc-recompile-0.1.1.dmg.sha256",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.1/nfs-classics-pc-recompile-0.1.1.dmg.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Need for Speed Classics PC for Mac 0.1.0",
+            "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/tag/v0.1.0",
+            "published_at": "2026-12-09T15:20:22Z",
+            "assets": [
+              {
+                "name": "nfs-classics-pc-recompile-0.1.0.dmg",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.0/nfs-classics-pc-recompile-0.1.0.dmg",
+                "size": 6418513
+              },
+              {
+                "name": "nfs-classics-pc-recompile-0.1.0.dmg.sha256",
+                "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.0/nfs-classics-pc-recompile-0.1.0.dmg.sha256",
+                "size": 102
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -226,9 +1422,61 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "nfs-classics-pc-recompile.dmg",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.1/nfs-classics-pc-recompile.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "nfs-classics-pc-recompile.dmg.sha256",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.1/nfs-classics-pc-recompile.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "nfs-classics-pc-recompile.dmg",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.0/nfs-classics-pc-recompile.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "nfs-classics-pc-recompile.dmg.sha256",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.2.0/nfs-classics-pc-recompile.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "nfs-classics-pc-recompile-0.1.2.dmg",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.2/nfs-classics-pc-recompile-0.1.2.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "nfs-classics-pc-recompile-0.1.2.dmg.sha256",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.2/nfs-classics-pc-recompile-0.1.2.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "nfs-classics-pc-recompile-0.1.1.dmg",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.1/nfs-classics-pc-recompile-0.1.1.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "nfs-classics-pc-recompile-0.1.1.dmg.sha256",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.1/nfs-classics-pc-recompile-0.1.1.dmg.sha256",
+          "type": "other_file"
+        },
+        {
+          "name": "nfs-classics-pc-recompile-0.1.0.dmg",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.0/nfs-classics-pc-recompile-0.1.0.dmg",
+          "type": "desktop_package"
+        },
+        {
+          "name": "nfs-classics-pc-recompile-0.1.0.dmg.sha256",
+          "url": "https://github.com/sanyokkua/nfs-classics-pc-recompile/releases/download/v0.1.0/nfs-classics-pc-recompile-0.1.0.dmg.sha256",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -246,7 +1494,59 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2026-12-30T12:40:16.917999+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2026-12-31T00:58:16.777915+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "master",
+        "description": "Need for Speed III: Hot Pursuit (PS1) -> PSP static recompilation (WIP, no game data)",
+        "latest_release_url": "https://github.com/gutster95/nfs3-psp-recomp/releases/tag/v0.1.1",
+        "latest_release_name": "NFS3 PSP Converter 0.1.1",
+        "release_assets": [
+          {
+            "name": "nfs3-psp-converter-0.1.1.zip",
+            "url": "https://github.com/gutster95/nfs3-psp-recomp/releases/download/v0.1.1/nfs3-psp-converter-0.1.1.zip",
+            "size": 431096
+          }
+        ],
+        "releases": [
+          {
+            "name": "NFS3 PSP Converter 0.1.1",
+            "url": "https://github.com/gutster95/nfs3-psp-recomp/releases/tag/v0.1.1",
+            "published_at": "2026-12-30T11:57:08Z",
+            "assets": [
+              {
+                "name": "nfs3-psp-converter-0.1.1.zip",
+                "url": "https://github.com/gutster95/nfs3-psp-recomp/releases/download/v0.1.1/nfs3-psp-converter-0.1.1.zip",
+                "size": 431096
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "NFS3 PSP Converter 0.1",
+            "url": "https://github.com/gutster95/nfs3-psp-recomp/releases/tag/v0.1",
+            "published_at": "2026-12-03T20:03:35Z",
+            "assets": [
+              {
+                "name": "nfs3-psp-converter-0.1.zip",
+                "url": "https://github.com/gutster95/nfs3-psp-recomp/releases/download/v0.1/nfs3-psp-converter-0.1.zip",
+                "size": 429610
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -255,8 +1555,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "nfs3-psp-converter-0.1.1.zip",
+          "url": "https://github.com/gutster95/nfs3-psp-recomp/releases/download/v0.1.1/nfs3-psp-converter-0.1.1.zip",
+          "type": "archive"
+        },
+        {
+          "name": "nfs3-psp-converter-0.1.zip",
+          "url": "https://github.com/gutster95/nfs3-psp-recomp/releases/download/v0.1/nfs3-psp-converter-0.1.zip",
+          "type": "archive"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
