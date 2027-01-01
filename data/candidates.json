@@ -1,7 +1,350 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01T01:19:25.262517+00:00",
+  "last_updated": "2027-01-01T13:29:58.220831+00:00",
   "candidates": [
+    {
+      "title": "Batenkaitos-dev/openmh2",
+      "url": "https://github.com/Batenkaitos-dev/openmh2",
+      "source_name": "GitHub: PC ports",
+      "published": "2026-12-31T21:32:05Z",
+      "summary": "A native PC port of the PS2 game Monster Hunter 2 (Dos), built off of mh2-decomp's open source C. Windows and Linux.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:42.724296+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 9,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: port of, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "rb17877/bliss-game-port",
+      "url": "https://github.com/rb17877/bliss-game-port",
+      "source_name": "GitHub: PC ports",
+      "published": "2027-01-01T08:42:56Z",
+      "summary": "A bicycle game from the Windows XP era has been ported to the web and is now available for Linux—exclusively as an AppImage for offline play.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:42.721292+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows",
+          "linux"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 6,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows, linux"
+      ]
+    },
+    {
+      "title": "alexandrepa/buzz_ps2_reloaded",
+      "url": "https://github.com/alexandrepa/buzz_ps2_reloaded",
+      "source_name": "GitHub: static recompilation",
+      "published": "2027-01-01T08:12:32Z",
+      "summary": "Buzz! PS2 recomp: native PC port and modding tools. Play the PlayStation 2 quiz game on Linux in 4K with phones as buzzers, and add your own questions. Static recompilation with PS2Recomp, bring your own disc. Topics: buzz, decompilation-tools, game-preservation, linux, modding, pc-port, playstation-2, ps2, ps2recomp, quiz, quiz-game, recomp, recompilation, renderware, reverse-engineering, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:38.649834+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "linux",
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, decompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, linux"
+      ]
+    },
+    {
+      "title": "StarHelel/Shin-Megami-Tensei-2-PC-Recompiled",
+      "url": "https://github.com/StarHelel/Shin-Megami-Tensei-2-PC-Recompiled",
+      "source_name": "GitHub: static recompilation",
+      "published": "2027-01-01T08:18:38Z",
+      "summary": "PC port of Shin Megami Tensei II (PS1) by static recompilation (PSXRecomp). Playable from start to finish. No game files included. Topics: atlus, directx12, dlss, fan-translation, fsr, megaten, pc-port, playstation, ps1, psx, psxrecomp, recompilation, shin-megami-tensei, smt2, static-recompilation",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:38.648554+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 12,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, playable"
+      ]
+    },
+    {
+      "title": "alondero/factory-recomp",
+      "url": "https://github.com/alondero/factory-recomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2027-01-01T10:29:49Z",
+      "summary": "Static recompilation of Factory - An Industrial Devolution (68k Macintosh) for Windows using Centris (bring your own game files)",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:38.647650+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "windows"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game, windows"
+      ]
+    },
+    {
+      "title": "cgpartlow/Gunvalkyrie-XBERecomp",
+      "url": "https://github.com/cgpartlow/Gunvalkyrie-XBERecomp",
+      "source_name": "GitHub: static recompilation",
+      "published": "2027-01-01T11:15:45Z",
+      "summary": "Unofficial native PC port of Gunvalkyrie (Xbox, 2002), made by static recompilation using XBE-Recomp. No game files included: you need your own North American copy.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:38.646887+00:00",
+      "check": null,
+      "category": "pc",
+      "platforms_guess": [
+        "PC"
+      ],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [
+          "pc port",
+          "native pc"
+        ],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "В описании обнаружены признаки PC-поддержки."
+      ],
+      "relevance_score": 11,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, port of, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "VadimVF2312/call-of-cthulhu-dcote-nx",
+      "url": "https://github.com/VadimVF2312/call-of-cthulhu-dcote-nx",
+      "source_name": "GitHub: static recompilation",
+      "published": "2027-01-01T13:00:48Z",
+      "summary": "Call of Cthulhu: Dark Corners of the Earth (original Xbox) static recompilation for Nintendo Switch. Builds the NRO from your own copy. No game files.",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:38.646026+00:00",
+      "check": null,
+      "category": "other",
+      "platforms_guess": [],
+      "category_evidence": {
+        "browser_terms": [],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": [
+          "nintendo switch"
+        ]
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Обнаружены упоминания других платформ; нужно уточнить основную платформу проекта."
+      ],
+      "relevance_score": 10,
+      "relevance_status": "promising",
+      "relevance_reasons": [
+        "Есть прямые признаки порта/рекомпиляции: recompil, static recompilation, explicit port/recompilation wording",
+        "Есть игровые/платформенные признаки: game"
+      ]
+    },
+    {
+      "title": "PraneetNS/NeuroArena",
+      "url": "https://github.com/PraneetNS/NeuroArena",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2027-01-01T12:00:24Z",
+      "summary": "An open-world browser game where you collect text, clean it and train your own small GPT, right on your device. Topics: educational-game, llm, machine-learning, threejs, transformer, typescript, webassembly, webgpu",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:34.503588+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 4,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "DenilsonLab/red-frog",
+      "url": "https://github.com/DenilsonLab/red-frog",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2027-01-01T13:12:19Z",
+      "summary": "Frog Hunt: a 2D multiplayer browser game for 2 to 8 players in the same pond. Share a room code, throw your net and catch the most frogs in 90 seconds. Written in Blood and WebAssembly. Topics: 2d-game, bloo, blood-language, browser-game, frog, game, gamedev, multiplayer, multiplayer-game, pixel-art, realtime, wasm, webassembly, websocket",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:34.493683+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
+    {
+      "title": "msveshnikov/lennon-wall",
+      "url": "https://github.com/msveshnikov/lennon-wall",
+      "source_name": "GitHub: WebAssembly games",
+      "published": "2027-01-01T13:14:45Z",
+      "summary": "Lennon Wall: one shared graffiti wall that the whole world paints live in the browser. Godot 4.8 + Rust/WASM + Node. Play: https://maxims.top/wall/ Topics: blender, drawing, game, godot, godot4, graffiti, multiplayer, rust, webassembly",
+      "status": "unverified",
+      "browser_playable": "unknown",
+      "found_at": "2027-01-01T13:29:34.492562+00:00",
+      "check": null,
+      "category": "browser",
+      "platforms_guess": [
+        "Web"
+      ],
+      "category_evidence": {
+        "browser_terms": [
+          "browser",
+          "webassembly",
+          "wasm"
+        ],
+        "android_terms": [],
+        "pc_terms": [],
+        "other_platform_terms": []
+      },
+      "build_links": [],
+      "classification_notes": [
+        "Есть признаки веб-версии; запуск непосредственно в браузере пока не подтверждён."
+      ],
+      "relevance_score": 5,
+      "relevance_status": "possible",
+      "relevance_reasons": [
+        "Есть игровые/платформенные признаки: game, webassembly, wasm",
+        "Описание указывает на игру в браузере; требуется ручная проверка способа переноса",
+        "Есть веб-технологии, но прямое указание на порт/рекомпиляцию не найдено"
+      ]
+    },
     {
       "title": "Carlitack/gta4-ios",
       "url": "https://github.com/Carlitack/gta4-ios",
@@ -11,7 +354,24 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:09.655982+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:45.293807+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "v2.0",
+        "description": "Native GTA IV (Xbox 360) recompilation for iPhone and iPad, Android in the works. No game files included.",
+        "latest_release_url": null,
+        "latest_release_name": null,
+        "release_assets": [],
+        "releases": [],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Публичные релизы не найдены.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -44,7 +404,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:07.712678+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:46.844831+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial Android ARM64 port of Doom64EX+ 4.0.0.3 (SDL2 + GLES1) with customizable mobile touch controls, TinySoundFont MIDI audio, gamepad auto-hide, and SAF data import (no game data included).",
+        "latest_release_url": "https://github.com/greedzzy/Doom64Ex-Android-Port/releases/tag/v4.0.0.3-explus-gles",
+        "latest_release_name": "Doom64EX+ 4.0.0.3 — Android ARM64 Engine APK",
+        "release_assets": [
+          {
+            "name": "Doom64EX-Plus-engine.apk",
+            "url": "https://github.com/greedzzy/Doom64Ex-Android-Port/releases/download/v4.0.0.3-explus-gles/Doom64EX-Plus-engine.apk",
+            "size": 4537811
+          }
+        ],
+        "releases": [
+          {
+            "name": "Doom64EX+ 4.0.0.3 — Android ARM64 Engine APK",
+            "url": "https://github.com/greedzzy/Doom64Ex-Android-Port/releases/tag/v4.0.0.3-explus-gles",
+            "published_at": "2027-01-01T00:26:54Z",
+            "assets": [
+              {
+                "name": "Doom64EX-Plus-engine.apk",
+                "url": "https://github.com/greedzzy/Doom64Ex-Android-Port/releases/download/v4.0.0.3-explus-gles/Doom64EX-Plus-engine.apk",
+                "size": 4537811
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -57,9 +455,16 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "Doom64EX-Plus-engine.apk",
+          "url": "https://github.com/greedzzy/Doom64Ex-Android-Port/releases/download/v4.0.0.3-explus-gles/Doom64EX-Plus-engine.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 5,
       "relevance_status": "promising",
@@ -77,7 +482,171 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:07.711769+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:48.395751+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Unofficial native Android (arm64) port of Battle Realms: Zen Edition — campaign, skirmish, and online multiplayer. Bring your own game files.",
+        "latest_release_url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.9",
+        "latest_release_name": "Battle Realms: Zen Edition 1.0.9",
+        "release_assets": [
+          {
+            "name": "BattleRealms-1.0.9.apk",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.9/BattleRealms-1.0.9.apk",
+            "size": 118369422
+          }
+        ],
+        "releases": [
+          {
+            "name": "Battle Realms: Zen Edition 1.0.9",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.9",
+            "published_at": "2026-12-31T22:36:43Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.9.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.9/BattleRealms-1.0.9.apk",
+                "size": 118369422
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition 1.0.8",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.8",
+            "published_at": "2026-12-29T13:48:13Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.8.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.8/BattleRealms-1.0.8.apk",
+                "size": 118364602
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition 1.0.7",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.7",
+            "published_at": "2026-12-21T09:43:42Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.7.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.7/BattleRealms-1.0.7.apk",
+                "size": 118338462
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition 1.0.6",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.6",
+            "published_at": "2026-12-20T03:57:40Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.6.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.6/BattleRealms-1.0.6.apk",
+                "size": 118302122
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition Android Port 1.0.5",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.5",
+            "published_at": "2026-12-19T15:20:05Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.5.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.5/BattleRealms-1.0.5.apk",
+                "size": 118257394
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition Android Port 1.0.4",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.4",
+            "published_at": "2026-12-19T13:43:07Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.4.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.4/BattleRealms-1.0.4.apk",
+                "size": 118253482
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition Android Port 1.0.3",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.3",
+            "published_at": "2026-12-19T12:36:28Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.3.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.3/BattleRealms-1.0.3.apk",
+                "size": 118254650
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition Android Port 1.0.2",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.2",
+            "published_at": "2026-12-19T04:47:51Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.2.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.2/BattleRealms-1.0.2.apk",
+                "size": 114249930
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition Android Port 1.0.1",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.1",
+            "published_at": "2026-12-18T10:47:40Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.1.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.1/BattleRealms-1.0.1.apk",
+                "size": 104246051
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Battle Realms: Zen Edition Android 1.0.0",
+            "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/tag/v1.0.0",
+            "published_at": "2026-12-18T05:50:37Z",
+            "assets": [
+              {
+                "name": "BattleRealms-1.0.0.apk",
+                "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.0/BattleRealms-1.0.0.apk",
+                "size": 104246051
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -90,9 +659,61 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "BattleRealms-1.0.9.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.9/BattleRealms-1.0.9.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.8.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.8/BattleRealms-1.0.8.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.7.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.7/BattleRealms-1.0.7.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.6.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.6/BattleRealms-1.0.6.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.5.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.5/BattleRealms-1.0.5.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.4.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.4/BattleRealms-1.0.4.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.3.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.3/BattleRealms-1.0.3.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.2.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.2/BattleRealms-1.0.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.1.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.1/BattleRealms-1.0.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "BattleRealms-1.0.0.apk",
+          "url": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.0/BattleRealms-1.0.0.apk",
+          "type": "android_apk"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -110,7 +731,93 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:07.710932+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:50.080116+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Android port of Rooftops & Alleys: The Parkour Game (Switch) built with nx2android. Scripts and notes only. Bring your own legal dump.",
+        "latest_release_url": "https://github.com/xav12k/rooftops-alleys-android/releases/tag/build-3",
+        "latest_release_name": "Test build 3 (0.1.2)",
+        "release_assets": [
+          {
+            "name": "RooftopsAndroid-0.1.2.apk",
+            "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-3/RooftopsAndroid-0.1.2.apk",
+            "size": 9440174
+          },
+          {
+            "name": "SHA256.txt",
+            "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-3/SHA256.txt",
+            "size": 92
+          }
+        ],
+        "releases": [
+          {
+            "name": "Test build 3 (0.1.2)",
+            "url": "https://github.com/xav12k/rooftops-alleys-android/releases/tag/build-3",
+            "published_at": "2027-01-01T02:02:10Z",
+            "assets": [
+              {
+                "name": "RooftopsAndroid-0.1.2.apk",
+                "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-3/RooftopsAndroid-0.1.2.apk",
+                "size": 9440174
+              },
+              {
+                "name": "SHA256.txt",
+                "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-3/SHA256.txt",
+                "size": 92
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Test build 2 (0.1.1)",
+            "url": "https://github.com/xav12k/rooftops-alleys-android/releases/tag/build-2",
+            "published_at": "2027-01-01T01:43:35Z",
+            "assets": [
+              {
+                "name": "RooftopsAndroid-0.1.1.apk",
+                "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-2/RooftopsAndroid-0.1.1.apk",
+                "size": 9440174
+              },
+              {
+                "name": "SHA256.txt",
+                "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-2/SHA256.txt",
+                "size": 92
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          },
+          {
+            "name": "Test build 1 (0.1.0)",
+            "url": "https://github.com/xav12k/rooftops-alleys-android/releases/tag/build-1",
+            "published_at": "2027-01-01T01:10:47Z",
+            "assets": [
+              {
+                "name": "RooftopsAndroid-0.1.0.apk",
+                "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-1/RooftopsAndroid-0.1.0.apk",
+                "size": 9440174
+              },
+              {
+                "name": "SHA256.txt",
+                "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-1/SHA256.txt",
+                "size": 92
+              }
+            ],
+            "draft": false,
+            "prerelease": true
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "android",
       "platforms_guess": [
         "Android"
@@ -124,9 +831,41 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "RooftopsAndroid-0.1.2.apk",
+          "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-3/RooftopsAndroid-0.1.2.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256.txt",
+          "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-3/SHA256.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "RooftopsAndroid-0.1.1.apk",
+          "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-2/RooftopsAndroid-0.1.1.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256.txt",
+          "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-2/SHA256.txt",
+          "type": "other_file"
+        },
+        {
+          "name": "RooftopsAndroid-0.1.0.apk",
+          "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-1/RooftopsAndroid-0.1.0.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "SHA256.txt",
+          "url": "https://github.com/xav12k/rooftops-alleys-android/releases/download/build-1/SHA256.txt",
+          "type": "other_file"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки Android-поддержки."
+        "В описании обнаружены признаки Android-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 11,
       "relevance_status": "promising",
@@ -144,7 +883,45 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:05.826788+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:52.010582+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "Install gta-vcs-recomp - A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
+        "latest_release_url": "https://github.com/gta-vcs-recomp/gta-vcs-recomp/releases/tag/gta-vcs-recomp",
+        "latest_release_name": "gta-vcs-recomp",
+        "release_assets": [
+          {
+            "name": "gta-vcs-recomp-x64.7z",
+            "url": "https://github.com/gta-vcs-recomp/gta-vcs-recomp/releases/download/gta-vcs-recomp/gta-vcs-recomp-x64.7z",
+            "size": 72681882
+          }
+        ],
+        "releases": [
+          {
+            "name": "gta-vcs-recomp",
+            "url": "https://github.com/gta-vcs-recomp/gta-vcs-recomp/releases/tag/gta-vcs-recomp",
+            "published_at": "2026-12-31T14:32:51Z",
+            "assets": [
+              {
+                "name": "gta-vcs-recomp-x64.7z",
+                "url": "https://github.com/gta-vcs-recomp/gta-vcs-recomp/releases/download/gta-vcs-recomp/gta-vcs-recomp-x64.7z",
+                "size": 72681882
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -158,9 +935,16 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "gta-vcs-recomp-x64.7z",
+          "url": "https://github.com/gta-vcs-recomp/gta-vcs-recomp/releases/download/gta-vcs-recomp/gta-vcs-recomp-x64.7z",
+          "type": "archive"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 12,
       "relevance_status": "promising",
@@ -178,7 +962,221 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:01.838031+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:53.552092+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A repo for a static recompilation of Tron Evolution on the Xbox 360 since there is effectively no way to really play this game anymore.",
+        "latest_release_url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-30",
+        "latest_release_name": "TRON: Evolution Recompiled build 30",
+        "release_assets": [
+          {
+            "name": "TRON-Evolution-PC.zip",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-30/TRON-Evolution-PC.zip",
+            "size": 36353767
+          },
+          {
+            "name": "TRON-Evolution-Recompiled.apk",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-30/TRON-Evolution-Recompiled.apk",
+            "size": 93888183
+          }
+        ],
+        "releases": [
+          {
+            "name": "TRON: Evolution Recompiled build 30",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-30",
+            "published_at": "2027-01-01T00:22:02Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-30/TRON-Evolution-PC.zip",
+                "size": 36353767
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-30/TRON-Evolution-Recompiled.apk",
+                "size": 93888183
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 29",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-29",
+            "published_at": "2026-12-31T20:11:40Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-29/TRON-Evolution-PC.zip",
+                "size": 36353754
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-29/TRON-Evolution-Recompiled.apk",
+                "size": 93855416
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 28",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-28",
+            "published_at": "2026-12-31T18:58:33Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-28/TRON-Evolution-PC.zip",
+                "size": 36353590
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-28/TRON-Evolution-Recompiled.apk",
+                "size": 93847223
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 27",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-27",
+            "published_at": "2026-12-31T17:39:41Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-27/TRON-Evolution-PC.zip",
+                "size": 36353631
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-27/TRON-Evolution-Recompiled.apk",
+                "size": 93847222
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 26",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-26",
+            "published_at": "2026-12-31T14:26:49Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-26/TRON-Evolution-PC.zip",
+                "size": 36353227
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-26/TRON-Evolution-Recompiled.apk",
+                "size": 93843127
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 25",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-25",
+            "published_at": "2026-12-31T05:23:07Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-25/TRON-Evolution-PC.zip",
+                "size": 36316937
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-25/TRON-Evolution-Recompiled.apk",
+                "size": 93601463
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 24",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-24",
+            "published_at": "2026-12-31T01:42:37Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-24/TRON-Evolution-PC.zip",
+                "size": 36316993
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-24/TRON-Evolution-Recompiled.apk",
+                "size": 93601462
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 23",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-23",
+            "published_at": "2026-12-30T18:37:04Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-23/TRON-Evolution-PC.zip",
+                "size": 36321159
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-23/TRON-Evolution-Recompiled.apk",
+                "size": 93621942
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 22",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-22",
+            "published_at": "2026-12-30T17:30:56Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-22/TRON-Evolution-Recompiled.apk",
+                "size": 93621943
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "TRON: Evolution Recompiled build 21",
+            "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/tag/build-21",
+            "published_at": "2026-12-30T16:57:05Z",
+            "assets": [
+              {
+                "name": "TRON-Evolution-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-21/TRON-Evolution-PC.zip",
+                "size": 36316994
+              },
+              {
+                "name": "TRON-Evolution-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-21/TRON-Evolution-Recompiled.apk",
+                "size": 93601463
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -187,8 +1185,106 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-30/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-30/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-29/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-29/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-28/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-28/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-27/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-27/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-26/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-26/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-25/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-25/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-24/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-24/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-23/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-23/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-22/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        },
+        {
+          "name": "TRON-Evolution-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-21/TRON-Evolution-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "TRON-Evolution-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-21/TRON-Evolution-Recompiled.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -205,7 +1301,55 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:01.837359+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:55.210672+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "A repo for a static recompilation of Gotham City Imposters on the Xbox 360 since there is effectively no way to really play this game anymore.",
+        "latest_release_url": "https://github.com/TryTheSauceBoss/gci-releases/releases/tag/build-5",
+        "latest_release_name": "Gotham City Impostors Recompiled build 5",
+        "release_assets": [
+          {
+            "name": "Gotham-City-Impostors-PC.zip",
+            "url": "https://github.com/TryTheSauceBoss/gci-releases/releases/download/build-5/Gotham-City-Impostors-PC.zip",
+            "size": 29599935
+          },
+          {
+            "name": "Gotham-City-Impostors-Recompiled.apk",
+            "url": "https://github.com/TryTheSauceBoss/gci-releases/releases/download/build-5/Gotham-City-Impostors-Recompiled.apk",
+            "size": 87101105
+          }
+        ],
+        "releases": [
+          {
+            "name": "Gotham City Impostors Recompiled build 5",
+            "url": "https://github.com/TryTheSauceBoss/gci-releases/releases/tag/build-5",
+            "published_at": "2026-12-31T22:08:35Z",
+            "assets": [
+              {
+                "name": "Gotham-City-Impostors-PC.zip",
+                "url": "https://github.com/TryTheSauceBoss/gci-releases/releases/download/build-5/Gotham-City-Impostors-PC.zip",
+                "size": 29599935
+              },
+              {
+                "name": "Gotham-City-Impostors-Recompiled.apk",
+                "url": "https://github.com/TryTheSauceBoss/gci-releases/releases/download/build-5/Gotham-City-Impostors-Recompiled.apk",
+                "size": 87101105
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "needs_review",
       "platforms_guess": [],
       "category_evidence": {
@@ -214,8 +1358,21 @@
         "pc_terms": [],
         "other_platform_terms": []
       },
-      "build_links": [],
-      "classification_notes": [],
+      "build_links": [
+        {
+          "name": "Gotham-City-Impostors-PC.zip",
+          "url": "https://github.com/TryTheSauceBoss/gci-releases/releases/download/build-5/Gotham-City-Impostors-PC.zip",
+          "type": "archive"
+        },
+        {
+          "name": "Gotham-City-Impostors-Recompiled.apk",
+          "url": "https://github.com/TryTheSauceBoss/gci-releases/releases/download/build-5/Gotham-City-Impostors-Recompiled.apk",
+          "type": "android_apk"
+        }
+      ],
+      "classification_notes": [
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
+      ],
       "relevance_score": 10,
       "relevance_status": "promising",
       "relevance_reasons": [
@@ -232,7 +1389,74 @@
       "status": "unverified",
       "browser_playable": "unknown",
       "found_at": "2027-01-01T01:19:01.836613+00:00",
-      "check": null,
+      "check": {
+        "checked_at": "2027-01-01T13:29:56.724976+00:00",
+        "check_type": "github_metadata",
+        "repository_accessible": true,
+        "archived": false,
+        "default_branch": "main",
+        "description": "LEGO Harry Potter: Years 1-4 (PSP) static recompilation to native PC, a fork of Cyborg Kitty. No game files included.",
+        "latest_release_url": "https://github.com/nikita-crt/SpookyCerberus/releases/tag/v0.2.0",
+        "latest_release_name": "Spooky Cerberus 0.2.0",
+        "release_assets": [
+          {
+            "name": "SpookyCerberus-Setup.exe",
+            "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.2.0/SpookyCerberus-Setup.exe",
+            "size": 54459866
+          },
+          {
+            "name": "SpookyCerberus-x86_64.AppImage",
+            "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.2.0/SpookyCerberus-x86_64.AppImage",
+            "size": 69261816
+          }
+        ],
+        "releases": [
+          {
+            "name": "Spooky Cerberus 0.2.0",
+            "url": "https://github.com/nikita-crt/SpookyCerberus/releases/tag/v0.2.0",
+            "published_at": "2026-12-20T03:46:56Z",
+            "assets": [
+              {
+                "name": "SpookyCerberus-Setup.exe",
+                "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.2.0/SpookyCerberus-Setup.exe",
+                "size": 54459866
+              },
+              {
+                "name": "SpookyCerberus-x86_64.AppImage",
+                "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.2.0/SpookyCerberus-x86_64.AppImage",
+                "size": 69261816
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          },
+          {
+            "name": "Spooky Cerberus 0.1.0",
+            "url": "https://github.com/nikita-crt/SpookyCerberus/releases/tag/v0.1.0",
+            "published_at": "2026-12-20T01:46:50Z",
+            "assets": [
+              {
+                "name": "SpookyCerberus-Setup.exe",
+                "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.1.0/SpookyCerberus-Setup.exe",
+                "size": 54466181
+              },
+              {
+                "name": "SpookyCerberus-x86_64.AppImage",
+                "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.1.0/SpookyCerberus-x86_64.AppImage",
+                "size": 69257720
+              }
+            ],
+            "draft": false,
+            "prerelease": false
+          }
+        ],
+        "verification": "unverified",
+        "browser_playable": "unknown",
+        "check_notes": [
+          "Найдены файлы релиза; их работоспособность автоматически не подтверждена.",
+          "Нужна отдельная проверка запуска, совместимости и необходимости оригинальных игровых файлов."
+        ]
+      },
       "category": "pc",
       "platforms_guess": [
         "PC"
@@ -245,9 +1469,31 @@
         ],
         "other_platform_terms": []
       },
-      "build_links": [],
+      "build_links": [
+        {
+          "name": "SpookyCerberus-Setup.exe",
+          "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.2.0/SpookyCerberus-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SpookyCerberus-x86_64.AppImage",
+          "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.2.0/SpookyCerberus-x86_64.AppImage",
+          "type": "desktop_package"
+        },
+        {
+          "name": "SpookyCerberus-Setup.exe",
+          "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.1.0/SpookyCerberus-Setup.exe",
+          "type": "windows_installer_or_executable"
+        },
+        {
+          "name": "SpookyCerberus-x86_64.AppImage",
+          "url": "https://github.com/nikita-crt/SpookyCerberus/releases/download/v0.1.0/SpookyCerberus-x86_64.AppImage",
+          "type": "desktop_package"
+        }
+      ],
       "classification_notes": [
-        "В описании обнаружены признаки PC-поддержки."
+        "В описании обнаружены признаки PC-поддержки.",
+        "Найдены ссылки на файлы релизов; работоспособность и назначение файлов не подтверждены."
       ],
       "relevance_score": 10,
       "relevance_status": "promising",
